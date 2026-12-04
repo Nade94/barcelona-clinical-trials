@@ -33,11 +33,24 @@ From the REec registry, 1 December 2026:
 - 784 of them have a Barcelona hospital where the trial has not started yet: sites setting up new studies.
 - 1,234 of the 1,542 have a commercial sponsor.
 
-These are first counts before cleaning; hospital names still need matching.
+Hospital names in REec come in many spellings. The 237 site names in Barcelona province match 75 hospitals.
+
+## Where trials are about to start
+
+![Top 10 Barcelona hospitals by trials not started yet](figures/01_not_started_top10.png)
+
+Vall d'Hebron leads with 332 trials that have not started yet at the hospital. I show these trials because a trial about to start at a hospital is about to need people, and that matters to anyone looking for work in clinical research. At Sant Joan de Déu and Parc Taulí, around half of the trials have not started yet.
+
+## Data and code
+
+- [`notebooks/01_hospitals.ipynb`](notebooks/01_hospitals.ipynb): loading the data, matching hospital names, the chart
+- [`data/reec_centros_20261201.csv`](data/reec_centros_20261201.csv): one row per trial and site, with site status. The department column is left out because it is free text and some entries are personal emails. The full export is not published because it names contact persons.
+
+Source: AEMPS, REec. Data as of 1 Dec 2026.
 
 ## Status
 
-Work in progress. Sources are settled; next comes cleaning hospital names, which appear in many spellings across records.
+Work in progress. Hospital names are cleaned (notebook 01). Next: the companies behind the trials, starting with sponsors.
 
 ## Author
 
