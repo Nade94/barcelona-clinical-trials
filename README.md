@@ -41,16 +41,25 @@ Hospital names in REec come in many spellings. The 237 site names in Barcelona p
 
 Vall d'Hebron leads with 332 trials that have not started yet at the hospital. I show these trials because a trial about to start at a hospital is about to need people, and that matters to anyone looking for work in clinical research. At Sant Joan de Déu and Parc Taulí, around half of the trials have not started yet.
 
+## Who sponsors the trials
+
+80% of the 1,542 trials have a commercial sponsor, and 94% of those sponsors are based abroad. 13 of the top 15 sponsors are pharmaceutical companies, together behind 36% of all trials. A company abroad rarely hires in Barcelona for its trial, so this chart shows the non commercial sponsors with 5 or more trials.
+
+![Non commercial sponsors with 5 or more trials, Spain vs abroad](figures/02_noncommercial_sponsors.png)
+
+Six Barcelona research institutes lead the non commercial sponsors: Sant Pau, Clínic (FRCB-IDIBAPS), VHIR, Hospital del Mar, VHIO and Bellvitge (IDIBELL). Together they sponsor 79 of the 308 non commercial trials (26%). Only 2 of the 11 sponsors shown are based abroad. For a job seeker this matters more than the pharma ranking: an institute that sponsors its own trial often runs it locally and hires the coordinators, data managers and research staff for it.
+
 ## Data and code
 
 - [`notebooks/01_hospitals.ipynb`](notebooks/01_hospitals.ipynb): loading the data, matching hospital names, the chart
+- [`notebooks/02_sponsors.ipynb`](notebooks/02_sponsors.ipynb): commercial vs non commercial, sponsor name matching (599 names to 579 sponsors), both charts
 - [`data/reec_centros_20261201.csv`](data/reec_centros_20261201.csv): one row per trial and site, with site status. The department column is left out because it is free text and some entries are personal emails. The full export is not published because it names contact persons.
 
 Source: AEMPS, REec. Data as of 1 Dec 2026.
 
 ## Status
 
-Work in progress. Hospital names are cleaned (notebook 01). Next: the companies behind the trials, starting with sponsors.
+Work in progress. Hospital names cleaned (notebook 01), sponsors (notebook 02). Next: the other organisations named in each trial, such as central laboratories and CROs, from CTIS.
 
 ## Author
 
