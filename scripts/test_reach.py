@@ -6,9 +6,9 @@ Prints counts only. Nothing is saved, and no personal data is printed
 
 import requests
 
-from fetch_reec import download_export
+from ingest import download_export
 
-# 1. REec: the same search and export as fetch_reec.py, kept in memory only
+# 1. REec: the same search and export as ingest.py, kept in memory only
 excel_bytes, n_trials = download_export()
 print(f"REec OK: {n_trials} trials, export {len(excel_bytes) / 1e6:.1f} MB (not saved)")
 

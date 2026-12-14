@@ -1,0 +1,34 @@
+name: Daily refresh
+
+on:
+  schedule:
+    - cron: "0 6 * * *"     # every day at 06:00 UTC (07:00 in Barcelona in winter)
+  workflow_dispatch:        # can also be started by hand from the Actions tab
+
+permissions:
+  contents: write           # lets the job commit the new data back to the repo
+
+concurrency:
+  group: refresh            # never two refreshes at the same time
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests pandas xlrd
+
+      - name: Bronze, download today's REec export
+        run: python scripts/ingest.py
+
+      - name: Save the new data to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/bronze
+          git diff --cached --quiet || git commit -m "bronze: REec $(date -u +%F)"
+          git push
