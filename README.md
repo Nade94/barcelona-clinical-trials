@@ -30,7 +30,7 @@ Trials are linked across registers by their EU trial number.
 From the REec registry, 1 December 2026:
 
 - 1,542 trials registered as recruiting in Spain list at least one hospital in Barcelona province.
-- 784 of them have a Barcelona hospital where the trial has not started yet: sites setting up new studies.
+- 712 of them have a Barcelona hospital where the trial has not started yet: sites setting up new studies.
 - 1,234 of the 1,542 have a commercial sponsor.
 
 Hospital names in REec come in many spellings. The 237 site names in Barcelona province become 75 sites: 35 hospitals and centres matched by name rules, and 40 smaller sites kept under their own names (2.7% of trial and hospital pairs).
