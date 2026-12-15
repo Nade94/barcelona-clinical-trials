@@ -1,0 +1,256 @@
+{
+ "snapshot_date": "2026-12-15",
+ "base": {
+  "trials_in_barcelona": 1552,
+  "trial_hospital_pairs": 3445,
+  "pairs_without_a_matched_hospital": 95,
+  "hospitals": 35
+ },
+ "hospitals": [
+  {
+   "hospital": "Vall d'Hebron",
+   "active": 603,
+   "not_started": 309,
+   "finished": 35,
+   "total": 947
+  },
+  {
+   "hospital": "Hospital Clínic",
+   "active": 303,
+   "not_started": 166,
+   "finished": 19,
+   "total": 488
+  },
+  {
+   "hospital": "Hospital de Sant Pau",
+   "active": 161,
+   "not_started": 123,
+   "finished": 15,
+   "total": 299
+  },
+  {
+   "hospital": "ICO L'Hospitalet",
+   "active": 154,
+   "not_started": 105,
+   "finished": 6,
+   "total": 265
+  },
+  {
+   "hospital": "Hospital del Mar",
+   "active": 129,
+   "not_started": 80,
+   "finished": 7,
+   "total": 216
+  },
+  {
+   "hospital": "Germans Trias i Pujol",
+   "active": 84,
+   "not_started": 77,
+   "finished": 6,
+   "total": 167
+  },
+  {
+   "hospital": "Hospital Sant Joan de Déu",
+   "active": 76,
+   "not_started": 72,
+   "finished": 5,
+   "total": 153
+  },
+  {
+   "hospital": "ICO Badalona",
+   "active": 83,
+   "not_started": 61,
+   "finished": 2,
+   "total": 146
+  },
+  {
+   "hospital": "Hospital de Bellvitge",
+   "active": 70,
+   "not_started": 51,
+   "finished": 6,
+   "total": 127
+  },
+  {
+   "hospital": "Parc Taulí (Sabadell)",
+   "active": 52,
+   "not_started": 56,
+   "finished": 4,
+   "total": 112
+  },
+  {
+   "hospital": "HM Delfos",
+   "active": 36,
+   "not_started": 28,
+   "finished": 2,
+   "total": 66
+  },
+  {
+   "hospital": "Hospital Quirónsalud Barcelona",
+   "active": 37,
+   "not_started": 23,
+   "finished": 3,
+   "total": 63
+  },
+  {
+   "hospital": "Quirónsalud Dexeus",
+   "active": 26,
+   "not_started": 28,
+   "finished": 2,
+   "total": 56
+  },
+  {
+   "hospital": "Hospital General de Catalunya",
+   "active": 17,
+   "not_started": 13,
+   "finished": 2,
+   "total": 32
+  },
+  {
+   "hospital": "Mútua Terrassa",
+   "active": 18,
+   "not_started": 13,
+   "finished": 1,
+   "total": 32
+  },
+  {
+   "hospital": "Althaia (Manresa)",
+   "active": 15,
+   "not_started": 4,
+   "finished": 2,
+   "total": 21
+  },
+  {
+   "hospital": "Fundació Puigvert",
+   "active": 9,
+   "not_started": 9,
+   "finished": 2,
+   "total": 20
+  },
+  {
+   "hospital": "Primary care (CAP, EAP)",
+   "active": 7,
+   "not_started": 12,
+   "finished": 0,
+   "total": 19
+  },
+  {
+   "hospital": "Hospital de Terrassa (CST)",
+   "active": 9,
+   "not_started": 6,
+   "finished": 0,
+   "total": 15
+  },
+  {
+   "hospital": "Centro Médico Teknon",
+   "active": 11,
+   "not_started": 1,
+   "finished": 2,
+   "total": 14
+  },
+  {
+   "hospital": "Fundació ACE",
+   "active": 7,
+   "not_started": 5,
+   "finished": 1,
+   "total": 13
+  },
+  {
+   "hospital": "Hospital de Mataró (Maresme)",
+   "active": 2,
+   "not_started": 7,
+   "finished": 1,
+   "total": 10
+  },
+  {
+   "hospital": "Barraquer",
+   "active": 7,
+   "not_started": 3,
+   "finished": 0,
+   "total": 10
+  },
+  {
+   "hospital": "Hospital de Granollers",
+   "active": 7,
+   "not_started": 2,
+   "finished": 1,
+   "total": 10
+  },
+  {
+   "hospital": "Instituto Oncológico Dr Rosell",
+   "active": 2,
+   "not_started": 5,
+   "finished": 0,
+   "total": 7
+  },
+  {
+   "hospital": "BarcelonaBeta Brain Research Center",
+   "active": 3,
+   "not_started": 3,
+   "finished": 0,
+   "total": 6
+  },
+  {
+   "hospital": "Hestia Palau",
+   "active": 0,
+   "not_started": 4,
+   "finished": 1,
+   "total": 5
+  },
+  {
+   "hospital": "Hospital Moisès Broggi (Sant Joan Despí)",
+   "active": 2,
+   "not_started": 3,
+   "finished": 0,
+   "total": 5
+  },
+  {
+   "hospital": "Sant Pere Claver",
+   "active": 2,
+   "not_started": 3,
+   "finished": 0,
+   "total": 5
+  },
+  {
+   "hospital": "Hospital de Vic",
+   "active": 4,
+   "not_started": 1,
+   "finished": 0,
+   "total": 5
+  },
+  {
+   "hospital": "Parc Sanitari Sant Joan de Déu (Sant Boi)",
+   "active": 2,
+   "not_started": 2,
+   "finished": 0,
+   "total": 4
+  },
+  {
+   "hospital": "Germanes Hospitalàries",
+   "active": 1,
+   "not_started": 2,
+   "finished": 0,
+   "total": 3
+  },
+  {
+   "hospital": "Clínica Respira Dr Juanola",
+   "active": 2,
+   "not_started": 1,
+   "finished": 0,
+   "total": 3
+  },
+  {
+   "hospital": "Centre Sociosanitari Sant Jordi",
+   "active": 3,
+   "not_started": 0,
+   "finished": 0,
+   "total": 3
+  },
+  {
+   "hospital": "Hospital Sant Joan de Déu (Martorell)",
+   "active": 3,
+   "not_started": 0,
+   "finished": 0,
+   "total": 3
+  }
+ ]
+}

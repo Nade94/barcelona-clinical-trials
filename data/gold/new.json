@@ -1,0 +1,58 @@
+{
+ "snapshot_date": "2026-12-15",
+ "compared_with": "2026-12-14",
+ "base": {
+  "trials_now": 1552,
+  "trials_before": 1552
+ },
+ "new_trials": [
+  {
+   "id": "2026-526392-39-00",
+   "title": "Estudio de 2 años en el que se evalúa si el pegcetacoplán puede prevenir de forma segura la reaparición de la glomerulopatía C3 o la glomerulonefritis membranoproliferativa mediada por complejos inmunes primaria después de un trasplante de riñón",
+   "area": "Patologías del sistema inmunitario",
+   "sponsor": "Swedish Orphan Biovitrum AB (publ)",
+   "sponsor_type": "Comercial",
+   "hospitals": [
+    {
+     "hospital": "Vall d'Hebron",
+     "status": "not_started"
+    }
+   ]
+  },
+  {
+   "id": "2026-526742-27-00",
+   "title": "A Study to Learn How Well Patients with a Specific Type of Early Breast Cancer (Estrogen Receptor-Positive, HER2-Negative) Tolerate and Stay on Treatment with Giredestrant and How They Feel During Treatment",
+   "area": "Cáncer",
+   "sponsor": "Roche",
+   "sponsor_type": "Comercial",
+   "hospitals": [
+    {
+     "hospital": "Hospital Clínic",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Hospital de Bellvitge",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Hospital del Mar",
+     "status": "not_started"
+    }
+   ]
+  },
+  {
+   "id": "2026-527229-36-00",
+   "title": "Study to Assess Linsitinib in Participants with Moderate to Severe Active Thyroid Eye Disease (TED)",
+   "area": "Patologías del sistema inmunitario",
+   "sponsor": "Sling Therapeutics Inc.",
+   "sponsor_type": "Comercial",
+   "hospitals": [
+    {
+     "hospital": "Hospital de Bellvitge",
+     "status": "not_started"
+    }
+   ]
+  }
+ ],
+ "gone_trials": 3
+}

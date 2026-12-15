@@ -1,0 +1,164 @@
+"""Gold: the small tables the interactive post reads, rebuilt from silver on every run.
+
+    data/gold/hospitals.json         latest day: trials per hospital, by site status
+    data/gold/hospitals_by_day.json  the same counts for every day (for trends)
+    data/gold/new.json               trials new since the latest earlier day
+    data/gold/sponsors.json          latest day: trials per sponsor, type and country
+
+Every file says which day it describes and what its numbers are counted out of
+(decision 30 Nov: every number shows its base).
+
+Run from the repository folder:  python3 scripts/gold.py
+"""
+
+import json
+import re
+from pathlib import Path
+
+import pandas as pd
+
+import rules
+
+ROOT = Path(__file__).resolve().parent.parent
+SILVER = ROOT / "data" / "silver"
+GOLD = ROOT / "data" / "gold"
+
+STATUS_KEYS = {"Activo": "active", "No iniciado": "not_started", "Finalizado": "finished"}
+
+
+def load(day, name):
+    return pd.read_csv(SILVER / day / f"{name}.csv")
+
+
+def area(raw):
+    """'Enfermedades [C] - Cáncer [C04] ' -> 'Cáncer'."""
+    if pd.isna(raw):
+        return None
+    text = str(raw).split(" - ")[-1]
+    return re.sub(r"\s*\[[^\]]*\]", "", text).strip()
+
+
+def hospital_counts(sites):
+    """One row per hospital: trials by site status, and the total.
+    Silver already has one row per trial and hospital, so counting rows counts trials."""
+    matched = sites[~sites["hospital"].str.startswith("Other: ")]
+    table = (matched.pivot_table(index="hospital", columns="ESTADO", values="IDENTIFICADOR",
+                                 aggfunc="nunique", fill_value=0)
+                    .rename(columns=STATUS_KEYS))
+    for col in STATUS_KEYS.values():
+        if col not in table:
+            table[col] = 0
+    table = table[list(STATUS_KEYS.values())]
+    table["total"] = table.sum(axis=1)
+    return table.sort_values(["total", "not_started"], ascending=False).reset_index()
+
+
+def build_hospitals(day):
+    sites = load(day, "sites")
+    unmatched = sites["hospital"].str.startswith("Other: ")
+    return {
+        "snapshot_date": day,
+        "base": {
+            "trials_in_barcelona": int(load(day, "trials")["IDENTIFICADOR"].nunique()),
+            "trial_hospital_pairs": len(sites),
+            "pairs_without_a_matched_hospital": int(unmatched.sum()),
+            "hospitals": int(sites.loc[~unmatched, "hospital"].nunique()),
+        },
+        "hospitals": hospital_counts(sites).to_dict(orient="records"),
+    }
+
+
+def build_hospitals_by_day(days):
+    rows = []
+    for day in days:
+        table = hospital_counts(load(day, "sites"))
+        table.insert(0, "snapshot_date", day)
+        rows.append(table)
+    return {"days": days, "rows": pd.concat(rows).to_dict(orient="records")}
+
+
+def build_new(days):
+    """Trials in the latest day that were not in the latest earlier day.
+    The earlier day is whichever day exists before it, not 'yesterday': a day can be missing."""
+    latest = days[-1]
+    if len(days) < 2:
+        return {"snapshot_date": latest, "compared_with": None, "new_trials": [], "gone_trials": 0}
+    before = days[-2]
+    now_ids = set(load(latest, "trials")["IDENTIFICADOR"])
+    then_ids = set(load(before, "trials")["IDENTIFICADOR"])
+    new_ids = now_ids - then_ids
+
+    trials = load(latest, "trials").set_index("IDENTIFICADOR")
+    sponsors = load(latest, "sponsors").set_index("IDENTIFICADOR")
+    sites = load(latest, "sites")
+    new = []
+    for tid in sorted(new_ids):
+        here = sites[sites["IDENTIFICADOR"] == tid]
+        new.append({
+            "id": tid,
+            "title": str(trials.at[tid, "TITULO PÚBLICO"]).strip(),
+            "area": area(trials.at[tid, "ÁREA TERAPÉUTICA"]),
+            "sponsor": sponsors.at[tid, "sponsor"] if tid in sponsors.index else None,
+            "sponsor_type": sponsors.at[tid, "TIPO PROMOTOR"] if tid in sponsors.index else None,
+            "hospitals": [{"hospital": h, "status": STATUS_KEYS.get(s, s)}
+                          for h, s in zip(here["hospital"], here["ESTADO"])],
+        })
+    return {
+        "snapshot_date": latest,
+        "compared_with": before,
+        "base": {"trials_now": len(now_ids), "trials_before": len(then_ids)},
+        "new_trials": new,
+        "gone_trials": len(then_ids - now_ids),
+    }
+
+
+def build_sponsors(day):
+    sponsors = load(day, "sponsors")
+    types = rules.sponsor_types(sponsors)                       # rule 9
+    table = (sponsors.groupby("sponsor")
+                     .agg(trials=("IDENTIFICADOR", "nunique"),
+                          country=("PAIS", lambda s: s.mode()[0] if s.notna().any() else None))
+                     .join(types.rename("type"))
+                     .sort_values("trials", ascending=False)
+                     .reset_index())
+    table["based"] = table["country"].map(lambda c: "Spain" if c == "Spain" else "Abroad")
+    return {
+        "snapshot_date": day,
+        "base": {"trials": int(sponsors["IDENTIFICADOR"].nunique()),
+                 "sponsors": int(sponsors["sponsor"].nunique())},
+        "sponsors": table[["sponsor", "trials", "type", "country", "based"]].to_dict(orient="records"),
+    }
+
+
+def write(name, data):
+    GOLD.mkdir(parents=True, exist_ok=True)
+    with open(GOLD / f"{name}.json", "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1, default=int)
+
+
+def main():
+    days = sorted(d.name for d in SILVER.glob("????-??-??"))
+    latest = days[-1]
+
+    hospitals = build_hospitals(latest)
+    by_day = build_hospitals_by_day(days)
+    new = build_new(days)
+    sponsors = build_sponsors(latest)
+
+    write("hospitals", hospitals)
+    write("hospitals_by_day", by_day)
+    write("new", new)
+    write("sponsors", sponsors)
+
+    top = hospitals["hospitals"][0]
+    print(f"Gold {latest} (from {len(days)} silver days)")
+    print(f"  hospitals.json: {len(hospitals['hospitals'])} hospitals; top {top['hospital']} "
+          f"{top['total']} trials ({top['not_started']} not started)")
+    print(f"  hospitals_by_day.json: {len(by_day['rows'])} rows")
+    print(f"  new.json: {len(new['new_trials'])} new, {new['gone_trials']} gone since {new['compared_with']}")
+    print(f"  sponsors.json: {len(sponsors['sponsors'])} sponsors; top {sponsors['sponsors'][0]['sponsor']} "
+          f"{sponsors['sponsors'][0]['trials']} trials")
+
+
+if __name__ == "__main__":
+    main()
