@@ -4,7 +4,8 @@
   "trials_in_barcelona": 1550,
   "trial_hospital_pairs": 3439,
   "pairs_without_a_matched_hospital": 95,
-  "hospitals": 35
+  "hospitals": 35,
+  "hospitals_on_map": 33
  },
  "hospitals": [
   {
@@ -12,245 +13,315 @@
    "active": 606,
    "not_started": 305,
    "finished": 35,
-   "total": 946
+   "total": 946,
+   "lat": 41.42803,
+   "lon": 2.14069
   },
   {
    "hospital": "Hospital Clínic",
    "active": 304,
    "not_started": 164,
    "finished": 19,
-   "total": 487
+   "total": 487,
+   "lat": 41.38945,
+   "lon": 2.15228
   },
   {
    "hospital": "Hospital de Sant Pau",
    "active": 161,
    "not_started": 123,
    "finished": 15,
-   "total": 299
+   "total": 299,
+   "lat": 41.41398,
+   "lon": 2.17555
   },
   {
    "hospital": "ICO L'Hospitalet",
    "active": 155,
    "not_started": 103,
    "finished": 6,
-   "total": 264
+   "total": 264,
+   "lat": 41.34528,
+   "lon": 2.1113
   },
   {
    "hospital": "Hospital del Mar",
    "active": 128,
    "not_started": 80,
    "finished": 7,
-   "total": 215
+   "total": 215,
+   "lat": 41.38371,
+   "lon": 2.19396
   },
   {
    "hospital": "Germans Trias i Pujol",
    "active": 84,
    "not_started": 77,
    "finished": 6,
-   "total": 167
+   "total": 167,
+   "lat": 41.48121,
+   "lon": 2.23765
   },
   {
    "hospital": "Hospital Sant Joan de Déu",
    "active": 76,
    "not_started": 72,
    "finished": 5,
-   "total": 153
+   "total": 153,
+   "lat": 41.38438,
+   "lon": 2.10194
   },
   {
    "hospital": "ICO Badalona",
    "active": 84,
    "not_started": 60,
    "finished": 2,
-   "total": 146
+   "total": 146,
+   "lat": 41.48121,
+   "lon": 2.23765
   },
   {
    "hospital": "Hospital de Bellvitge",
    "active": 70,
    "not_started": 51,
    "finished": 6,
-   "total": 127
+   "total": 127,
+   "lat": 41.34536,
+   "lon": 2.10479
   },
   {
    "hospital": "Parc Taulí (Sabadell)",
    "active": 51,
    "not_started": 56,
    "finished": 4,
-   "total": 111
+   "total": 111,
+   "lat": 41.55672,
+   "lon": 2.1094
   },
   {
    "hospital": "HM Delfos",
    "active": 37,
    "not_started": 27,
    "finished": 2,
-   "total": 66
+   "total": 66,
+   "lat": 41.41338,
+   "lon": 2.14288
   },
   {
    "hospital": "Hospital Quirónsalud Barcelona",
    "active": 37,
    "not_started": 23,
    "finished": 3,
-   "total": 63
+   "total": 63,
+   "lat": 41.41583,
+   "lon": 2.13845
   },
   {
    "hospital": "Quirónsalud Dexeus",
    "active": 26,
    "not_started": 28,
    "finished": 2,
-   "total": 56
+   "total": 56,
+   "lat": 41.38482,
+   "lon": 2.12577
   },
   {
    "hospital": "Hospital General de Catalunya",
    "active": 17,
    "not_started": 13,
    "finished": 2,
-   "total": 32
+   "total": 32,
+   "lat": 41.47492,
+   "lon": 2.04464
   },
   {
    "hospital": "Mútua Terrassa",
    "active": 17,
    "not_started": 13,
    "finished": 1,
-   "total": 31
+   "total": 31,
+   "lat": 41.5636,
+   "lon": 2.0118
   },
   {
    "hospital": "Althaia (Manresa)",
    "active": 15,
    "not_started": 4,
    "finished": 2,
-   "total": 21
+   "total": 21,
+   "lat": 41.73486,
+   "lon": 1.82505
   },
   {
    "hospital": "Fundació Puigvert",
    "active": 9,
    "not_started": 9,
    "finished": 2,
-   "total": 20
+   "total": 20,
+   "lat": 41.4129,
+   "lon": 2.17218
   },
   {
    "hospital": "Primary care (CAP, EAP)",
    "active": 8,
    "not_started": 11,
    "finished": 0,
-   "total": 19
+   "total": 19,
+   "lat": null,
+   "lon": null
   },
   {
    "hospital": "Hospital de Terrassa (CST)",
    "active": 9,
    "not_started": 6,
    "finished": 0,
-   "total": 15
+   "total": 15,
+   "lat": 41.55673,
+   "lon": 2.05267
   },
   {
    "hospital": "Centro Médico Teknon",
    "active": 11,
    "not_started": 1,
    "finished": 2,
-   "total": 14
+   "total": 14,
+   "lat": 41.40641,
+   "lon": 2.12787
   },
   {
    "hospital": "Fundació ACE",
    "active": 7,
    "not_started": 5,
    "finished": 1,
-   "total": 13
+   "total": 13,
+   "lat": 41.38603,
+   "lon": 2.13505
   },
   {
    "hospital": "Hospital de Mataró (Maresme)",
    "active": 3,
    "not_started": 6,
    "finished": 1,
-   "total": 10
+   "total": 10,
+   "lat": 41.55575,
+   "lon": 2.43037
   },
   {
    "hospital": "Barraquer",
    "active": 7,
    "not_started": 3,
    "finished": 0,
-   "total": 10
+   "total": 10,
+   "lat": 41.39701,
+   "lon": 2.14611
   },
   {
    "hospital": "Hospital de Granollers",
    "active": 7,
    "not_started": 2,
    "finished": 1,
-   "total": 10
+   "total": 10,
+   "lat": 41.61365,
+   "lon": 2.29552
   },
   {
    "hospital": "Instituto Oncológico Dr Rosell",
    "active": 2,
    "not_started": 5,
    "finished": 0,
-   "total": 7
+   "total": 7,
+   "lat": 41.38482,
+   "lon": 2.12577
   },
   {
    "hospital": "BarcelonaBeta Brain Research Center",
    "active": 3,
    "not_started": 3,
    "finished": 0,
-   "total": 6
+   "total": 6,
+   "lat": 41.38907,
+   "lon": 2.1903
   },
   {
    "hospital": "Hestia Palau",
    "active": 0,
    "not_started": 4,
    "finished": 1,
-   "total": 5
+   "total": 5,
+   "lat": 41.41008,
+   "lon": 2.1724
   },
   {
    "hospital": "Hospital Moisès Broggi (Sant Joan Despí)",
    "active": 2,
    "not_started": 3,
    "finished": 0,
-   "total": 5
+   "total": 5,
+   "lat": 41.37374,
+   "lon": 2.07127
   },
   {
    "hospital": "Sant Pere Claver",
    "active": 2,
    "not_started": 3,
    "finished": 0,
-   "total": 5
+   "total": 5,
+   "lat": 41.37306,
+   "lon": 2.17338
   },
   {
    "hospital": "Hospital de Vic",
    "active": 4,
    "not_started": 1,
    "finished": 0,
-   "total": 5
+   "total": 5,
+   "lat": 41.93693,
+   "lon": 2.26014
   },
   {
    "hospital": "Parc Sanitari Sant Joan de Déu (Sant Boi)",
    "active": 2,
    "not_started": 2,
    "finished": 0,
-   "total": 4
+   "total": 4,
+   "lat": 41.3528,
+   "lon": 2.03389
   },
   {
    "hospital": "Germanes Hospitalàries",
    "active": 1,
    "not_started": 2,
    "finished": 0,
-   "total": 3
+   "total": 3,
+   "lat": 41.4258,
+   "lon": 2.14062
   },
   {
    "hospital": "Clínica Respira Dr Juanola",
    "active": 2,
    "not_started": 1,
    "finished": 0,
-   "total": 3
+   "total": 3,
+   "lat": 41.54075,
+   "lon": 2.44089
   },
   {
    "hospital": "Centre Sociosanitari Sant Jordi",
    "active": 3,
    "not_started": 0,
    "finished": 0,
-   "total": 3
+   "total": 3,
+   "lat": null,
+   "lon": null
   },
   {
    "hospital": "Hospital Sant Joan de Déu (Martorell)",
    "active": 3,
    "not_started": 0,
    "finished": 0,
-   "total": 3
+   "total": 3,
+   "lat": 41.4717,
+   "lon": 1.92037
   }
  ]
 }

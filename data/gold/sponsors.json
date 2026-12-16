@@ -48,17 +48,17 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Eli Lilly",
-   "trials": 32,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "Boehringer Ingelheim",
    "trials": 32,
    "type": "Comercial",
    "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Eli Lilly",
+   "trials": 32,
+   "type": "Comercial",
+   "country": "United States",
    "based": "Abroad"
   },
   {
@@ -132,6 +132,13 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "Argenx",
+   "trials": 12,
+   "type": "Comercial",
+   "country": "Belgium",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "BioNTech SE",
    "trials": 12,
    "type": "Comercial",
@@ -143,13 +150,6 @@
    "trials": 12,
    "type": "Comercial",
    "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Argenx",
-   "trials": 12,
-   "type": "Comercial",
-   "country": "Belgium",
    "based": "Abroad"
   },
   {
@@ -167,13 +167,6 @@
    "based": "Spain"
   },
   {
-   "sponsor": "Medica Scientia Innovation Research S.L.",
-   "trials": 9,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
    "sponsor": "Genmab A/S",
    "trials": 9,
    "type": "Comercial",
@@ -181,9 +174,9 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Bellvitge (IDIBELL)",
-   "trials": 8,
-   "type": "No Comercial",
+   "sponsor": "Medica Scientia Innovation Research S.L.",
+   "trials": 9,
+   "type": "Comercial",
    "country": "Spain",
    "based": "Spain"
   },
@@ -195,14 +188,21 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Taiho Oncology Inc.",
+   "sponsor": "Bellvitge (IDIBELL)",
+   "trials": 8,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Incyte Corp.",
    "trials": 8,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Incyte Corp.",
+   "sponsor": "Taiho Oncology Inc.",
    "trials": 8,
    "type": "Comercial",
    "country": "United States",
@@ -223,6 +223,13 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "Takeda Development Center Americas Inc.",
+   "trials": 7,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "UCB Biopharma",
    "trials": 7,
    "type": "Comercial",
@@ -230,8 +237,29 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Takeda Development Center Americas Inc.",
-   "trials": 7,
+   "sponsor": "Ascentage Pharma Group Inc.",
+   "trials": 6,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Astellas Pharma Global Development Inc.",
+   "trials": 6,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Prinses Maxima Centrum voor Kinderoncologie B.V.",
+   "trials": 6,
+   "type": "No Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Revolution Medicines Inc.",
+   "trials": 6,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
@@ -244,31 +272,59 @@
    "based": "Spain"
   },
   {
-   "sponsor": "Prinses Maxima Centrum voor Kinderoncologie B.V.",
-   "trials": 6,
+   "sponsor": "Biogen Idec Research Limited",
+   "trials": 5,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Eikon Therapeutics Inc.",
+   "trials": 5,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Ferring Pharmaceuticals A/S",
+   "trials": 5,
+   "type": "Comercial",
+   "country": "Denmark",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Fundacio Sant Joan De Deu",
+   "trials": 5,
    "type": "No Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
+   "country": "Spain",
+   "based": "Spain"
   },
   {
-   "sponsor": "Astellas Pharma Global Development Inc.",
-   "trials": 6,
+   "sponsor": "Fundacion GECP",
+   "trials": 5,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Genentech Inc.",
+   "trials": 5,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Revolution Medicines Inc.",
-   "trials": 6,
+   "sponsor": "Institut De Recherches Internationales Servier IRIS",
+   "trials": 5,
    "type": "Comercial",
-   "country": "United States",
+   "country": "France",
    "based": "Abroad"
   },
   {
-   "sponsor": "Ascentage Pharma Group Inc.",
-   "trials": 6,
-   "type": "Comercial",
-   "country": "United States",
+   "sponsor": "Institut Gustave Roussy",
+   "trials": 5,
+   "type": "No Comercial",
+   "country": "France",
    "based": "Abroad"
   },
   {
@@ -286,62 +342,6 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Fundacion GECP",
-   "trials": 5,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Eikon Therapeutics Inc.",
-   "trials": 5,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Fundacio Sant Joan De Deu",
-   "trials": 5,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Ferring Pharmaceuticals A/S",
-   "trials": 5,
-   "type": "Comercial",
-   "country": "Denmark",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Genentech Inc.",
-   "trials": 5,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Biogen Idec Research Limited",
-   "trials": 5,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Institut Gustave Roussy",
-   "trials": 5,
-   "type": "No Comercial",
-   "country": "France",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Institut De Recherches Internationales Servier IRIS",
-   "trials": 5,
-   "type": "Comercial",
-   "country": "France",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "Unicancer",
    "trials": 5,
    "type": "No Comercial",
@@ -349,49 +349,7 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Philogen S.p.A.",
-   "trials": 4,
-   "type": "Comercial",
-   "country": "Italy",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Pharvaris Netherlands B.V.",
-   "trials": 4,
-   "type": "Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Kura Oncology Inc.",
-   "trials": 4,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "CatalYm GmbH",
-   "trials": 4,
-   "type": "Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "Alkermes Inc.",
-   "trials": 4,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Stemline Therapeutics Inc.",
-   "trials": 4,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Alnylam Pharmaceuticals Inc.",
    "trials": 4,
    "type": "Comercial",
    "country": "United States",
@@ -405,24 +363,17 @@
    "based": "Spain"
   },
   {
-   "sponsor": "Inmunotek S.L.",
-   "trials": 4,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Immunocore Limited",
-   "trials": 4,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Ionis Pharmaceuticals Inc.",
+   "sponsor": "Alnylam Pharmaceuticals Inc.",
    "trials": 4,
    "type": "Comercial",
    "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "CatalYm GmbH",
+   "trials": 4,
+   "type": "Comercial",
+   "country": "Germany",
    "based": "Abroad"
   },
   {
@@ -433,24 +384,10 @@
    "based": "Spain"
   },
   {
-   "sponsor": "Verastem Inc.",
-   "trials": 4,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "European Organisation For Research And Treatment Of Cancer",
    "trials": 4,
    "type": "No Comercial",
    "country": "Belgium",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Hamilton Health Sciences Corporation",
-   "trials": 4,
-   "type": "No Comercial",
-   "country": "Canada",
    "based": "Abroad"
   },
   {
@@ -461,24 +398,73 @@
    "based": "Spain"
   },
   {
-   "sponsor": "Sarepta Therapeutics Inc.",
-   "trials": 3,
+   "sponsor": "Hamilton Health Sciences Corporation",
+   "trials": 4,
+   "type": "No Comercial",
+   "country": "Canada",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Immunocore Limited",
+   "trials": 4,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Inmunotek S.L.",
+   "trials": 4,
+   "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Ionis Pharmaceuticals Inc.",
+   "trials": 4,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Theras Inc.",
-   "trials": 3,
+   "sponsor": "Kura Oncology Inc.",
+   "trials": 4,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Summit Therapeutics Inc.",
-   "trials": 3,
+   "sponsor": "Pharvaris Netherlands B.V.",
+   "trials": 4,
+   "type": "Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Philogen S.p.A.",
+   "trials": 4,
+   "type": "Comercial",
+   "country": "Italy",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Stemline Therapeutics Inc.",
+   "trials": 4,
    "type": "Comercial",
    "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Verastem Inc.",
+   "trials": 4,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Alentis Therapeutics AG",
+   "trials": 3,
+   "type": "Comercial",
+   "country": "Switzerland",
    "based": "Abroad"
   },
   {
@@ -486,6 +472,13 @@
    "trials": 3,
    "type": "Comercial",
    "country": "Austria",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Autolus Limited",
+   "trials": 3,
+   "type": "Comercial",
+   "country": "United Kingdom",
    "based": "Abroad"
   },
   {
@@ -503,66 +496,10 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "The University Of Birmingham",
-   "trials": 3,
-   "type": "No Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Xencor Inc.",
+   "sponsor": "Celcuity Inc.",
    "trials": 3,
    "type": "Comercial",
    "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Alentis Therapeutics AG",
-   "trials": 3,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "European Myeloma Network B.V.",
-   "trials": 3,
-   "type": "No Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Europese Organisatie Voor Onderzoek En Behandeling Van Kanker Organisation Europeenne Pour La Recherche Et Le Traitement Du Cancer European Organi",
-   "trials": 3,
-   "type": "No Comercial",
-   "country": "Belgium",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Immunovant Sciences GmbH",
-   "trials": 3,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Entrada Therapeutics Inc.",
-   "trials": 3,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "ETOP IBCSG Partners Foundation",
-   "trials": 3,
-   "type": "No Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Hemato-Oncologie voor Volwassenen Nederland (Hovon) Stichting",
-   "trials": 3,
-   "type": "No Comercial",
-   "country": "Netherlands",
    "based": "Abroad"
   },
   {
@@ -580,11 +517,88 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "ETOP IBCSG Partners Foundation",
+   "trials": 3,
+   "type": "No Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Entrada Therapeutics Inc.",
+   "trials": 3,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "European Myeloma Network B.V.",
+   "trials": 3,
+   "type": "No Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Europese Organisatie Voor Onderzoek En Behandeling Van Kanker Organisation Europeenne Pour La Recherche Et Le Traitement Du Cancer European Organi",
+   "trials": 3,
+   "type": "No Comercial",
+   "country": "Belgium",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "H. Lundbeck A/S",
+   "trials": 3,
+   "type": "Comercial",
+   "country": "Denmark",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Hemato-Oncologie voor Volwassenen Nederland (Hovon) Stichting",
+   "trials": 3,
+   "type": "No Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Immunovant Sciences GmbH",
+   "trials": 3,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Ipsen Pharma",
+   "trials": 3,
+   "type": "Comercial",
+   "country": "France",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Jazz Pharmaceuticals Ireland Limited",
+   "trials": 3,
+   "type": "Comercial",
+   "country": "Ireland",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "LETI Pharma S.L.U.",
    "trials": 3,
    "type": "Comercial",
    "country": "Spain",
    "based": "Spain"
+  },
+  {
+   "sponsor": "Laboratorio Reig Jofre S.A.",
+   "trials": 3,
+   "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Merck KGaA",
+   "trials": 3,
+   "type": "Comercial",
+   "country": "Germany",
+   "based": "Abroad"
   },
   {
    "sponsor": "Mirum Pharmaceuticals Inc.",
@@ -598,83 +612,6 @@
    "trials": 3,
    "type": "Comercial",
    "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Celcuity Inc.",
-   "trials": 3,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "H. Lundbeck A/S",
-   "trials": 3,
-   "type": "Comercial",
-   "country": "Denmark",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Ipsen Pharma",
-   "trials": 3,
-   "type": "Comercial",
-   "country": "France",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Merck KGaA",
-   "trials": 3,
-   "type": "Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Laboratorio Reig Jofre S.A.",
-   "trials": 3,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Jazz Pharmaceuticals Ireland Limited",
-   "trials": 3,
-   "type": "Comercial",
-   "country": "Ireland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Autolus Limited",
-   "trials": 3,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Relay Therapeutics Inc.",
-   "trials": 3,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Prelude Therapeutics Inc.",
-   "trials": 3,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Queen Mary University Of London",
-   "trials": 3,
-   "type": "No Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Princess Maxima Center For Pediatric Oncology",
-   "trials": 3,
-   "type": "No Comercial",
-   "country": "Netherlands",
    "based": "Abroad"
   },
   {
@@ -692,133 +629,112 @@
    "based": "Spain"
   },
   {
-   "sponsor": "Sairopa B.V.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Region Midtjylland",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Denmark",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Puma Biotechnology Inc.",
-   "trials": 2,
+   "sponsor": "Prelude Therapeutics Inc.",
+   "trials": 3,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Basilea Pharmaceutica International AG Allschwil",
+   "sponsor": "Princess Maxima Center For Pediatric Oncology",
+   "trials": 3,
+   "type": "No Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Queen Mary University Of London",
+   "trials": 3,
+   "type": "No Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Relay Therapeutics Inc.",
+   "trials": 3,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Sarepta Therapeutics Inc.",
+   "trials": 3,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Summit Therapeutics Inc.",
+   "trials": 3,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "The University Of Birmingham",
+   "trials": 3,
+   "type": "No Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Theras Inc.",
+   "trials": 3,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Xencor Inc.",
+   "trials": 3,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "AC Immune S.A.",
    "trials": 2,
    "type": "Comercial",
    "country": "Switzerland",
    "based": "Abroad"
   },
   {
-   "sponsor": "Avalyn Pharma Inc.",
+   "sponsor": "Adarx Pharmaceuticals Inc.",
    "trials": 2,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Ryvu Therapeutics S.A.",
+   "sponsor": "Agomab Spain S.L.U.",
    "trials": 2,
    "type": "Comercial",
-   "country": "Poland",
-   "based": "Abroad"
+   "country": "Spain",
+   "based": "Spain"
   },
   {
-   "sponsor": "Seagen Inc.",
+   "sponsor": "Akero Therapeutics Inc.",
    "trials": 2,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "BioInvent International AB",
+   "sponsor": "Alexion Pharmaceuticals Inc.",
    "trials": 2,
    "type": "Comercial",
-   "country": "Sweden",
+   "country": "United States",
    "based": "Abroad"
+  },
+  {
+   "sponsor": "Alianza Multidisciplinar Para La Investigacion De Los Tumores Genitourinarios Guard",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
   },
   {
    "sponsor": "Arcus Biosciences Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Shanghai Henlius Biotech Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "China",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Avidity Biosciences Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Swedish Orphan Biovitrum AB (publ)",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "Sweden",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Sling Therapeutics Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Universitair Medisch Centrum Groningen",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Asoc Grupo Espanol De Investigacion En Sarcomas",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Asac Pharmaceutical Inmunology S.A.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Arvinas Operations Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Artios Pharma Limited",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Tectonic Operating Company Inc.",
    "trials": 2,
    "type": "Comercial",
    "country": "United States",
@@ -832,39 +748,32 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "iOnctura SA",
+   "sponsor": "Artios Pharma Limited",
    "trials": 2,
    "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "University College London",
-   "trials": 2,
-   "type": "No Comercial",
    "country": "United Kingdom",
    "based": "Abroad"
   },
   {
-   "sponsor": "Universita Degli Studi Di Milano Bicocca",
+   "sponsor": "Arvinas Operations Inc.",
    "trials": 2,
-   "type": "No Comercial",
-   "country": "Italy",
+   "type": "Comercial",
+   "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Alianza Multidisciplinar Para La Investigacion De Los Tumores Genitourinarios Guard",
+   "sponsor": "Asac Pharmaceutical Inmunology S.A.",
    "trials": 2,
    "type": "Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Springworks Therapeutics Inc.",
+   "sponsor": "Asoc Grupo Espanol De Investigacion En Sarcomas",
    "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
   },
   {
    "sponsor": "Asociacion Europea Y Latinoamericana SELNET Para La Investigacion En Sarcomas",
@@ -874,17 +783,31 @@
    "based": "Spain"
   },
   {
-   "sponsor": "Sumitomo Pharma America Inc.",
+   "sponsor": "Avalyn Pharma Inc.",
    "trials": 2,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "OSE Immunotherapeutics",
+   "sponsor": "Avidity Biosciences Inc.",
    "trials": 2,
    "type": "Comercial",
-   "country": "France",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Basilea Pharmaceutica International AG Allschwil",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "BioInvent International AB",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "Sweden",
    "based": "Abroad"
   },
   {
@@ -895,129 +818,17 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "NMD Pharma A/S",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "Denmark",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Insmed Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Insel Gruppe AG",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Instituto De Investigacion Sanitaria Fundacion Jimenez Diaz",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Instituto De Investigacion Sanitaria Fundacion Para La Investigacion Del Hospital Clinico De Valencia-INCLIVA",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Institut Universitari D Investigacio En Atencion Primaria Jordi Gol",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Ipsen Bioscience Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Colorado Prevention Center",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Deciphera Pharmaceuticals Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "K-Group Beta Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Klinikum der Universitaet Muenchen AöR",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Kiniksa Pharmaceuticals GmbH",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Kymera Therapeutics Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Italfarmaco S.p.A.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "Italy",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Kardigan Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Neurocrine Biosciences Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Medilink Therapeutics (Suzhou) Co. Ltd.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "China",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "Cancer Research UK",
    "trials": 2,
    "type": "No Comercial",
    "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Celgene Corp.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "United States",
    "based": "Abroad"
   },
   {
@@ -1042,112 +853,28 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Celgene Corp.",
+   "sponsor": "Colorado Prevention Center",
    "trials": 2,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Otsuka Pharmaceutical Development & Commercialization Inc.",
+   "sponsor": "Deciphera Pharmaceuticals Inc.",
    "trials": 2,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Oncomatryx Biopharma S.L.",
+   "sponsor": "Dompe' Farmaceutici S.p.A.",
    "trials": 2,
    "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Onechain Immunotherapeutics S.L.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "NovImmune S.A.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Olema Pharmaceuticals Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Eyebiotech Limited",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Grupo Espanol De Tumores Neuroendocrinos",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Idp Discovery Pharma S.L.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Hospital General Universitario Dr. Balmis",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Grupo Espanol Multidisciplinar De Melanoma",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Gruppo Oncologico Del Nord Ovest",
-   "trials": 2,
-   "type": "No Comercial",
    "country": "Italy",
    "based": "Abroad"
   },
   {
-   "sponsor": "Galapagos",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "Belgium",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Germans Trias i Pujol (IGTP)",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
    "sponsor": "Eidos Therapeutics Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Epygenix Therapeutics Inc.",
    "trials": 2,
    "type": "Comercial",
    "country": "United States",
@@ -1161,13 +888,6 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "Ellipses Pharma Limited",
    "trials": 2,
    "type": "Comercial",
@@ -1175,21 +895,84 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Dompe' Farmaceutici S.p.A.",
+   "sponsor": "Epygenix Therapeutics Inc.",
    "trials": 2,
    "type": "Comercial",
-   "country": "Italy",
+   "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Hospital Universitario La Paz",
+   "sponsor": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Eyebiotech Limited",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Fondation Franc.Cancerologie Digestive",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "France",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Frankfurter Institut Fuer Klinische Krebsforschung IKF GmbH",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Fundacio Parc Tauli",
    "trials": 2,
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Hospital Universitari De Girona Doctor Josep Trueta",
+   "sponsor": "Fundacion Geltamo",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Grupo Espanol De Investigacion En Cancer De Mama",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion PETHEMA",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Para La Gestion De La Investigacion En Salud De Sevilla",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Para La Investigacion Biomedica De Cordoba",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Para La Investigacion Biomedica Del Hospital Gregorio Maranon",
    "trials": 2,
    "type": "No Comercial",
    "country": "Spain",
@@ -1210,73 +993,339 @@
    "based": "Spain"
   },
   {
-   "sponsor": "Fundacion Geltamo",
+   "sponsor": "Galapagos",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "Belgium",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Germans Trias i Pujol (IGTP)",
    "trials": 2,
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Fundacion Para La Investigacion Biomedica Del Hospital Gregorio Maranon",
+   "sponsor": "Grupo Espanol De Tumores Neuroendocrinos",
    "trials": 2,
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Fundacion Para La Investigacion Biomedica De Cordoba",
+   "sponsor": "Grupo Espanol Multidisciplinar De Melanoma",
    "trials": 2,
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Fundacion Para La Gestion De La Investigacion En Salud De Sevilla",
+   "sponsor": "Gruppo Oncologico Del Nord Ovest",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Italy",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Hospital General Universitario Dr. Balmis",
    "trials": 2,
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Frankfurter Institut Fuer Klinische Krebsforschung IKF GmbH",
+   "sponsor": "Hospital Universitari De Girona Doctor Josep Trueta",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Hospital Universitario La Paz",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Idp Discovery Pharma S.L.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Insel Gruppe AG",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Insmed Inc.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Institut Universitari D Investigacio En Atencion Primaria Jordi Gol",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Instituto De Investigacion Sanitaria Fundacion Jimenez Diaz",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Instituto De Investigacion Sanitaria Fundacion Para La Investigacion Del Hospital Clinico De Valencia-INCLIVA",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Ipsen Bioscience Inc.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Italfarmaco S.p.A.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "Italy",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "K-Group Beta Inc.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Kardigan Inc.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Kiniksa Pharmaceuticals GmbH",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Klinikum der Universitaet Muenchen AöR",
    "trials": 2,
    "type": "No Comercial",
    "country": "Germany",
    "based": "Abroad"
   },
   {
-   "sponsor": "Fondation Franc.Cancerologie Digestive",
+   "sponsor": "Kymera Therapeutics Inc.",
    "trials": 2,
-   "type": "No Comercial",
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Medilink Therapeutics (Suzhou) Co. Ltd.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "China",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "NMD Pharma A/S",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "Denmark",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Neurocrine Biosciences Inc.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "NovImmune S.A.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "OSE Immunotherapeutics",
+   "trials": 2,
+   "type": "Comercial",
    "country": "France",
    "based": "Abroad"
   },
   {
-   "sponsor": "Fundacion PETHEMA",
+   "sponsor": "Olema Pharmaceuticals Inc.",
    "trials": 2,
-   "type": "No Comercial",
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Oncomatryx Biopharma S.L.",
+   "trials": 2,
+   "type": "Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Fundacio Parc Tauli",
+   "sponsor": "Onechain Immunotherapeutics S.L.",
    "trials": 2,
-   "type": "No Comercial",
+   "type": "Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Fundacion Grupo Espanol De Investigacion En Cancer De Mama",
+   "sponsor": "Otsuka Pharmaceutical Development & Commercialization Inc.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Puma Biotechnology Inc.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Region Midtjylland",
    "trials": 2,
    "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
+   "country": "Denmark",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Ryvu Therapeutics S.A.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "Poland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Sairopa B.V.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Seagen Inc.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Shanghai Henlius Biotech Inc.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "China",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Sling Therapeutics Inc.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Springworks Therapeutics Inc.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Sumitomo Pharma America Inc.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Swedish Orphan Biovitrum AB (publ)",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "Sweden",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Tectonic Operating Company Inc.",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Universita Degli Studi Di Milano Bicocca",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Italy",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Universitair Medisch Centrum Groningen",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "University College London",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "University Medical Center Hamburg-Eppendorf",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "University Of Cologne",
+   "trials": 2,
+   "type": "No Comercial",
+   "country": "Germany",
+   "based": "Abroad"
   },
   {
    "sponsor": "Vera Therapeutics Inc.",
    "trials": 2,
    "type": "Comercial",
    "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Viatris Innovation GmbH",
+   "trials": 2,
+   "type": "Comercial",
+   "country": "Switzerland",
    "based": "Abroad"
   },
   {
@@ -1294,66 +1343,17 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "University Of Cologne",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "University Medical Center Hamburg-Eppendorf",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Viatris Innovation GmbH",
+   "sponsor": "iOnctura SA",
    "trials": 2,
    "type": "Comercial",
    "country": "Switzerland",
    "based": "Abroad"
   },
   {
-   "sponsor": "Akero Therapeutics Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Alexion Pharmaceuticals Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Adarx Pharmaceuticals Inc.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Agomab Spain S.L.U.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "AC Immune S.A.",
-   "trials": 2,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "iTeos Belgium",
+   "sponsor": "35Pharma Inc.",
    "trials": 1,
    "type": "Comercial",
-   "country": "Belgium",
+   "country": "Canada",
    "based": "Abroad"
   },
   {
@@ -1396,6 +1396,181 @@
    "trials": 1,
    "type": "Comercial",
    "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Abivax",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "France",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Abx Advanced Biochemical Compounds - Biomedizinische Forschungsreagenzien GmbH",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Acadia Pharmaceuticals Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Accession Therapeutics Limited",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Achilles Therapeutics UK Limited",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Acrivon Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Acrotech Biopharma Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Actelion Pharmaceuticals Ltd.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Adcytherix",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "France",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Aelis Farma",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "France",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Affimed GmbH",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Aft Pharmaceuticals Limited",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "New Zealand",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Aimmune Nestle Health Science US R&D LLC",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Airna Corp.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Airway Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Ajax Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Akeso Biopharma Co. Ltd.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "China",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Akros Pharma Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Alector LLC",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Alfasigma S.p.A.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Italy",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Aligos Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Amicus Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Amsterdam UMC Stichting",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Andrea Di Marco",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Antares Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
    "based": "Abroad"
   },
   {
@@ -1455,282 +1630,604 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "T3 Pharmaceuticals AG",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "TRB CHEMEDICA INTERNATIONAL SA",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Alfasigma S.p.A.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Italy",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Aligos Therapeutics Inc.",
+   "sponsor": "Areteia Therapeutics Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Amicus Therapeutics Inc.",
+   "sponsor": "Arrivent Biopharma Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Amsterdam UMC Stichting",
+   "sponsor": "Ascendis Pharma Endocrinology Division A/S",
    "trials": 1,
-   "type": "No Comercial",
-   "country": "Netherlands",
+   "type": "Comercial",
+   "country": "Denmark",
    "based": "Abroad"
   },
   {
-   "sponsor": "Andrea Di Marco",
+   "sponsor": "Asociacion Grupo Tratamiento De Tumores Digestivos",
    "trials": 1,
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Antares Therapeutics Inc.",
+   "sponsor": "Asociacion Instituto De Investigacion Sanitaria Bioaraba",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Asociacion Instituto De Investigacion Sanitaria Biobizkaia",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Association For Innovation And Biomedical Research On Light And Image",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Portugal",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Astellas Pharma Global Development, Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Stichting TRICALS Foundation",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Swiss Group for Clinical Cancer Research",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Symbio Pharmaceuticals Ltd.",
+   "sponsor": "Astellas Pharma Inc",
    "trials": 1,
    "type": "Comercial",
    "country": "Japan",
    "based": "Abroad"
   },
   {
-   "sponsor": "Syndax Pharmaceuticals Inc.",
+   "sponsor": "Astellas Pharma Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Japan",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Astria Therapeutics Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Synnovation Therapeutics Inc.",
+   "sponsor": "Athersys, Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Synthekine Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Syros Pharmaceuticals Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "T.O.A.D. Oncology S.A.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Sk Life Science Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Sol-Gel Technologies Ltd.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Israel",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Solid Biosciences Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Solti Group",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Somagenetix AG",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Spruce Biosciences Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Spur Therapeutics Limited",
+   "sponsor": "Av7 Limited",
    "trials": 1,
    "type": "Comercial",
    "country": "United Kingdom",
    "based": "Abroad"
   },
   {
-   "sponsor": "Step Pharma",
+   "sponsor": "Avenzo Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Aveo Pharmaceuticals Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Aviadobio Limited",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Azafaros B.V.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "BIOTEST AG",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Baxalta Innovations GmbH",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Austria",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Bcn Peptides S.A.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Bergenbio ASA",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Norway",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Bicara Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Bicycletx Limited",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Bioaegis Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Biocodex",
    "trials": 1,
    "type": "Comercial",
    "country": "France",
    "based": "Abroad"
   },
   {
-   "sponsor": "Fundacion Para La Investigacion Biomedica Del Hospital Universitario La Paz",
+   "sponsor": "Biocon Biologics UK PLC",
    "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Fundacion Para La Investigacion Biomedica Hospital Infantil Universitario Nino Jesus",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Fundacion Pethema",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Fundacion Publica Andaluza Para La Investigacion De Malaga En Biomedicina Y Salud",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Fundacion Publica Andaluza para la Gestion de la Investigacion en Salud de Sevilla (FISEVI)",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Fundacion Publica Galega Instituto De Investigacion Sanitaria De Santiago De Compostela",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "GBG Forschungs GmbH",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Germany",
+   "type": "Comercial",
+   "country": "United Kingdom",
    "based": "Abroad"
   },
   {
-   "sponsor": "GCP-Service International West GmbH",
+   "sponsor": "Biodexa Limited",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Biohaven Therapeutics Ltd.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Blueprint Medicines Corp.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Bold Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Canada",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Byondis B.V.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "C4 Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "CEEGOG z.s.",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Czechia",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "CSL Behring LLC",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Calico Life Sciences LLC",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Captor Therapeutics S.A.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Poland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Cardiff University",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Cardurion Pharmaceuticals Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Care Arthritis Ltd.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Canada",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Cellcentric Limited",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Centre Leon Berard",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "France",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Centro Nacional De Investigaciones Cardiovasculares Carlos III",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Chemo Research S.L.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Chimerix Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Chugai Pharmaceutical Co. Ltd.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Japan",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Connecta Therapeutics S.L.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Consorci Sanitari De L'Alt Penedes I Garraf",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Consorzio Oncotech",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Italy",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Context Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Contineum Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "CorFlow Therapeutics AG",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Corbus Pharmaceuticals Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Corcept Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Corxel Pharmaceuticals Co. Ltd.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "China",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Cosmo Technologies Limited",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Ireland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Crescent Biopharma Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Crinetics Pharmaceuticals Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Crystalys Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Curis Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Cutiss AG",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Cyclacel Limited",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "D3 Bio (Wuxi) Co. Ltd.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "China",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Daiichi Sankyo Europe GmbH",
    "trials": 1,
    "type": "Comercial",
    "country": "Germany",
    "based": "Abroad"
   },
   {
-   "sponsor": "Fundacion Casa Del Corazon",
+   "sponsor": "Delcath Systems Inc.",
    "trials": 1,
-   "type": "No Comercial",
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Denali Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Diamedica Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Dianthus Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Diater Laboratorio De Diagnostico Y Aplicaciones Terapeuticas S.A.",
+   "trials": 1,
+   "type": "Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Fundacion De Investigacion Biomedica De Salamanca",
+   "sponsor": "Disc Medicine Inc.",
    "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
   },
   {
-   "sponsor": "Fundacion Epic",
+   "sponsor": "Dren Bio 01 Inc.",
    "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
   },
   {
-   "sponsor": "Fundacion Fls De Lucha Contra El Sida Las Enfermedades Infecciosas Y La Promocion De La Salud Y La C",
+   "sponsor": "Duke Street Bio Limited",
    "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
   },
   {
-   "sponsor": "Fundacion Instituto De Investigacion Sanitaria Aragon",
+   "sponsor": "Dyne Therapeutics Inc.",
    "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
   },
   {
-   "sponsor": "Fundacion Instituto De Investigacion Sanitaria De Navarra",
+   "sponsor": "Eleva GmbH",
    "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
+   "type": "Comercial",
+   "country": "Germany",
+   "based": "Abroad"
   },
   {
-   "sponsor": "Fundacion Oncosur",
+   "sponsor": "Elion Therapeutics Inc.",
    "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
   },
   {
-   "sponsor": "Fundacion Para La Formacion E Investigacion Sanitaria De La Region De Murcia",
+   "sponsor": "Elpida Therapeutics SPC",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Enanta Pharmaceuticals Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Engene Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Canada",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Enliven Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Epics Therapeutics",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Belgium",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Epizyme Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Erasca Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Essa Pharma Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "European Uro-Oncology Group Stichting",
    "trials": 1,
    "type": "No Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Exciva GmbH",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Exelixis Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Ferrer Internacional S.A.",
+   "trials": 1,
+   "type": "Comercial",
    "country": "Spain",
    "based": "Spain"
   },
@@ -1791,171 +2288,171 @@
    "based": "Spain"
   },
   {
-   "sponsor": "Vor Biopharma Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Voronoi Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Korea, Republic of",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Washington University School Of Medicine",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "X4 Pharmaceuticals Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Xenon Pharmaceuticals Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Canada",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Xentria Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Xinnate AB",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Sweden",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Zealand Pharma A/S",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Denmark",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Elion Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Elpida Therapeutics SPC",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Enanta Pharmaceuticals Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Engene Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Canada",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Enliven Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Epics Therapeutics",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Belgium",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Epizyme Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Erasca Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Grupo Espanol De Investigacion En Cancer De Ovario",
+   "sponsor": "Fundacion Casa Del Corazon",
    "trials": 1,
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Grupo Espanol De Investigacion En Neurooncologia",
+   "sponsor": "Fundacion De Investigacion Biomedica De Salamanca",
    "trials": 1,
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Grupo Espanol De Leucemia Mieloide Cronica (GELMC)",
+   "sponsor": "Fundacion Epic",
    "trials": 1,
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Disc Medicine Inc.",
+   "sponsor": "Fundacion Fls De Lucha Contra El Sida Las Enfermedades Infecciosas Y La Promocion De La Salud Y La C",
    "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Instituto De Investigacion Sanitaria Aragon",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Instituto De Investigacion Sanitaria De Navarra",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Oncosur",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Para La Formacion E Investigacion Sanitaria De La Region De Murcia",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Para La Investigacion Biomedica Del Hospital Universitario La Paz",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Para La Investigacion Biomedica Hospital Infantil Universitario Nino Jesus",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Pethema",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Publica Andaluza Para La Investigacion De Malaga En Biomedicina Y Salud",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Publica Andaluza para la Gestion de la Investigacion en Salud de Sevilla (FISEVI)",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Publica Galega Instituto De Investigacion Sanitaria De Santiago De Compostela",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "GBG Forschungs GmbH",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Germany",
    "based": "Abroad"
   },
   {
-   "sponsor": "Dren Bio 01 Inc.",
+   "sponsor": "GCP-Service International West GmbH",
    "trials": 1,
    "type": "Comercial",
-   "country": "United States",
+   "country": "Germany",
    "based": "Abroad"
   },
   {
-   "sponsor": "Duke Street Bio Limited",
+   "sponsor": "GPOH gGmbH",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "GSK PLC",
    "trials": 1,
    "type": "Comercial",
    "country": "United Kingdom",
    "based": "Abroad"
   },
   {
-   "sponsor": "Dyne Therapeutics Inc.",
+   "sponsor": "GWT-Tud GmbH",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Galapagos NV",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Galderma S.A.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Gedeon Richter Iberica S.A.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Generate Biomedicines Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Eleva GmbH",
+   "sponsor": "Genethon",
    "trials": 1,
-   "type": "Comercial",
-   "country": "Germany",
+   "type": "No Comercial",
+   "country": "France",
    "based": "Abroad"
   },
   {
@@ -2015,168 +2512,42 @@
    "based": "Spain"
   },
   {
-   "sponsor": "GPOH gGmbH",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "GSK PLC",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "GWT-Tud GmbH",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Galapagos NV",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Galderma S.A.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Gedeon Richter Iberica S.A.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Generate Biomedicines Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Genethon",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "France",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "ITM Solucin GmbH",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Iambic Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Ifom Istituto Fondazione Di Oncologia Molecolare Ets In Breve Ifom Ets",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Italy",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Iksuda Therapeutics Limited",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Imbria Pharmaceuticals Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Immuneering Corp.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Imperial College London Limited",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Incyte Biosciences International S.a.r.l.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "HepaRegeniX GmbH",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Highlight Therapeutics S.L.",
+   "sponsor": "Grupo Espanol De Investigacion En Cancer De Ovario",
    "trials": 1,
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Horizon Therapeutics Ireland Designated Activity Company",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Ireland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Hospital Universitario De Fuenlabrada",
+   "sponsor": "Grupo Espanol De Investigacion En Neurooncologia",
    "trials": 1,
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Hospital Universitario Ramon Y Cajal",
+   "sponsor": "Grupo Espanol De Leucemia Mieloide Cronica (GELMC)",
    "trials": 1,
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Hutchmed Ltd.",
+   "sponsor": "Grupo Espanol De Trabajo En Enfermedad De Crohn y Colitis Ulcerosa",
    "trials": 1,
-   "type": "Comercial",
-   "country": "China",
-   "based": "Abroad"
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
   },
   {
-   "sponsor": "IGI Therapeutics S.A.",
+   "sponsor": "Grupo Espanol De Trasplante Hematopoyetico Y Terapia Celular",
    "trials": 1,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
   },
   {
-   "sponsor": "IIS La Fe",
+   "sponsor": "Grupo Espanol De Tratamiento De Tumores De Cabeza Y Cuello",
    "trials": 1,
    "type": "No Comercial",
    "country": "Spain",
@@ -2239,228 +2610,116 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Essa Pharma Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "European Uro-Oncology Group Stichting",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Exciva GmbH",
+   "sponsor": "HepaRegeniX GmbH",
    "trials": 1,
    "type": "Comercial",
    "country": "Germany",
    "based": "Abroad"
   },
   {
-   "sponsor": "Exelixis Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Ferrer Internacional S.A.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Grupo Espanol De Trabajo En Enfermedad De Crohn y Colitis Ulcerosa",
+   "sponsor": "Highlight Therapeutics S.L.",
    "trials": 1,
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Grupo Espanol De Trasplante Hematopoyetico Y Terapia Celular",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Grupo Espanol De Tratamiento De Tumores De Cabeza Y Cuello",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Cosmo Technologies Limited",
+   "sponsor": "Horizon Therapeutics Ireland Designated Activity Company",
    "trials": 1,
    "type": "Comercial",
    "country": "Ireland",
    "based": "Abroad"
   },
   {
-   "sponsor": "Crescent Biopharma Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Crinetics Pharmaceuticals Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Crystalys Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Curis Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Cutiss AG",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Cyclacel Limited",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "D3 Bio (Wuxi) Co. Ltd.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "China",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Consorci Sanitari De L'Alt Penedes I Garraf",
+   "sponsor": "Hospital Universitario De Fuenlabrada",
    "trials": 1,
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Consorzio Oncotech",
+   "sponsor": "Hospital Universitario Ramon Y Cajal",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Hutchmed Ltd.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "China",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "IGI Therapeutics S.A.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "IIS La Fe",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "ITM Solucin GmbH",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Iambic Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Ifom Istituto Fondazione Di Oncologia Molecolare Ets In Breve Ifom Ets",
    "trials": 1,
    "type": "No Comercial",
    "country": "Italy",
    "based": "Abroad"
   },
   {
-   "sponsor": "Context Therapeutics Inc.",
+   "sponsor": "Iksuda Therapeutics Limited",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Imbria Pharmaceuticals Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Contineum Therapeutics Inc.",
+   "sponsor": "Immuneering Corp.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "CorFlow Therapeutics AG",
+   "sponsor": "Imperial College London Limited",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Incyte Biosciences International S.a.r.l.",
    "trials": 1,
    "type": "Comercial",
    "country": "Switzerland",
    "based": "Abroad"
-  },
-  {
-   "sponsor": "Corbus Pharmaceuticals Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Corcept Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Corxel Pharmaceuticals Co. Ltd.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "China",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Instituto de investigación en Oncología  radioterápica FEOR (Fundación Española de Oncología  RT)",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Intas Pharmaceuticals Limited",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "India",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Integrative Research Laboratories Sweden AB",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Sweden",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Io Biotech ApS",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Denmark",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Ipsen Innovation",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "France",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Chimerix Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Chugai Pharmaceutical Co. Ltd.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Japan",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Connecta Therapeutics S.L.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
   },
   {
    "sponsor": "Inhibikase Therapeutics Inc.",
@@ -2519,115 +2778,52 @@
    "based": "Spain"
   },
   {
-   "sponsor": "Laboratorios Farmaceuticos Rovi S.A.",
+   "sponsor": "Instituto de investigación en Oncología  radioterápica FEOR (Fundación Española de Oncología  RT)",
    "trials": 1,
-   "type": "Comercial",
+   "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Laboratorios Ojer Pharma S.L.",
+   "sponsor": "Intas Pharmaceuticals Limited",
    "trials": 1,
    "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
+   "country": "India",
+   "based": "Abroad"
   },
   {
-   "sponsor": "Laboratorios Salvat S.A.",
+   "sponsor": "Integrative Research Laboratories Sweden AB",
    "trials": 1,
    "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
+   "country": "Sweden",
+   "based": "Abroad"
   },
   {
-   "sponsor": "Leo Pharma A/S",
+   "sponsor": "Io Biotech ApS",
    "trials": 1,
    "type": "Comercial",
    "country": "Denmark",
    "based": "Abroad"
   },
   {
-   "sponsor": "Leonabio Inc.",
+   "sponsor": "Ipsen Innovation",
    "trials": 1,
    "type": "Comercial",
-   "country": "United States",
+   "country": "France",
    "based": "Abroad"
   },
   {
-   "sponsor": "Leukos Biotech S.L.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Liquidia Technologies Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Longboard Pharmaceuticals Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Kartos Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Karuna Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Kite Pharma Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Klinikum Der Universitat Munchen AöR",
+   "sponsor": "Istituto Romagnolo Per Lo Studio Dei Tumori Dino Amadori IRST S.r.l.",
    "trials": 1,
    "type": "No Comercial",
-   "country": "Germany",
+   "country": "Italy",
    "based": "Abroad"
   },
   {
-   "sponsor": "Krystal Biotech Inc.",
+   "sponsor": "Italian Sarcoma Group",
    "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "LAVA Therapeutics N.V.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "LFB-Biotechnologies",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "France",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Laboratoires Thea",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "France",
+   "type": "No Comercial",
+   "country": "Italy",
    "based": "Abroad"
   },
   {
@@ -2687,227 +2883,115 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Daiichi Sankyo Europe GmbH",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Delcath Systems Inc.",
+   "sponsor": "Kartos Therapeutics Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Denali Therapeutics Inc.",
+   "sponsor": "Karuna Therapeutics Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Diamedica Therapeutics Inc.",
+   "sponsor": "Kite Pharma Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Dianthus Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Diater Laboratorio De Diagnostico Y Aplicaciones Terapeuticas S.A.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Istituto Romagnolo Per Lo Studio Dei Tumori Dino Amadori IRST S.r.l.",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Italy",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Italian Sarcoma Group",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Italy",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Mural Oncology Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "NHS Tayside",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Neuraxpharm Pharmaceuticals S.L.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Neuron23 Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Newave Pharmaceutical Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Nimbus Wadjet Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Nord Ostdeutsche Gesellschaft Fuer Gynaekologische Onkologie e.V.",
+   "sponsor": "Klinikum Der Universitat Munchen AöR",
    "trials": 1,
    "type": "No Comercial",
    "country": "Germany",
    "based": "Abroad"
   },
   {
-   "sponsor": "NovImmune SA",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Micurx Pharmaceuticals Inc.",
+   "sponsor": "Krystal Biotech Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Milestone Pharmaceuticals Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Canada",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Mirati Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Moderna Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Modex Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Moleculin Biotech Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "MonTa Biosciences ApS",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Denmark",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Municipal Institute Of Medical Investigation",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Mediar Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Medibiofarma S.L.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Medical University Of Gdansk",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Poland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Menarini Ricerche S.p.A.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Italy",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Merida Biosciences Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Merus B.V.",
+   "sponsor": "LAVA Therapeutics N.V.",
    "trials": 1,
    "type": "Comercial",
    "country": "Netherlands",
    "based": "Abroad"
   },
   {
-   "sponsor": "Merz Therapeutics GmbH",
+   "sponsor": "LFB-Biotechnologies",
    "trials": 1,
    "type": "Comercial",
-   "country": "Germany",
+   "country": "France",
    "based": "Abroad"
   },
   {
-   "sponsor": "Mestag Therapeutics Limited",
+   "sponsor": "Laboratoires Thea",
    "trials": 1,
    "type": "Comercial",
-   "country": "United Kingdom",
+   "country": "France",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Laboratorios Farmaceuticos Rovi S.A.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Laboratorios Ojer Pharma S.L.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Laboratorios Salvat S.A.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Leo Pharma A/S",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Denmark",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Leonabio Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Leukos Biotech S.L.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Liquidia Technologies Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Longboard Pharmaceuticals Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
    "based": "Abroad"
   },
   {
@@ -2967,171 +3051,171 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Calico Life Sciences LLC",
+   "sponsor": "Mediar Therapeutics Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Captor Therapeutics S.A.",
+   "sponsor": "Medibiofarma S.L.",
    "trials": 1,
    "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Medical University Of Gdansk",
+   "trials": 1,
+   "type": "No Comercial",
    "country": "Poland",
    "based": "Abroad"
   },
   {
-   "sponsor": "Cardiff University",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Cardurion Pharmaceuticals Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Care Arthritis Ltd.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Canada",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Cellcentric Limited",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Centre Leon Berard",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "France",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Centro Nacional De Investigaciones Cardiovasculares Carlos III",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Biodexa Limited",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Biohaven Therapeutics Ltd.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Blueprint Medicines Corp.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Bold Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Canada",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Byondis B.V.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "C4 Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "CEEGOG z.s.",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Czechia",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "CSL Behring LLC",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Oils4cure S.L.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Olatec Therapeutics LLC",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Omikron Italia S.r.l.",
+   "sponsor": "Menarini Ricerche S.p.A.",
    "trials": 1,
    "type": "Comercial",
    "country": "Italy",
    "based": "Abroad"
   },
   {
-   "sponsor": "Oncoinvent Solutions AS",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Norway",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Oncomatryx Biopharma S.A.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Bioaegis Therapeutics Inc.",
+   "sponsor": "Merida Biosciences Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Biocodex",
+   "sponsor": "Merus B.V.",
    "trials": 1,
    "type": "Comercial",
-   "country": "France",
+   "country": "Netherlands",
    "based": "Abroad"
   },
   {
-   "sponsor": "Biocon Biologics UK PLC",
+   "sponsor": "Merz Therapeutics GmbH",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Mestag Therapeutics Limited",
    "trials": 1,
    "type": "Comercial",
    "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Micurx Pharmaceuticals Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Milestone Pharmaceuticals Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Canada",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Mirati Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Moderna Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Modex Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Moleculin Biotech Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "MonTa Biosciences ApS",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Denmark",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Municipal Institute Of Medical Investigation",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Mural Oncology Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "NHS Tayside",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Neuraxpharm Pharmaceuticals S.L.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Neuron23 Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Newave Pharmaceutical Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Nimbus Wadjet Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Nord Ostdeutsche Gesellschaft Fuer Gynaekologische Onkologie e.V.",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "NovImmune SA",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Switzerland",
    "based": "Abroad"
   },
   {
@@ -3191,56 +3275,140 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Pyxis Oncology Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Quetzal Therapeutics LLC",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Qurient Co. Ltd.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Korea, Republic of",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Recordati AG",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Region Oerebro Laen",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Sweden",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Remab Therapeutics S.L.",
+   "sponsor": "Oils4cure S.L.",
    "trials": 1,
    "type": "Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Remegen Co. Ltd.",
+   "sponsor": "Olatec Therapeutics LLC",
    "trials": 1,
-   "type": "No Comercial",
-   "country": "China",
+   "type": "Comercial",
+   "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Renaissance Pharma Limited",
+   "sponsor": "Omikron Italia S.r.l.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Italy",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Oncoinvent Solutions AS",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Norway",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Oncomatryx Biopharma S.A.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Oncusp Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "One-carbon Therapeutics AB",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Sweden",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Onkure Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Ono Pharmaceutical Co. Ltd.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Japan",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Oruka Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Othair Prothena Limited",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Ireland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "PTC Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Paion Pharma GmbH",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Parnassia Groep B.V.",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Pethema Fundacion",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Pharmacosmos A/S",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Denmark",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Pharmanutra S.p.A.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Italy",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Pharmazz EU Limited",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Ireland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Pharming Technologies B.V.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Pheon Therapeutics Limited",
    "trials": 1,
    "type": "Comercial",
    "country": "United Kingdom",
@@ -3303,283 +3471,59 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Paion Pharma GmbH",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Parnassia Groep B.V.",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Pethema Fundacion",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Pharmacosmos A/S",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Denmark",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Pharmanutra S.p.A.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Italy",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Pharmazz EU Limited",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Ireland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Pharming Technologies B.V.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Pheon Therapeutics Limited",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Chemo Research S.L.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Oncusp Therapeutics Inc.",
+   "sponsor": "Pyxis Oncology Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "One-carbon Therapeutics AB",
+   "sponsor": "Quetzal Therapeutics LLC",
    "trials": 1,
    "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Qurient Co. Ltd.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Korea, Republic of",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Recordati AG",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Region Oerebro Laen",
+   "trials": 1,
+   "type": "No Comercial",
    "country": "Sweden",
    "based": "Abroad"
   },
   {
-   "sponsor": "Onkure Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Ono Pharmaceutical Co. Ltd.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Japan",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Oruka Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Othair Prothena Limited",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Ireland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "PTC Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Bcn Peptides S.A.",
+   "sponsor": "Remab Therapeutics S.L.",
    "trials": 1,
    "type": "Comercial",
    "country": "Spain",
    "based": "Spain"
   },
   {
-   "sponsor": "Bergenbio ASA",
+   "sponsor": "Remegen Co. Ltd.",
    "trials": 1,
-   "type": "Comercial",
-   "country": "Norway",
+   "type": "No Comercial",
+   "country": "China",
    "based": "Abroad"
   },
   {
-   "sponsor": "Bicara Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Bicycletx Limited",
+   "sponsor": "Renaissance Pharma Limited",
    "trials": 1,
    "type": "Comercial",
    "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Scholar Rock Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Schrodinger Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Scorpion Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Secura Bio Limited",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Ireland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Athersys, Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Av7 Limited",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Avenzo Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Aveo Pharmaceuticals Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Aviadobio Limited",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Azafaros B.V.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "BIOTEST AG",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Baxalta Innovations GmbH",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Austria",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Asociacion Grupo Tratamiento De Tumores Digestivos",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Asociacion Instituto De Investigacion Sanitaria Bioaraba",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Asociacion Instituto De Investigacion Sanitaria Biobizkaia",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Association For Innovation And Biomedical Research On Light And Image",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Portugal",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Astellas Pharma Global Development, Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Astellas Pharma Inc",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Japan",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Astellas Pharma Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Japan",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Astria Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
    "based": "Abroad"
   },
   {
@@ -3639,115 +3583,192 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Universitaetsspital Basel",
+   "sponsor": "Scholar Rock Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Schrodinger Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Scorpion Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Secura Bio Limited",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Ireland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Sk Life Science Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Sol-Gel Technologies Ltd.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Israel",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Solid Biosciences Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Solti Group",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Somagenetix AG",
    "trials": 1,
    "type": "No Comercial",
    "country": "Switzerland",
    "based": "Abroad"
   },
   {
-   "sponsor": "University Medical Center Groningen",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Ziekenhuis Aan De Stroom",
-   "trials": 1,
-   "type": "No Comercial",
-   "country": "Belgium",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Zydus Therapeutics Inc.",
+   "sponsor": "Spruce Biosciences Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Zymeworks Bc Inc.",
+   "sponsor": "Spur Therapeutics Limited",
    "trials": 1,
    "type": "Comercial",
-   "country": "Canada",
+   "country": "United Kingdom",
    "based": "Abroad"
   },
   {
-   "sponsor": "Zymeworks Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Canada",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "35Pharma Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Canada",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Abivax",
+   "sponsor": "Step Pharma",
    "trials": 1,
    "type": "Comercial",
    "country": "France",
    "based": "Abroad"
   },
   {
-   "sponsor": "Tubulis GmbH",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Tyra Biosciences Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "UCB Biosciences Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "USWM Ct LLC",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "UZ Leuven",
+   "sponsor": "Stichting TRICALS Foundation",
    "trials": 1,
    "type": "No Comercial",
-   "country": "Belgium",
+   "country": "Netherlands",
    "based": "Abroad"
   },
   {
-   "sponsor": "Ultragenyx Pharmaceutical Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "United Therapeutics Corp.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Universitaetsklinikum Muenster AöR",
+   "sponsor": "Swiss Group for Clinical Cancer Research",
    "trials": 1,
    "type": "No Comercial",
-   "country": "Germany",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Symbio Pharmaceuticals Ltd.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Japan",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Syndax Pharmaceuticals Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Synnovation Therapeutics Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Synthekine Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Syros Pharmaceuticals Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "T.O.A.D. Oncology S.A.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "T3 Pharmaceuticals AG",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "TRB CHEMEDICA INTERNATIONAL SA",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "TargED Biopharmaceuticals B.V.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Telios Pharma Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Terns Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Terremoto Biosciences Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Teva Branded Pharmaceutical Products R&D, Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
    "based": "Abroad"
   },
   {
@@ -3807,60 +3828,116 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Areteia Therapeutics Inc.",
+   "sponsor": "Tubulis GmbH",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Tyra Biosciences Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Arrivent Biopharma Inc.",
+   "sponsor": "UCB Biosciences Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Ascendis Pharma Endocrinology Division A/S",
+   "sponsor": "USWM Ct LLC",
    "trials": 1,
    "type": "Comercial",
-   "country": "Denmark",
+   "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "TargED Biopharmaceuticals B.V.",
+   "sponsor": "UZ Leuven",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Belgium",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Ultragenyx Pharmaceutical Inc.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "United Therapeutics Corp.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Universitaetsklinikum Muenster AöR",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Universitaetsspital Basel",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "University Medical Center Groningen",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "University Of Oxford",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Urogen Pharma Ltd.",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Israel",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Vaderis Therapeutics AG",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "VarmX B.V.",
    "trials": 1,
    "type": "Comercial",
    "country": "Netherlands",
    "based": "Abroad"
   },
   {
-   "sponsor": "Telios Pharma Inc.",
+   "sponsor": "Vedanta Biosciences Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Terns Inc.",
+   "sponsor": "Venter Pharma S.L.",
    "trials": 1,
    "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Terremoto Biosciences Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Teva Branded Pharmaceutical Products R&D, Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
+   "country": "Spain",
+   "based": "Spain"
   },
   {
    "sponsor": "VeriGraft AB",
@@ -3919,171 +3996,94 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Akros Pharma Inc.",
+   "sponsor": "Vor Biopharma Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Alector LLC",
+   "sponsor": "Voronoi Inc.",
    "trials": 1,
    "type": "Comercial",
-   "country": "United States",
+   "country": "Korea, Republic of",
    "based": "Abroad"
   },
   {
-   "sponsor": "University Of Oxford",
+   "sponsor": "Washington University School Of Medicine",
    "trials": 1,
    "type": "No Comercial",
-   "country": "United Kingdom",
+   "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Urogen Pharma Ltd.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Israel",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Vaderis Therapeutics AG",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "VarmX B.V.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Vedanta Biosciences Inc.",
+   "sponsor": "X4 Pharmaceuticals Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Venter Pharma S.L.",
+   "sponsor": "Xenon Pharmaceuticals Inc.",
    "trials": 1,
    "type": "Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Aelis Farma",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "France",
+   "country": "Canada",
    "based": "Abroad"
   },
   {
-   "sponsor": "Affimed GmbH",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Aft Pharmaceuticals Limited",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "New Zealand",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Aimmune Nestle Health Science US R&D LLC",
+   "sponsor": "Xentria Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Airna Corp.",
+   "sponsor": "Xinnate AB",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Sweden",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Zealand Pharma A/S",
+   "trials": 1,
+   "type": "Comercial",
+   "country": "Denmark",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Ziekenhuis Aan De Stroom",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Belgium",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Zydus Therapeutics Inc.",
    "trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
-   "sponsor": "Airway Therapeutics Inc.",
+   "sponsor": "Zymeworks Bc Inc.",
    "trials": 1,
    "type": "Comercial",
-   "country": "United States",
+   "country": "Canada",
    "based": "Abroad"
   },
   {
-   "sponsor": "Ajax Therapeutics Inc.",
+   "sponsor": "Zymeworks Inc.",
    "trials": 1,
    "type": "Comercial",
-   "country": "United States",
+   "country": "Canada",
    "based": "Abroad"
   },
   {
-   "sponsor": "Akeso Biopharma Co. Ltd.",
+   "sponsor": "iTeos Belgium",
    "trials": 1,
    "type": "Comercial",
-   "country": "China",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Abx Advanced Biochemical Compounds - Biomedizinische Forschungsreagenzien GmbH",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Acadia Pharmaceuticals Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Accession Therapeutics Limited",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Achilles Therapeutics UK Limited",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Acrivon Therapeutics Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Acrotech Biopharma Inc.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Actelion Pharmaceuticals Ltd.",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "Switzerland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Adcytherix",
-   "trials": 1,
-   "type": "Comercial",
-   "country": "France",
+   "country": "Belgium",
    "based": "Abroad"
   }
  ]

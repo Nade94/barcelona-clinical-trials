@@ -1,0 +1,36 @@
+hospital,lat,lon,source,note
+Vall d'Hebron,41.42803,2.14069,"OpenStreetMap: Hospital Universitari Vall d'Hebron, Plaça de Zurbaran, Montbau",
+Hospital Clínic,41.38945,2.15228,"OpenStreetMap: Hospital Clínic, Carrer del Rosselló, l'Antiga Esquerra de l'Eixample",
+Hospital de Sant Pau,41.41398,2.17555,"OpenStreetMap: Hospital de la Santa Creu i Sant Pau, Carrer de la Torre Vélez",
+ICO L'Hospitalet,41.34528,2.1113,"OpenStreetMap: Hospital Duran i Reynals, 199-203, Avinguda de la Granvia de l'Hospitalet",
+Hospital del Mar,41.38371,2.19396,OpenStreetMap: Hospital del Mar,
+Germans Trias i Pujol,41.48121,2.23765,"OpenStreetMap: Hospital Universitari Germans Trias i Pujol, Carretera de Canyet, Canyet",
+Hospital Sant Joan de Déu,41.38438,2.10194,"OpenStreetMap: Hospital Sant Joan de Déu, 2, Passeig de Sant Joan de Déu",
+ICO Badalona,41.48121,2.23765,"same campus as Germans Trias (Can Ruti), OpenStreetMap",shares the spot with Germans Trias i Pujol
+Hospital de Bellvitge,41.34536,2.10479,"OpenStreetMap: Hospital Universitari de Bellvitge, Carrer Major, Bellvitge, Districte VI",
+Parc Taulí (Sabadell),41.55672,2.1094,"OpenStreetMap: Hospital Parc Taulí, Carrer de Vidal, la Creu Alta, Sabadell",
+HM Delfos,41.41338,2.14288,"OpenStreetMap: Hospital HM Delfos, Avinguda de Vallcarca, Vallcarca",
+Hospital Quirónsalud Barcelona,41.41583,2.13845,"OpenStreetMap: Hospital Quironsalud, 5,7, Plaça d'Alfonso Comín, els Penitents",
+Quirónsalud Dexeus,41.38482,2.12577,"OpenStreetMap: Hospital Universitari Quirón Dexeus, Carrer de Sabino Arana, la Maternitat",
+Hospital General de Catalunya,41.47492,2.04464,"OpenStreetMap: Hospital General de Catalunya, Carrer de Pedro i Pons, Mira-sol",
+Mútua Terrassa,41.5636,2.0118,Tigar's prototype (OpenStreetMap matched the insurer's office),
+Althaia (Manresa),41.73486,1.82505,OpenStreetMap: Centre hospitalari Althaia,
+Fundació Puigvert,41.4129,2.17218,"OpenStreetMap: Fundació Puigvert, Carrer de Cartagena, el Guinardó, Horta-Guinardó",
+"Primary care (CAP, EAP)",,,,"many primary care centres, no single address; not on the map"
+Hospital de Terrassa (CST),41.55673,2.05267,"OpenStreetMap: Hospital de Terrassa, Accés a l'Hospital de Terrassa, Torrebonica",
+Centro Médico Teknon,41.40641,2.12787,OpenStreetMap: Clínica Teknon,
+Fundació ACE,41.38603,2.13505,"OpenStreetMap: Unitat d'Atenció Diürna - Fundació ACE, 117, Carrer de Numància, les Corts",
+Hospital de Mataró (Maresme),41.55575,2.43037,"OpenStreetMap: Hospital De Mataró, Carretera de Cirera, Can Serra, Mataró, Maresme",
+Barraquer,41.39701,2.14611,"OpenStreetMap: Centro de Oftalmología Barraquer, 314, Carrer de Muntaner, Galvany",
+Hospital de Granollers,41.61365,2.29552,"OpenStreetMap: Plaça Hospital General Granollers, Bellavista, Granollers, Vallès Oriental",
+Instituto Oncológico Dr Rosell,41.38482,2.12577,"inside Hospital Universitari Dexeus, OpenStreetMap",shares the spot with Quirónsalud Dexeus
+BarcelonaBeta Brain Research Center,41.38907,2.1903,OpenStreetMap: Wellington 30 (Fundació Pasqual Maragall),
+Hestia Palau,41.41008,2.1724,"OpenStreetMap: Hestia Palau, Travessera de Gràcia, el Baix Guinardó, Horta-Guinardó",
+Hospital Moisès Broggi (Sant Joan Despí),41.37374,2.07127,"OpenStreetMap: Hospital Moisès Broggi, Carrer d'Oriol Martorell, Residencial Sant Joan",
+Sant Pere Claver,41.37306,2.17338,"OpenStreetMap: Fundació sanitaria Sant Pere Claver, Carrer de Puig i Xoriguer",
+Hospital de Vic,41.93693,2.26014,"OpenStreetMap: Hospital Universitari de Vic, 1, Carrer d'en Francesc Pla ""El Vigatà"", Vic",
+Parc Sanitari Sant Joan de Déu (Sant Boi),41.3528,2.03389,"OpenStreetMap: Parc Sanitari Sant Joan de Déu, Carrer de Lleida, Marianao",
+Germanes Hospitalàries,41.4258,2.14062,"OpenStreetMap: Hospital Sant Rafael, Barcelona","REec groups 2 sites under this name: Hospital Sant Rafael (Barcelona) and Benito Menni (Sant Boi, 41.34979, 2.03724); placed at Sant Rafael"
+Clínica Respira Dr Juanola,41.54075,2.44089,"OpenStreetMap: Respira, Carrer d'Argentona 84, Mataró 08302",
+Centre Sociosanitari Sant Jordi,,,,"address not confirmed (Vall d'Hebron social care network, Barcelona north); not on the map"
+Hospital Sant Joan de Déu (Martorell),41.4717,1.92037,"OpenStreetMap: Sant Joan de Déu, 1-3, Avinguda de les Mancomunitats Comarcals",

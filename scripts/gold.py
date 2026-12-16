@@ -1,6 +1,6 @@
 """Gold: the small tables the interactive post reads, rebuilt from silver on every run.
 
-    data/gold/hospitals.json         latest day: trials per hospital, by site status
+    data/gold/hospitals.json         latest day: trials per hospital, by site status, with lat and lon
     data/gold/hospitals_by_day.json  the same counts for every day (for trends)
     data/gold/new.json               trials new since the latest earlier day
     data/gold/sponsors.json          latest day: trials per sponsor, type and country
@@ -22,6 +22,7 @@ import rules
 ROOT = Path(__file__).resolve().parent.parent
 SILVER = ROOT / "data" / "silver"
 GOLD = ROOT / "data" / "gold"
+LOCATIONS = ROOT / "data" / "reference" / "hospital_locations.csv"   # where each clean hospital is, for the map
 
 STATUS_KEYS = {"Activo": "active", "No iniciado": "not_started", "Finalizado": "finished"}
 
@@ -50,12 +51,26 @@ def hospital_counts(sites):
             table[col] = 0
     table = table[list(STATUS_KEYS.values())]
     table["total"] = table.sum(axis=1)
-    return table.sort_values(["total", "not_started"], ascending=False).reset_index()
+    table = table.reset_index()
+    # ties broken by name, so every machine (laptop, GitHub) writes the same order
+    return table.sort_values(["total", "not_started", "hospital"], ascending=[False, False, True]).reset_index(drop=True)
+
+
+def add_locations(table):
+    """Join lat and lon from data/reference/hospital_locations.csv (one row per clean hospital name).
+    A hospital with no row, or an empty row, gets lat and lon None: it stays in the list, off the map."""
+    places = pd.read_csv(LOCATIONS)[["hospital", "lat", "lon"]]
+    missing = sorted(set(table["hospital"]) - set(places["hospital"]))
+    if missing:
+        print(f"  warning: no row in hospital_locations.csv for {missing}; add them to put them on the map")
+    table = table.merge(places, on="hospital", how="left")
+    return table.astype(object).where(table.notna(), None)    # NaN is not valid JSON; None becomes null
 
 
 def build_hospitals(day):
     sites = load(day, "sites")
     unmatched = sites["hospital"].str.startswith("Other: ")
+    table = add_locations(hospital_counts(sites))
     return {
         "snapshot_date": day,
         "base": {
@@ -63,8 +78,9 @@ def build_hospitals(day):
             "trial_hospital_pairs": len(sites),
             "pairs_without_a_matched_hospital": int(unmatched.sum()),
             "hospitals": int(sites.loc[~unmatched, "hospital"].nunique()),
+            "hospitals_on_map": int(table["lat"].notna().sum()),
         },
-        "hospitals": hospital_counts(sites).to_dict(orient="records"),
+        "hospitals": table.to_dict(orient="records"),
     }
 
 
@@ -119,8 +135,9 @@ def build_sponsors(day):
                      .agg(trials=("IDENTIFICADOR", "nunique"),
                           country=("PAIS", lambda s: s.mode()[0] if s.notna().any() else None))
                      .join(types.rename("type"))
-                     .sort_values("trials", ascending=False)
-                     .reset_index())
+                     .reset_index()
+                     .sort_values(["trials", "sponsor"], ascending=[False, True])   # ties by name: same order everywhere
+                     .reset_index(drop=True))
     table["based"] = table["country"].map(lambda c: "Spain" if c == "Spain" else "Abroad")
     return {
         "snapshot_date": day,
