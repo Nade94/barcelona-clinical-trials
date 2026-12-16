@@ -3,6 +3,7 @@ name: Daily refresh
 on:
   schedule:
     - cron: "17 6 * * *"    # every day at 06:17 UTC (07:17 in Barcelona in winter); off minute 0, where GitHub delays or drops runs. Re-pushed 16 Dec so GitHub registers the schedule
+    - cron: "7,37 12 * * *"  # TEMPORARY test 16 Dec: does GitHub fire the schedule at all? Remove after the test
   workflow_dispatch:        # can also be started by hand from the Actions tab
 
 permissions:
