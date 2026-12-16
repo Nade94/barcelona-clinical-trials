@@ -4,6 +4,7 @@
     data/gold/hospitals_by_day.json  the same counts for every day (for trends)
     data/gold/new.json               trials new since the latest earlier day
     data/gold/sponsors.json          latest day: trials per sponsor, type and country
+    data/gold/sponsor_hospitals.json latest day: trials per sponsor and hospital, by site status (the map's company picker)
 
 Every file says which day it describes and what its numbers are counted out of
 (decision 30 Nov: every number shows its base).
@@ -147,6 +148,32 @@ def build_sponsors(day):
     }
 
 
+def build_sponsor_hospitals(day):
+    """One row per sponsor and hospital: that sponsor's trials there, by site status.
+    REec gives one sponsor per trial, so each trial and hospital pair lands in exactly one row."""
+    sites = load(day, "sites")
+    sites = sites[~sites["hospital"].str.startswith("Other: ")]
+    pairs = sites.merge(load(day, "sponsors")[["IDENTIFICADOR", "sponsor"]], on="IDENTIFICADOR", how="left")
+    table = (pairs.pivot_table(index=["sponsor", "hospital"], columns="ESTADO", values="IDENTIFICADOR",
+                               aggfunc="nunique", fill_value=0)
+                  .rename(columns=STATUS_KEYS))
+    for col in STATUS_KEYS.values():
+        if col not in table:
+            table[col] = 0
+    table = table[list(STATUS_KEYS.values())]
+    table["total"] = table.sum(axis=1)
+    table = (table.reset_index()
+                  .sort_values(["sponsor", "total", "hospital"], ascending=[True, False, True])
+                  .reset_index(drop=True))
+    return {
+        "snapshot_date": day,
+        "base": {"trial_hospital_pairs": len(pairs),
+                 "pairs_without_a_sponsor": int(pairs["sponsor"].isna().sum()),
+                 "sponsors": int(pairs["sponsor"].nunique())},
+        "rows": table.to_dict(orient="records"),
+    }
+
+
 def write(name, data):
     GOLD.mkdir(parents=True, exist_ok=True)
     with open(GOLD / f"{name}.json", "w", encoding="utf-8") as f:
@@ -161,11 +188,13 @@ def main():
     by_day = build_hospitals_by_day(days)
     new = build_new(days)
     sponsors = build_sponsors(latest)
+    sponsor_hospitals = build_sponsor_hospitals(latest)
 
     write("hospitals", hospitals)
     write("hospitals_by_day", by_day)
     write("new", new)
     write("sponsors", sponsors)
+    write("sponsor_hospitals", sponsor_hospitals)
 
     top = hospitals["hospitals"][0]
     print(f"Gold {latest} (from {len(days)} silver days)")
@@ -175,6 +204,8 @@ def main():
     print(f"  new.json: {len(new['new_trials'])} new, {new['gone_trials']} gone since {new['compared_with']}")
     print(f"  sponsors.json: {len(sponsors['sponsors'])} sponsors; top {sponsors['sponsors'][0]['sponsor']} "
           f"{sponsors['sponsors'][0]['trials']} trials")
+    print(f"  sponsor_hospitals.json: {len(sponsor_hospitals['rows'])} rows, "
+          f"{sponsor_hospitals['base']['pairs_without_a_sponsor']} pairs without a sponsor")
 
 
 if __name__ == "__main__":
