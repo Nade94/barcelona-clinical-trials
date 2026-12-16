@@ -1,25 +1,25 @@
 {
- "snapshot_date": "2026-12-15",
+ "snapshot_date": "2026-12-16",
  "base": {
-  "trials_in_barcelona": 1552,
-  "trial_hospital_pairs": 3445,
+  "trials_in_barcelona": 1550,
+  "trial_hospital_pairs": 3439,
   "pairs_without_a_matched_hospital": 95,
   "hospitals": 35
  },
  "hospitals": [
   {
    "hospital": "Vall d'Hebron",
-   "active": 603,
-   "not_started": 309,
+   "active": 606,
+   "not_started": 305,
    "finished": 35,
-   "total": 947
+   "total": 946
   },
   {
    "hospital": "Hospital Clínic",
-   "active": 303,
-   "not_started": 166,
+   "active": 304,
+   "not_started": 164,
    "finished": 19,
-   "total": 488
+   "total": 487
   },
   {
    "hospital": "Hospital de Sant Pau",
@@ -30,17 +30,17 @@
   },
   {
    "hospital": "ICO L'Hospitalet",
-   "active": 154,
-   "not_started": 105,
+   "active": 155,
+   "not_started": 103,
    "finished": 6,
-   "total": 265
+   "total": 264
   },
   {
    "hospital": "Hospital del Mar",
-   "active": 129,
+   "active": 128,
    "not_started": 80,
    "finished": 7,
-   "total": 216
+   "total": 215
   },
   {
    "hospital": "Germans Trias i Pujol",
@@ -58,8 +58,8 @@
   },
   {
    "hospital": "ICO Badalona",
-   "active": 83,
-   "not_started": 61,
+   "active": 84,
+   "not_started": 60,
    "finished": 2,
    "total": 146
   },
@@ -72,15 +72,15 @@
   },
   {
    "hospital": "Parc Taulí (Sabadell)",
-   "active": 52,
+   "active": 51,
    "not_started": 56,
    "finished": 4,
-   "total": 112
+   "total": 111
   },
   {
    "hospital": "HM Delfos",
-   "active": 36,
-   "not_started": 28,
+   "active": 37,
+   "not_started": 27,
    "finished": 2,
    "total": 66
   },
@@ -107,10 +107,10 @@
   },
   {
    "hospital": "Mútua Terrassa",
-   "active": 18,
+   "active": 17,
    "not_started": 13,
    "finished": 1,
-   "total": 32
+   "total": 31
   },
   {
    "hospital": "Althaia (Manresa)",
@@ -128,8 +128,8 @@
   },
   {
    "hospital": "Primary care (CAP, EAP)",
-   "active": 7,
-   "not_started": 12,
+   "active": 8,
+   "not_started": 11,
    "finished": 0,
    "total": 19
   },
@@ -156,8 +156,8 @@
   },
   {
    "hospital": "Hospital de Mataró (Maresme)",
-   "active": 2,
-   "not_started": 7,
+   "active": 3,
+   "not_started": 6,
    "finished": 1,
    "total": 10
   },
