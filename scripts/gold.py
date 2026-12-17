@@ -2,7 +2,7 @@
 
     data/gold/hospitals.json         latest day: trials per hospital, by site status, with lat and lon
     data/gold/hospitals_by_day.json  the same counts for every day (for trends)
-    data/gold/new.json               since the latest earlier day: new trials, and hospitals joining listed trials
+    data/gold/new.json               last 7 days: new trials, and hospitals joining listed trials
     data/gold/sponsors.json          latest day: trials per sponsor, type and country
     data/gold/sponsor_hospitals.json latest day: trials per sponsor and hospital, by site status (the map's company picker)
 
@@ -125,31 +125,47 @@ def build_hospitals_by_day(days):
     return {"days": days, "rows": pd.concat(rows).to_dict(orient="records")}
 
 
+WINDOW_DAYS = 7     # "New in Barcelona" covers the last 7 calendar days
+MAX_GAP_DAYS = 7    # a comparison across a longer gap (e.g. 1 Dec backfill -> 14 Dec) is skipped
+
+
 def build_new(days):
-    """What is new in the latest day compared with the latest earlier day, counted in
-    trial × hospital pairs (decision 16 Dec: a new site means new site staff). Two lists:
-      new_trials         trials not listed at all before, with all their hospitals
+    """What is new in the last WINDOW_DAYS days, counted in trial × hospital pairs
+    (decision 16 Dec: a new site means new site staff). Two lists:
+      new_trials         trials not listed at all before, with all their hospitals today
       hospitals_joining  a hospital added to a trial that was already listed
-    The earlier day is whichever day exists before it, not 'yesterday': a day can be missing."""
+    Each download in the window is compared with the latest earlier download (not 'yesterday':
+    a day can be missing). A pair shows once, at the day it first appeared, and only if it is
+    still there today; statuses are today's."""
     latest = days[-1]
-    if len(days) < 2:
-        return {"snapshot_date": latest, "compared_with": None,
-                "new_trials": [], "hospitals_joining": [], "gone_trials": 0}
-    before = days[-2]
+    cutoff = (pd.Timestamp(latest) - pd.Timedelta(days=WINDOW_DAYS - 1)).strftime("%Y-%m-%d")
     sites = load(latest, "sites")
-    sites_before = load(before, "sites")
-    now_ids = set(load(latest, "trials")["IDENTIFICADOR"])
-    then_ids = set(load(before, "trials")["IDENTIFICADOR"])
-
-    # a pair is one trial at one hospital; set subtraction gives the pairs that appeared
-    now_pairs = set(zip(sites["IDENTIFICADOR"], sites["hospital"]))
-    then_pairs = set(zip(sites_before["IDENTIFICADOR"], sites_before["hospital"]))
-    new_pairs = now_pairs - then_pairs
-
     trials = load(latest, "trials").set_index("IDENTIFICADOR")
     sponsors = load(latest, "sponsors").set_index("IDENTIFICADOR")
+    now_pairs = set(zip(sites["IDENTIFICADOR"], sites["hospital"]))
     status = {(t, h): STATUS_KEYS.get(s, s)
               for t, h, s in zip(sites["IDENTIFICADOR"], sites["hospital"], sites["ESTADO"])}
+
+    found = {}            # pair -> (day it first appeared, kind)
+    before_join = {}      # pair -> the hospitals that had its trial on the download before
+    compared, skipped = [], []
+    for prev, day in zip(days, days[1:]):
+        if day < cutoff:
+            continue
+        if (pd.Timestamp(day) - pd.Timestamp(prev)).days > MAX_GAP_DAYS:
+            skipped.append([prev, day])
+            continue
+        compared.append([prev, day])
+        then = load(prev, "sites")
+        then_pairs = set(zip(then["IDENTIFICADOR"], then["hospital"]))
+        then_ids = set(then["IDENTIFICADOR"])
+        day_pairs = set(zip(load(day, "sites")["IDENTIFICADOR"], load(day, "sites")["hospital"]))
+        for pair in sorted((day_pairs - then_pairs) & now_pairs):
+            if pair in found:
+                continue
+            kind = "joining" if pair[0] in then_ids else "new_trial"
+            found[pair] = (day, kind)
+            before_join[pair] = {h for t, h in then_pairs if t == pair[0]}
 
     def about(tid):
         """The trial facts every row shows."""
@@ -161,28 +177,35 @@ def build_new(days):
             "title_es": str(trials.at[tid, "TITULO PÚBLICO"]).strip(),
         }
 
+    # a new trial is one row, dated when it first appeared; hospitals that join it later in the
+    # window are already in its hospital list, so they get no row of their own
+    first_seen = {}
+    for (tid, _), (day, kind) in found.items():
+        if kind == "new_trial":
+            first_seen[tid] = min(day, first_seen.get(tid, day))
     new_trials = []
-    for tid in sorted(now_ids - then_ids):
+    for tid, day in first_seen.items():
         here = sorted(h for t, h in now_pairs if t == tid)
-        new_trials.append({**about(tid),
+        new_trials.append({"found": day, **about(tid),
                            "hospitals": [{"hospital": h, "status": status[(tid, h)]} for h in here]})
 
     joining = []
-    for tid, hosp in sorted(p for p in new_pairs if p[0] in then_ids):
-        # 'already at': hospitals that had this trial on the earlier day and still have it today
-        already = sorted(h for t, h in now_pairs & then_pairs if t == tid)
-        joining.append({"hospital": hosp, "status": status[(tid, hosp)], **about(tid),
+    for (tid, hosp), (day, kind) in found.items():
+        if kind != "joining" or tid in first_seen:
+            continue
+        # 'already at': hospitals that had the trial before this one joined, and still have it today
+        already = sorted(h for h in before_join[(tid, hosp)] if (tid, h) in now_pairs)
+        joining.append({"found": day, "hospital": hosp, "status": status[(tid, hosp)], **about(tid),
                         "already_at": [{"hospital": h, "status": status[(tid, h)]} for h in already]})
 
+    newest_first = lambda r: (-int(r["found"].replace("-", "")), r.get("hospital", ""), r["id"])
     return {
         "snapshot_date": latest,
-        "compared_with": before,
-        "base": {"trials_now": len(now_ids), "trials_before": len(then_ids),
-                 "pairs_now": len(now_pairs), "pairs_before": len(then_pairs)},
-        "new_trials": new_trials,
-        "hospitals_joining": joining,
-        "gone_trials": len(then_ids - now_ids),
-        "gone_pairs": len(then_pairs - now_pairs),
+        "window": {"days": WINDOW_DAYS, "from": cutoff, "to": latest,
+                   "compared": compared, "skipped_gaps": skipped},
+        "base": {"trials_now": len(trials), "pairs_now": len(now_pairs)},
+        "new_trials": sorted(new_trials, key=newest_first),
+        "hospitals_joining": sorted(joining, key=newest_first),
     }
 
 
@@ -261,8 +284,9 @@ def main():
     print(f"  hospitals.json: {len(hospitals['hospitals'])} hospitals; top {top['hospital']} "
           f"{top['total']} trials ({top['not_started']} not started)")
     print(f"  hospitals_by_day.json: {len(by_day['rows'])} rows")
-    print(f"  new.json: {len(new['new_trials'])} new trials, {len(new['hospitals_joining'])} hospitals joining, "
-          f"{new['gone_trials']} trials gone since {new['compared_with']}")
+    print(f"  new.json: last {new['window']['days']} days: {len(new['new_trials'])} new trials, "
+          f"{len(new['hospitals_joining'])} hospitals joining; compared {new['window']['compared']}, "
+          f"skipped {new['window']['skipped_gaps']}")
     print(f"  sponsors.json: {len(sponsors['sponsors'])} sponsors; top {sponsors['sponsors'][0]['sponsor']} "
           f"{sponsors['sponsors'][0]['trials']} trials")
     print(f"  sponsor_hospitals.json: {len(sponsor_hospitals['rows'])} rows, "

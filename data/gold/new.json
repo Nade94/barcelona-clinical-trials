@@ -1,14 +1,37 @@
 {
  "snapshot_date": "2026-12-17",
- "compared_with": "2026-12-16",
+ "window": {
+  "days": 7,
+  "from": "2026-12-11",
+  "to": "2026-12-17",
+  "compared": [
+   [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   [
+    "2026-12-16",
+    "2026-12-17"
+   ]
+  ],
+  "skipped_gaps": [
+   [
+    "2026-12-01",
+    "2026-12-14"
+   ]
+  ]
+ },
  "base": {
   "trials_now": 1549,
-  "trials_before": 1550,
-  "pairs_now": 3435,
-  "pairs_before": 3439
+  "pairs_now": 3435
  },
  "new_trials": [
   {
+   "found": "2026-12-17",
    "id": "2026-525757-37-00",
    "areas": [
     "Nutritional and metabolic diseases"
@@ -30,10 +53,85 @@
      "status": "not_started"
     }
    ]
+  },
+  {
+   "found": "2026-12-16",
+   "id": "2025-520765-50-00",
+   "areas": [
+    "Congenital, hereditary and neonatal diseases"
+   ],
+   "sponsor": "Spur Therapeutics Limited",
+   "sponsor_type": "Comercial",
+   "title_es": "Ensayo clínico de la terapia génica con FLT201 en la enfermedad de Gaucher (GALILEO-3)",
+   "hospitals": [
+    {
+     "hospital": "Vall d'Hebron",
+     "status": "not_started"
+    }
+   ]
+  },
+  {
+   "found": "2026-12-15",
+   "id": "2026-526392-39-00",
+   "areas": [
+    "Immune system diseases"
+   ],
+   "sponsor": "Swedish Orphan Biovitrum AB (publ)",
+   "sponsor_type": "Comercial",
+   "title_es": "Estudio de 2 años en el que se evalúa si el pegcetacoplán puede prevenir de forma segura la reaparición de la glomerulopatía C3 o la glomerulonefritis membranoproliferativa mediada por complejos inmunes primaria después de un trasplante de riñón",
+   "hospitals": [
+    {
+     "hospital": "Vall d'Hebron",
+     "status": "not_started"
+    }
+   ]
+  },
+  {
+   "found": "2026-12-15",
+   "id": "2026-526742-27-00",
+   "areas": [
+    "Cancer"
+   ],
+   "sponsor": "Roche",
+   "sponsor_type": "Comercial",
+   "title_es": "A Study to Learn How Well Patients with a Specific Type of Early Breast Cancer (Estrogen Receptor-Positive, HER2-Negative) Tolerate and Stay on Treatment with Giredestrant and How They Feel During Treatment",
+   "hospitals": [
+    {
+     "hospital": "Hospital Clínic",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Hospital de Bellvitge",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Hospital del Mar",
+     "status": "not_started"
+    }
+   ]
+  },
+  {
+   "found": "2026-12-15",
+   "id": "2026-527229-36-00",
+   "areas": [
+    "Eye diseases",
+    "Endocrine diseases",
+    "Immune system diseases"
+   ],
+   "sponsor": "Sling Therapeutics Inc.",
+   "sponsor_type": "Comercial",
+   "title_es": "Study to Assess Linsitinib in Participants with Moderate to Severe Active Thyroid Eye Disease (TED)",
+   "hospitals": [
+    {
+     "hospital": "Hospital de Bellvitge",
+     "status": "not_started"
+    }
+   ]
   }
  ],
  "hospitals_joining": [
   {
+   "found": "2026-12-17",
    "hospital": "Hospital de Sant Pau",
    "status": "not_started",
    "id": "2024-519994-20-00",
@@ -49,8 +147,24 @@
      "status": "active"
     }
    ]
+  },
+  {
+   "found": "2026-12-16",
+   "hospital": "Hospital de Sant Pau",
+   "status": "not_started",
+   "id": "2025-520613-31-00",
+   "areas": [
+    "Mental disorders"
+   ],
+   "sponsor": "Bristol Myers Squibb",
+   "sponsor_type": "Comercial",
+   "title_es": "Un estudio de fase 3 para evaluar la seguridad y eficacia de KarXT + KarX-EC para el tratamiento de la agitación asociada a la enfermedad de Alzheimer",
+   "already_at": [
+    {
+     "hospital": "Hospital de Terrassa (CST)",
+     "status": "active"
+    }
+   ]
   }
- ],
- "gone_trials": 2,
- "gone_pairs": 8
+ ]
 }
