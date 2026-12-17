@@ -2,6 +2,7 @@
  "snapshot_date": "2026-12-17",
  "base": {
   "trials_in_barcelona": 1549,
+  "open_trials": 1504,
   "trial_hospital_pairs": 3435,
   "pairs_without_a_matched_hospital": 96,
   "hospitals": 35,

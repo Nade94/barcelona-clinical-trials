@@ -32,6 +32,12 @@ def load(day, name):
     return pd.read_csv(SILVER / day / f"{name}.csv")
 
 
+def open_trial_ids(sites):
+    """Trials with at least one Barcelona site not finished (not started or active).
+    Scope decision 1 Dec, applied to the post 17 Dec: finished sites are not relevant for a job seeker."""
+    return set(sites.loc[sites["ESTADO"] != "Finalizado", "IDENTIFICADOR"])
+
+
 # REec areas are top level MeSH categories; the code in brackets is the key, so a comma
 # inside a Spanish name can't split it. English names follow MeSH, shortened for the post.
 AREAS_EN = {
@@ -100,6 +106,7 @@ def build_hospitals(day):
         "snapshot_date": day,
         "base": {
             "trials_in_barcelona": int(load(day, "trials")["IDENTIFICADOR"].nunique()),
+            "open_trials": len(open_trial_ids(sites)),
             "trial_hospital_pairs": len(sites),
             "pairs_without_a_matched_hospital": int(unmatched.sum()),
             "hospitals": int(sites.loc[~unmatched, "hospital"].nunique()),
@@ -182,8 +189,10 @@ def build_new(days):
 def build_sponsors(day):
     sponsors = load(day, "sponsors")
     types = rules.sponsor_types(sponsors)                       # rule 9
+    sponsors["open"] = sponsors["IDENTIFICADOR"].isin(open_trial_ids(load(day, "sites")))
     table = (sponsors.groupby("sponsor")
                      .agg(trials=("IDENTIFICADOR", "nunique"),
+                          open_trials=("IDENTIFICADOR", lambda ids: ids[sponsors.loc[ids.index, "open"]].nunique()),
                           country=("PAIS", lambda s: s.mode()[0] if s.notna().any() else None))
                      .join(types.rename("type"))
                      .reset_index()
@@ -193,8 +202,9 @@ def build_sponsors(day):
     return {
         "snapshot_date": day,
         "base": {"trials": int(sponsors["IDENTIFICADOR"].nunique()),
+                 "open_trials": int(sponsors.loc[sponsors["open"], "IDENTIFICADOR"].nunique()),
                  "sponsors": int(sponsors["sponsor"].nunique())},
-        "sponsors": table[["sponsor", "trials", "type", "country", "based"]].to_dict(orient="records"),
+        "sponsors": table[["sponsor", "trials", "open_trials", "type", "country", "based"]].to_dict(orient="records"),
     }
 
 
