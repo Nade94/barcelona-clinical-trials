@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2026-12-16",
+ "snapshot_date": "2026-12-17",
  "base": {
-  "trials": 1550,
+  "trials": 1549,
   "sponsors": 583
  },
  "sponsors": [
@@ -14,7 +14,7 @@
   },
   {
    "sponsor": "MSD",
-   "trials": 60,
+   "trials": 59,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
@@ -62,17 +62,17 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "GSK",
+   "trials": 32,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "Bristol Myers Squibb",
    "trials": 31,
    "type": "Comercial",
    "country": "Ireland",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "GSK",
-   "trials": 31,
-   "type": "Comercial",
-   "country": "United Kingdom",
    "based": "Abroad"
   },
   {
@@ -1302,13 +1302,6 @@
   },
   {
    "sponsor": "University Medical Center Hamburg-Eppendorf",
-   "trials": 2,
-   "type": "No Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "University Of Cologne",
    "trials": 2,
    "type": "No Comercial",
    "country": "Germany",
@@ -3895,6 +3888,13 @@
    "trials": 1,
    "type": "No Comercial",
    "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "University Of Cologne",
+   "trials": 1,
+   "type": "No Comercial",
+   "country": "Germany",
    "based": "Abroad"
   },
   {

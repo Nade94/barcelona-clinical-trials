@@ -1,18 +1,26 @@
 {
- "snapshot_date": "2026-12-16",
- "compared_with": "2026-12-15",
+ "snapshot_date": "2026-12-17",
+ "compared_with": "2026-12-16",
  "base": {
-  "trials_now": 1550,
-  "trials_before": 1552
+  "trials_now": 1549,
+  "trials_before": 1550
  },
  "new_trials": [
   {
-   "id": "2025-520765-50-00",
-   "title": "Ensayo clínico de la terapia génica con FLT201 en la enfermedad de Gaucher (GALILEO-3)",
-   "area": "Anormalidades congénitas, hereditarias y neonatología",
-   "sponsor": "Spur Therapeutics Limited",
+   "id": "2026-525757-37-00",
+   "title": "Estudio para estudiar la seguridad y la eficacia de la efimosfermina en comparación con un placebo en participantes adultos con cirrosis compensada (fibrosis en estadio F4) debido a EADM (NEBULA-2)",
+   "area": "Nutrición y trastornos metabólicos",
+   "sponsor": "GSK",
    "sponsor_type": "Comercial",
    "hospitals": [
+    {
+     "hospital": "Hospital de Sant Pau",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Other: Pratia Mcc Clinic Spain S.L.",
+     "status": "not_started"
+    },
     {
      "hospital": "Vall d'Hebron",
      "status": "not_started"
@@ -20,5 +28,5 @@
    ]
   }
  ],
- "gone_trials": 3
+ "gone_trials": 2
 }

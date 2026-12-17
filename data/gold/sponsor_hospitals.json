@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2026-12-16",
+ "snapshot_date": "2026-12-17",
  "base": {
-  "trial_hospital_pairs": 3344,
+  "trial_hospital_pairs": 3339,
   "pairs_without_a_sponsor": 0,
   "sponsors": 578
  },
@@ -2714,9 +2714,9 @@
    "sponsor": "Bristol Myers Squibb",
    "hospital": "Hospital de Sant Pau",
    "active": 6,
-   "not_started": 4,
+   "not_started": 5,
    "finished": 0,
-   "total": 10
+   "total": 11
   },
   {
    "sponsor": "Bristol Myers Squibb",
@@ -5834,9 +5834,9 @@
    "sponsor": "GSK",
    "hospital": "Vall d'Hebron",
    "active": 12,
-   "not_started": 8,
+   "not_started": 9,
    "finished": 2,
-   "total": 22
+   "total": 23
   },
   {
    "sponsor": "GSK",
@@ -5850,9 +5850,9 @@
    "sponsor": "GSK",
    "hospital": "Hospital de Sant Pau",
    "active": 5,
-   "not_started": 6,
+   "not_started": 7,
    "finished": 0,
-   "total": 11
+   "total": 12
   },
   {
    "sponsor": "GSK",
@@ -8201,8 +8201,8 @@
   {
    "sponsor": "Itb-Med LLC",
    "hospital": "Germans Trias i Pujol",
-   "active": 0,
-   "not_started": 1,
+   "active": 1,
+   "not_started": 0,
    "finished": 0,
    "total": 1
   },
@@ -8281,8 +8281,8 @@
   {
    "sponsor": "Janssen",
    "hospital": "Hospital Clínic",
-   "active": 18,
-   "not_started": 2,
+   "active": 19,
+   "not_started": 1,
    "finished": 0,
    "total": 20
   },
@@ -9065,18 +9065,10 @@
   {
    "sponsor": "MSD",
    "hospital": "Vall d'Hebron",
-   "active": 42,
+   "active": 41,
    "not_started": 2,
    "finished": 2,
-   "total": 46
-  },
-  {
-   "sponsor": "MSD",
-   "hospital": "Hospital Clínic",
-   "active": 17,
-   "not_started": 0,
-   "finished": 1,
-   "total": 18
+   "total": 45
   },
   {
    "sponsor": "MSD",
@@ -9085,6 +9077,14 @@
    "not_started": 0,
    "finished": 0,
    "total": 18
+  },
+  {
+   "sponsor": "MSD",
+   "hospital": "Hospital Clínic",
+   "active": 16,
+   "not_started": 0,
+   "finished": 1,
+   "total": 17
   },
   {
    "sponsor": "MSD",
@@ -13720,14 +13720,6 @@
   },
   {
    "sponsor": "University Of Cologne",
-   "hospital": "Vall d'Hebron",
-   "active": 1,
-   "not_started": 1,
-   "finished": 0,
-   "total": 2
-  },
-  {
-   "sponsor": "University Of Cologne",
    "hospital": "Fundació Puigvert",
    "active": 0,
    "not_started": 1,
@@ -13736,41 +13728,9 @@
   },
   {
    "sponsor": "University Of Cologne",
-   "hospital": "Hospital Clínic",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "University Of Cologne",
-   "hospital": "Hospital de Sant Pau",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "University Of Cologne",
-   "hospital": "Hospital del Mar",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "University Of Cologne",
-   "hospital": "ICO Badalona",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "University Of Cologne",
-   "hospital": "ICO L'Hospitalet",
-   "active": 1,
-   "not_started": 0,
+   "hospital": "Vall d'Hebron",
+   "active": 0,
+   "not_started": 1,
    "finished": 0,
    "total": 1
   },
