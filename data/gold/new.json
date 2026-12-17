@@ -3,15 +3,19 @@
  "compared_with": "2026-12-16",
  "base": {
   "trials_now": 1549,
-  "trials_before": 1550
+  "trials_before": 1550,
+  "pairs_now": 3435,
+  "pairs_before": 3439
  },
  "new_trials": [
   {
    "id": "2026-525757-37-00",
-   "title": "Estudio para estudiar la seguridad y la eficacia de la efimosfermina en comparación con un placebo en participantes adultos con cirrosis compensada (fibrosis en estadio F4) debido a EADM (NEBULA-2)",
-   "area": "Nutrición y trastornos metabólicos",
+   "areas": [
+    "Nutritional and metabolic diseases"
+   ],
    "sponsor": "GSK",
    "sponsor_type": "Comercial",
+   "title_es": "Estudio para estudiar la seguridad y la eficacia de la efimosfermina en comparación con un placebo en participantes adultos con cirrosis compensada (fibrosis en estadio F4) debido a EADM (NEBULA-2)",
    "hospitals": [
     {
      "hospital": "Hospital de Sant Pau",
@@ -28,5 +32,25 @@
    ]
   }
  ],
- "gone_trials": 2
+ "hospitals_joining": [
+  {
+   "hospital": "Hospital de Sant Pau",
+   "status": "not_started",
+   "id": "2024-519994-20-00",
+   "areas": [
+    "Mental disorders"
+   ],
+   "sponsor": "Bristol Myers Squibb",
+   "sponsor_type": "Comercial",
+   "title_es": "Extensión abierta de KarXT + KarX-EC para la agitación en la enfermedad de Alzheimer",
+   "already_at": [
+    {
+     "hospital": "Mútua Terrassa",
+     "status": "active"
+    }
+   ]
+  }
+ ],
+ "gone_trials": 2,
+ "gone_pairs": 8
 }

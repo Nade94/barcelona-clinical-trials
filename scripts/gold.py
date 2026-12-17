@@ -2,7 +2,7 @@
 
     data/gold/hospitals.json         latest day: trials per hospital, by site status, with lat and lon
     data/gold/hospitals_by_day.json  the same counts for every day (for trends)
-    data/gold/new.json               trials new since the latest earlier day
+    data/gold/new.json               since the latest earlier day: new trials, and hospitals joining listed trials
     data/gold/sponsors.json          latest day: trials per sponsor, type and country
     data/gold/sponsor_hospitals.json latest day: trials per sponsor and hospital, by site status (the map's company picker)
 
@@ -32,12 +32,36 @@ def load(day, name):
     return pd.read_csv(SILVER / day / f"{name}.csv")
 
 
-def area(raw):
-    """'Enfermedades [C] - Cáncer [C04] ' -> 'Cáncer'."""
+# REec areas are top level MeSH categories; the code in brackets is the key, so a comma
+# inside a Spanish name can't split it. English names follow MeSH, shortened for the post.
+AREAS_EN = {
+    "C01": "Bacterial and fungal infections", "C02": "Viral infections", "C04": "Cancer",
+    "C05": "Musculoskeletal diseases", "C06": "Digestive diseases", "C08": "Respiratory diseases",
+    "C09": "Ear, nose and throat", "C10": "Nervous system diseases", "C11": "Eye diseases",
+    "C12": "Male urology", "C13": "Female urology, gynaecology and pregnancy",
+    "C14": "Cardiovascular diseases", "C15": "Blood diseases",
+    "C16": "Congenital, hereditary and neonatal diseases", "C17": "Skin and connective tissue",
+    "C18": "Nutritional and metabolic diseases", "C19": "Endocrine diseases",
+    "C20": "Immune system diseases", "C21": "Injuries, poisoning and occupational health",
+    "C23": "Signs and symptoms", "E01": "Diagnosis", "E02": "Therapeutics",
+    "E03": "Anaesthesia and analgesia", "E04": "Surgical procedures", "E05": "Research techniques",
+    "F01": "Behaviour", "F02": "Psychological processes", "F03": "Mental disorders",
+    "G02": "Chemical phenomena", "G03": "Metabolism", "G05": "Genetic phenomena",
+    "G07": "Physiological processes", "G08": "Reproductive physiology",
+    "G10": "Digestive and oral physiology", "G11": "Musculoskeletal and neural physiology",
+    "G12": "Immune system physiology", "G13": "Integumentary physiology", "G14": "Eye physiology",
+    "N01": "Population characteristics", "N06": "Environment and public health",
+}
+
+
+def areas(raw):
+    """'Enfermedades [C] - Cáncer [C04] , Enfermedades [C] - Tracto respiratorio [C08] '
+    -> ['Cancer', 'Respiratory diseases']. Every area kept, in REec's order.
+    'Not possible to specify' has no code and is dropped; an unknown code shows as the code."""
     if pd.isna(raw):
-        return None
-    text = str(raw).split(" - ")[-1]
-    return re.sub(r"\s*\[[^\]]*\]", "", text).strip()
+        return []
+    codes = re.findall(r"\[([A-Z]\d{2})\]", str(raw))
+    return list(dict.fromkeys(AREAS_EN.get(c, c) for c in codes))
 
 
 def hospital_counts(sites):
@@ -95,37 +119,63 @@ def build_hospitals_by_day(days):
 
 
 def build_new(days):
-    """Trials in the latest day that were not in the latest earlier day.
+    """What is new in the latest day compared with the latest earlier day, counted in
+    trial × hospital pairs (decision 16 Dec: a new site means new site staff). Two lists:
+      new_trials         trials not listed at all before, with all their hospitals
+      hospitals_joining  a hospital added to a trial that was already listed
     The earlier day is whichever day exists before it, not 'yesterday': a day can be missing."""
     latest = days[-1]
     if len(days) < 2:
-        return {"snapshot_date": latest, "compared_with": None, "new_trials": [], "gone_trials": 0}
+        return {"snapshot_date": latest, "compared_with": None,
+                "new_trials": [], "hospitals_joining": [], "gone_trials": 0}
     before = days[-2]
+    sites = load(latest, "sites")
+    sites_before = load(before, "sites")
     now_ids = set(load(latest, "trials")["IDENTIFICADOR"])
     then_ids = set(load(before, "trials")["IDENTIFICADOR"])
-    new_ids = now_ids - then_ids
+
+    # a pair is one trial at one hospital; set subtraction gives the pairs that appeared
+    now_pairs = set(zip(sites["IDENTIFICADOR"], sites["hospital"]))
+    then_pairs = set(zip(sites_before["IDENTIFICADOR"], sites_before["hospital"]))
+    new_pairs = now_pairs - then_pairs
 
     trials = load(latest, "trials").set_index("IDENTIFICADOR")
     sponsors = load(latest, "sponsors").set_index("IDENTIFICADOR")
-    sites = load(latest, "sites")
-    new = []
-    for tid in sorted(new_ids):
-        here = sites[sites["IDENTIFICADOR"] == tid]
-        new.append({
+    status = {(t, h): STATUS_KEYS.get(s, s)
+              for t, h, s in zip(sites["IDENTIFICADOR"], sites["hospital"], sites["ESTADO"])}
+
+    def about(tid):
+        """The trial facts every row shows."""
+        return {
             "id": tid,
-            "title": str(trials.at[tid, "TITULO PÚBLICO"]).strip(),
-            "area": area(trials.at[tid, "ÁREA TERAPÉUTICA"]),
+            "areas": areas(trials.at[tid, "ÁREA TERAPÉUTICA"]),
             "sponsor": sponsors.at[tid, "sponsor"] if tid in sponsors.index else None,
             "sponsor_type": sponsors.at[tid, "TIPO PROMOTOR"] if tid in sponsors.index else None,
-            "hospitals": [{"hospital": h, "status": STATUS_KEYS.get(s, s)}
-                          for h, s in zip(here["hospital"], here["ESTADO"])],
-        })
+            "title_es": str(trials.at[tid, "TITULO PÚBLICO"]).strip(),
+        }
+
+    new_trials = []
+    for tid in sorted(now_ids - then_ids):
+        here = sorted(h for t, h in now_pairs if t == tid)
+        new_trials.append({**about(tid),
+                           "hospitals": [{"hospital": h, "status": status[(tid, h)]} for h in here]})
+
+    joining = []
+    for tid, hosp in sorted(p for p in new_pairs if p[0] in then_ids):
+        # 'already at': hospitals that had this trial on the earlier day and still have it today
+        already = sorted(h for t, h in now_pairs & then_pairs if t == tid)
+        joining.append({"hospital": hosp, "status": status[(tid, hosp)], **about(tid),
+                        "already_at": [{"hospital": h, "status": status[(tid, h)]} for h in already]})
+
     return {
         "snapshot_date": latest,
         "compared_with": before,
-        "base": {"trials_now": len(now_ids), "trials_before": len(then_ids)},
-        "new_trials": new,
+        "base": {"trials_now": len(now_ids), "trials_before": len(then_ids),
+                 "pairs_now": len(now_pairs), "pairs_before": len(then_pairs)},
+        "new_trials": new_trials,
+        "hospitals_joining": joining,
         "gone_trials": len(then_ids - now_ids),
+        "gone_pairs": len(then_pairs - now_pairs),
     }
 
 
@@ -201,7 +251,8 @@ def main():
     print(f"  hospitals.json: {len(hospitals['hospitals'])} hospitals; top {top['hospital']} "
           f"{top['total']} trials ({top['not_started']} not started)")
     print(f"  hospitals_by_day.json: {len(by_day['rows'])} rows")
-    print(f"  new.json: {len(new['new_trials'])} new, {new['gone_trials']} gone since {new['compared_with']}")
+    print(f"  new.json: {len(new['new_trials'])} new trials, {len(new['hospitals_joining'])} hospitals joining, "
+          f"{new['gone_trials']} trials gone since {new['compared_with']}")
     print(f"  sponsors.json: {len(sponsors['sponsors'])} sponsors; top {sponsors['sponsors'][0]['sponsor']} "
           f"{sponsors['sponsors'][0]['trials']} trials")
     print(f"  sponsor_hospitals.json: {len(sponsor_hospitals['rows'])} rows, "
