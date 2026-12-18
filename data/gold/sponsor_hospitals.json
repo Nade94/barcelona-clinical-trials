@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-17",
+ "snapshot_date": "2026-12-18",
  "base": {
-  "trial_hospital_pairs": 3339,
+  "trial_hospital_pairs": 3347,
   "pairs_without_a_sponsor": 0,
-  "sponsors": 578
+  "sponsors": 579
  },
  "rows": [
   {
@@ -1578,9 +1578,9 @@
    "sponsor": "AstraZeneca",
    "hospital": "Vall d'Hebron",
    "active": 34,
-   "not_started": 12,
+   "not_started": 13,
    "finished": 2,
-   "total": 48
+   "total": 49
   },
   {
    "sponsor": "AstraZeneca",
@@ -1616,17 +1616,17 @@
   },
   {
    "sponsor": "AstraZeneca",
-   "hospital": "Germans Trias i Pujol",
-   "active": 3,
-   "not_started": 3,
+   "hospital": "ICO Badalona",
+   "active": 5,
+   "not_started": 2,
    "finished": 0,
-   "total": 6
+   "total": 7
   },
   {
    "sponsor": "AstraZeneca",
-   "hospital": "ICO Badalona",
-   "active": 5,
-   "not_started": 1,
+   "hospital": "Germans Trias i Pujol",
+   "active": 3,
+   "not_started": 3,
    "finished": 0,
    "total": 6
   },
@@ -1721,6 +1721,14 @@
   {
    "sponsor": "Athersys, Inc.",
    "hospital": "Hospital de Sant Pau",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Aura Biosciences Inc.",
+   "hospital": "Hospital de Bellvitge",
    "active": 0,
    "not_started": 1,
    "finished": 0,
@@ -3433,16 +3441,16 @@
   {
    "sponsor": "Contineum Therapeutics Inc.",
    "hospital": "Hospital Clínic",
-   "active": 0,
-   "not_started": 1,
+   "active": 1,
+   "not_started": 0,
    "finished": 0,
    "total": 1
   },
   {
    "sponsor": "Contineum Therapeutics Inc.",
    "hospital": "Vall d'Hebron",
-   "active": 0,
-   "not_started": 1,
+   "active": 1,
+   "not_started": 0,
    "finished": 0,
    "total": 1
   },
@@ -5833,8 +5841,8 @@
   {
    "sponsor": "GSK",
    "hospital": "Vall d'Hebron",
-   "active": 12,
-   "not_started": 9,
+   "active": 13,
+   "not_started": 8,
    "finished": 2,
    "total": 23
   },
@@ -9066,25 +9074,25 @@
    "sponsor": "MSD",
    "hospital": "Vall d'Hebron",
    "active": 41,
-   "not_started": 2,
+   "not_started": 3,
    "finished": 2,
-   "total": 45
+   "total": 46
   },
   {
    "sponsor": "MSD",
    "hospital": "ICO L'Hospitalet",
-   "active": 18,
+   "active": 19,
    "not_started": 0,
    "finished": 0,
-   "total": 18
+   "total": 19
   },
   {
    "sponsor": "MSD",
    "hospital": "Hospital Clínic",
    "active": 16,
-   "not_started": 0,
+   "not_started": 1,
    "finished": 1,
-   "total": 17
+   "total": 18
   },
   {
    "sponsor": "MSD",
@@ -9120,6 +9128,14 @@
   },
   {
    "sponsor": "MSD",
+   "hospital": "Hospital de Sant Pau",
+   "active": 0,
+   "not_started": 1,
+   "finished": 1,
+   "total": 2
+  },
+  {
+   "sponsor": "MSD",
    "hospital": "Barraquer",
    "active": 1,
    "not_started": 0,
@@ -9148,14 +9164,6 @@
    "active": 0,
    "not_started": 1,
    "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "MSD",
-   "hospital": "Hospital de Sant Pau",
-   "active": 0,
-   "not_started": 0,
-   "finished": 1,
    "total": 1
   },
   {
@@ -11738,9 +11746,9 @@
    "sponsor": "Roche",
    "hospital": "Vall d'Hebron",
    "active": 23,
-   "not_started": 8,
+   "not_started": 9,
    "finished": 3,
-   "total": 34
+   "total": 35
   },
   {
    "sponsor": "Roche",

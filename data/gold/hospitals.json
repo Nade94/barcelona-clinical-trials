@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-17",
+ "snapshot_date": "2026-12-18",
  "base": {
-  "trials_in_barcelona": 1549,
-  "open_trials": 1504,
-  "trial_hospital_pairs": 3435,
+  "trials_in_barcelona": 1554,
+  "open_trials": 1509,
+  "trial_hospital_pairs": 3443,
   "pairs_without_a_matched_hospital": 96,
   "hospitals": 35,
   "hospitals_on_map": 33
@@ -11,37 +11,37 @@
  "hospitals": [
   {
    "hospital": "Vall d'Hebron",
-   "active": 604,
-   "not_started": 306,
+   "active": 606,
+   "not_started": 307,
    "finished": 35,
-   "total": 945,
+   "total": 948,
    "lat": 41.42803,
    "lon": 2.14069
   },
   {
    "hospital": "Hospital Clínic",
-   "active": 303,
+   "active": 304,
    "not_started": 163,
    "finished": 19,
-   "total": 485,
+   "total": 486,
    "lat": 41.38945,
    "lon": 2.15228
   },
   {
    "hospital": "Hospital de Sant Pau",
    "active": 160,
-   "not_started": 125,
+   "not_started": 126,
    "finished": 15,
-   "total": 300,
+   "total": 301,
    "lat": 41.41398,
    "lon": 2.17555
   },
   {
    "hospital": "ICO L'Hospitalet",
-   "active": 154,
+   "active": 155,
    "not_started": 103,
    "finished": 6,
-   "total": 263,
+   "total": 264,
    "lat": 41.34528,
    "lon": 2.1113
   },
@@ -75,18 +75,18 @@
   {
    "hospital": "ICO Badalona",
    "active": 83,
-   "not_started": 60,
+   "not_started": 61,
    "finished": 2,
-   "total": 145,
+   "total": 146,
    "lat": 41.48121,
    "lon": 2.23765
   },
   {
    "hospital": "Hospital de Bellvitge",
    "active": 70,
-   "not_started": 51,
+   "not_started": 52,
    "finished": 6,
-   "total": 127,
+   "total": 128,
    "lat": 41.34536,
    "lon": 2.10479
   },

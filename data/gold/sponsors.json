@@ -1,23 +1,23 @@
 {
- "snapshot_date": "2026-12-17",
+ "snapshot_date": "2026-12-18",
  "base": {
-  "trials": 1549,
-  "open_trials": 1504,
-  "sponsors": 583
+  "trials": 1554,
+  "open_trials": 1509,
+  "sponsors": 584
  },
  "sponsors": [
   {
    "sponsor": "AstraZeneca",
-   "trials": 68,
-   "open_trials": 66,
+   "trials": 69,
+   "open_trials": 67,
    "type": "Comercial",
    "country": "Sweden",
    "based": "Abroad"
   },
   {
    "sponsor": "MSD",
-   "trials": 59,
-   "open_trials": 57,
+   "trials": 61,
+   "open_trials": 59,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
@@ -32,8 +32,8 @@
   },
   {
    "sponsor": "Roche",
-   "trials": 45,
-   "open_trials": 44,
+   "trials": 46,
+   "open_trials": 45,
    "type": "Comercial",
    "country": "Switzerland",
    "based": "Abroad"
@@ -1944,6 +1944,14 @@
   },
   {
    "sponsor": "Athersys, Inc.",
+   "trials": 1,
+   "open_trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Aura Biosciences Inc.",
    "trials": 1,
    "open_trials": 1,
    "type": "Comercial",
