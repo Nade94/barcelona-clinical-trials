@@ -1,8 +1,8 @@
 {
- "snapshot_date": "2026-12-18",
+ "snapshot_date": "2026-12-19",
  "base": {
-  "trials": 1554,
-  "open_trials": 1509,
+  "trials": 1548,
+  "open_trials": 1503,
   "sponsors": 584
  },
  "sponsors": [
@@ -16,24 +16,24 @@
   },
   {
    "sponsor": "MSD",
-   "trials": 61,
-   "open_trials": 59,
+   "trials": 60,
+   "open_trials": 58,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
   },
   {
    "sponsor": "Novartis",
-   "trials": 50,
-   "open_trials": 48,
+   "trials": 48,
+   "open_trials": 46,
    "type": "Comercial",
    "country": "Switzerland",
    "based": "Abroad"
   },
   {
    "sponsor": "Roche",
-   "trials": 46,
-   "open_trials": 45,
+   "trials": 45,
+   "open_trials": 44,
    "type": "Comercial",
    "country": "Switzerland",
    "based": "Abroad"
@@ -48,8 +48,8 @@
   },
   {
    "sponsor": "Pfizer",
-   "trials": 37,
-   "open_trials": 36,
+   "trials": 36,
+   "open_trials": 35,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
@@ -71,14 +71,6 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "GSK",
-   "trials": 32,
-   "open_trials": 29,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "Bristol Myers Squibb",
    "trials": 31,
    "open_trials": 31,
@@ -87,17 +79,25 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "GSK",
+   "trials": 30,
+   "open_trials": 27,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "Sanofi",
-   "trials": 29,
-   "open_trials": 28,
+   "trials": 28,
+   "open_trials": 27,
    "type": "Comercial",
    "country": "France",
    "based": "Abroad"
   },
   {
    "sponsor": "AbbVie",
-   "trials": 26,
-   "open_trials": 25,
+   "trials": 27,
+   "open_trials": 26,
    "type": "Comercial",
    "country": "Germany",
    "based": "Abroad"
@@ -287,6 +287,14 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "Biogen Idec Research Limited",
+   "trials": 6,
+   "open_trials": 6,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "Prinses Maxima Centrum voor Kinderoncologie B.V.",
    "trials": 6,
    "open_trials": 6,
@@ -309,14 +317,6 @@
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
-  },
-  {
-   "sponsor": "Biogen Idec Research Limited",
-   "trials": 5,
-   "open_trials": 5,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
   },
   {
    "sponsor": "Eikon Therapeutics Inc.",
@@ -740,14 +740,6 @@
    "open_trials": 3,
    "type": "No Comercial",
    "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Relay Therapeutics Inc.",
-   "trials": 3,
-   "open_trials": 3,
-   "type": "Comercial",
-   "country": "United States",
    "based": "Abroad"
   },
   {
@@ -1207,6 +1199,14 @@
    "based": "Spain"
   },
   {
+   "sponsor": "Idrx Inc.",
+   "trials": 2,
+   "open_trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "Insel Gruppe AG",
    "trials": 2,
    "open_trials": 2,
@@ -1391,6 +1391,14 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "Relay Therapeutics Inc.",
+   "trials": 2,
+   "open_trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "Ryvu Therapeutics S.A.",
    "trials": 2,
    "open_trials": 2,
@@ -1543,6 +1551,14 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "4TEEN4 Pharmaceuticals GmbH",
+   "trials": 1,
+   "open_trials": 1,
+   "type": "Comercial",
+   "country": "Germany",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "858 Therapeutics Inc.",
    "trials": 1,
    "open_trials": 1,
@@ -1628,14 +1644,6 @@
    "open_trials": 1,
    "type": "Comercial",
    "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Acrivon Therapeutics Inc.",
-   "trials": 1,
-   "open_trials": 1,
-   "type": "Comercial",
-   "country": "United States",
    "based": "Abroad"
   },
   {
@@ -2447,7 +2455,7 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Elion Therapeutics Inc.",
+   "sponsor": "Elevar Therapeutics Inc.",
    "trials": 1,
    "open_trials": 1,
    "type": "Comercial",
@@ -3476,14 +3484,6 @@
    "open_trials": 1,
    "type": "Comercial",
    "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Medac Gesellschaft fuer klinische Spezialprapaerate mbH",
-   "trials": 1,
-   "open_trials": 1,
-   "type": "Comercial",
-   "country": "Germany",
    "based": "Abroad"
   },
   {

@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-18",
+ "snapshot_date": "2026-12-19",
  "window": {
   "days": 7,
-  "from": "2026-12-12",
-  "to": "2026-12-18",
+  "from": "2026-12-13",
+  "to": "2026-12-19",
   "compared": [
    [
     "2026-12-14",
@@ -20,6 +20,10 @@
    [
     "2026-12-17",
     "2026-12-18"
+   ],
+   [
+    "2026-12-18",
+    "2026-12-19"
    ]
   ],
   "skipped_gaps": [
@@ -30,10 +34,98 @@
   ]
  },
  "base": {
-  "trials_now": 1554,
-  "pairs_now": 3443
+  "trials_now": 1548,
+  "pairs_now": 3428
  },
  "new_trials": [
+  {
+   "found": "2026-12-19",
+   "id": "2024-518450-16-00",
+   "areas": [
+    "Cardiovascular diseases"
+   ],
+   "sponsor": "4TEEN4 Pharmaceuticals GmbH",
+   "sponsor_type": "Comercial",
+   "title_es": "Public title :A Phase 1b/2a trial to evaluate Invobenitug also known as Procizumab (PCZ; AK1967) in critical cardiovascular care.",
+   "hospitals": [
+    {
+     "hospital": "Hospital Clínic",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Hospital de Bellvitge",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Hospital de Sant Pau",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Vall d'Hebron",
+     "status": "not_started"
+    }
+   ]
+  },
+  {
+   "found": "2026-12-19",
+   "id": "2025-523923-22-00",
+   "areas": [
+    "Cancer"
+   ],
+   "sponsor": "Elevar Therapeutics Inc.",
+   "sponsor_type": "Comercial",
+   "title_es": "Estudio de fase II del lirafugratinib en tumores sólidos no CCA con fusión o reordenamiento de FGFR2",
+   "hospitals": [
+    {
+     "hospital": "HM Delfos",
+     "status": "not_started"
+    }
+   ]
+  },
+  {
+   "found": "2026-12-19",
+   "id": "2025-524660-38-00",
+   "areas": [
+    "Immune system diseases"
+   ],
+   "sponsor": "Biogen Idec Research Limited",
+   "sponsor_type": "Comercial",
+   "title_es": "An Open-Label Long-Term Extension Study of Felzartamab in Participants with Antibody-Mediated Rejection or Microvascular Inflammation Previously Enrolled in TRANSCEND or TRANSPIRE",
+   "hospitals": [
+    {
+     "hospital": "Hospital Clínic",
+     "status": "active"
+    },
+    {
+     "hospital": "Hospital de Bellvitge",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Hospital del Mar",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Vall d'Hebron",
+     "status": "active"
+    }
+   ]
+  },
+  {
+   "found": "2026-12-19",
+   "id": "2025-525048-16-00",
+   "areas": [
+    "Immune system diseases"
+   ],
+   "sponsor": "AbbVie",
+   "sponsor_type": "Comercial",
+   "title_es": "Un estudio para evaluar la seguridad y la eficacia de upadacitinib en participantes adolescentes con alopecia areata",
+   "hospitals": [
+    {
+     "hospital": "Hospital Sant Joan de Déu",
+     "status": "active"
+    }
+   ]
+  },
   {
    "found": "2026-12-18",
    "id": "2025-523102-32-00",
@@ -226,6 +318,46 @@
   }
  ],
  "hospitals_joining": [
+  {
+   "found": "2026-12-19",
+   "hospital": "ICO Badalona",
+   "status": "not_started",
+   "id": "2026-525831-17-00",
+   "areas": [
+    "Cancer"
+   ],
+   "sponsor": "Summit Therapeutics Inc.",
+   "sponsor_type": "Comercial",
+   "title_es": "A study comparing ivonescimab and pembrolizumab in combination with enfortumab vedotin in previously untreated locally advanced or metastatic urothelial cancer",
+   "already_at": [
+    {
+     "hospital": "Instituto Oncológico Dr Rosell",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Vall d'Hebron",
+     "status": "not_started"
+    }
+   ]
+  },
+  {
+   "found": "2026-12-19",
+   "hospital": "Vall d'Hebron",
+   "status": "not_started",
+   "id": "2024-512410-18-00",
+   "areas": [
+    "Cancer"
+   ],
+   "sponsor": "Astellas Pharma Global Development Inc.",
+   "sponsor_type": "Comercial",
+   "title_es": "Estudio de ASP1002 para el tratamiento de tumores sólidos en adultos",
+   "already_at": [
+    {
+     "hospital": "Hospital Quirónsalud Barcelona",
+     "status": "not_started"
+    }
+   ]
+  },
   {
    "found": "2026-12-17",
    "hospital": "Hospital de Sant Pau",

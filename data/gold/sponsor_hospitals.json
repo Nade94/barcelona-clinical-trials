@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2026-12-18",
+ "snapshot_date": "2026-12-19",
  "base": {
-  "trial_hospital_pairs": 3347,
+  "trial_hospital_pairs": 3332,
   "pairs_without_a_sponsor": 0,
   "sponsors": 579
  },
@@ -16,6 +16,38 @@
   },
   {
    "sponsor": "35Pharma Inc.",
+   "hospital": "Vall d'Hebron",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "4TEEN4 Pharmaceuticals GmbH",
+   "hospital": "Hospital Clínic",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "4TEEN4 Pharmaceuticals GmbH",
+   "hospital": "Hospital de Bellvitge",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "4TEEN4 Pharmaceuticals GmbH",
+   "hospital": "Hospital de Sant Pau",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "4TEEN4 Pharmaceuticals GmbH",
    "hospital": "Vall d'Hebron",
    "active": 0,
    "not_started": 1,
@@ -161,10 +193,10 @@
   {
    "sponsor": "AbbVie",
    "hospital": "Hospital Sant Joan de Déu",
-   "active": 4,
+   "active": 5,
    "not_started": 1,
    "finished": 0,
-   "total": 5
+   "total": 6
   },
   {
    "sponsor": "AbbVie",
@@ -265,30 +297,6 @@
   {
    "sponsor": "Achilles Therapeutics UK Limited",
    "hospital": "Hospital Clínic",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Acrivon Therapeutics Inc.",
-   "hospital": "Hospital Clínic",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Acrivon Therapeutics Inc.",
-   "hospital": "ICO L'Hospitalet",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Acrivon Therapeutics Inc.",
-   "hospital": "Vall d'Hebron",
    "active": 1,
    "not_started": 0,
    "finished": 0,
@@ -1466,9 +1474,9 @@
    "sponsor": "Astellas Pharma Global Development Inc.",
    "hospital": "Vall d'Hebron",
    "active": 4,
-   "not_started": 1,
+   "not_started": 2,
    "finished": 0,
-   "total": 5
+   "total": 6
   },
   {
    "sponsor": "Astellas Pharma Global Development Inc.",
@@ -1625,8 +1633,8 @@
   {
    "sponsor": "AstraZeneca",
    "hospital": "Germans Trias i Pujol",
-   "active": 3,
-   "not_started": 3,
+   "active": 4,
+   "not_started": 2,
    "finished": 0,
    "total": 6
   },
@@ -2017,8 +2025,8 @@
   {
    "sponsor": "Bayer",
    "hospital": "Vall d'Hebron",
-   "active": 5,
-   "not_started": 2,
+   "active": 6,
+   "not_started": 1,
    "finished": 0,
    "total": 7
   },
@@ -2474,17 +2482,33 @@
    "sponsor": "Biogen Idec Research Limited",
    "hospital": "Hospital del Mar",
    "active": 3,
-   "not_started": 0,
+   "not_started": 1,
    "finished": 0,
-   "total": 3
+   "total": 4
   },
   {
    "sponsor": "Biogen Idec Research Limited",
    "hospital": "Vall d'Hebron",
-   "active": 3,
+   "active": 4,
    "not_started": 0,
    "finished": 0,
-   "total": 3
+   "total": 4
+  },
+  {
+   "sponsor": "Biogen Idec Research Limited",
+   "hospital": "Hospital Clínic",
+   "active": 2,
+   "not_started": 0,
+   "finished": 0,
+   "total": 2
+  },
+  {
+   "sponsor": "Biogen Idec Research Limited",
+   "hospital": "Hospital de Bellvitge",
+   "active": 1,
+   "not_started": 1,
+   "finished": 0,
+   "total": 2
   },
   {
    "sponsor": "Biogen Idec Research Limited",
@@ -2496,25 +2520,9 @@
   },
   {
    "sponsor": "Biogen Idec Research Limited",
-   "hospital": "Hospital Clínic",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Biogen Idec Research Limited",
    "hospital": "Hospital Sant Joan de Déu",
    "active": 0,
    "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Biogen Idec Research Limited",
-   "hospital": "Hospital de Bellvitge",
-   "active": 1,
-   "not_started": 0,
    "finished": 0,
    "total": 1
   },
@@ -3328,17 +3336,17 @@
   },
   {
    "sponsor": "Colorado Prevention Center",
-   "hospital": "Hospital del Mar",
-   "active": 0,
-   "not_started": 2,
-   "finished": 0,
-   "total": 2
-  },
-  {
-   "sponsor": "Colorado Prevention Center",
    "hospital": "Germans Trias i Pujol",
    "active": 1,
    "not_started": 0,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Colorado Prevention Center",
+   "hospital": "Hospital del Mar",
+   "active": 0,
+   "not_started": 1,
    "finished": 0,
    "total": 1
   },
@@ -4135,6 +4143,14 @@
    "total": 1
   },
   {
+   "sponsor": "Elevar Therapeutics Inc.",
+   "hospital": "HM Delfos",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
    "sponsor": "Eli Lilly",
    "hospital": "Vall d'Hebron",
    "active": 9,
@@ -4267,30 +4283,6 @@
    "hospital": "Parc Sanitari Sant Joan de Déu (Sant Boi)",
    "active": 0,
    "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Elion Therapeutics Inc.",
-   "hospital": "Hospital Clínic",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Elion Therapeutics Inc.",
-   "hospital": "Hospital del Mar",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Elion Therapeutics Inc.",
-   "hospital": "Vall d'Hebron",
-   "active": 1,
-   "not_started": 0,
    "finished": 0,
    "total": 1
   },
@@ -4520,14 +4512,6 @@
   },
   {
    "sponsor": "European Organisation For Research And Treatment Of Cancer",
-   "hospital": "ICO L'Hospitalet",
-   "active": 1,
-   "not_started": 2,
-   "finished": 0,
-   "total": 3
-  },
-  {
-   "sponsor": "European Organisation For Research And Treatment Of Cancer",
    "hospital": "Hospital de Sant Pau",
    "active": 2,
    "not_started": 0,
@@ -4537,6 +4521,14 @@
   {
    "sponsor": "European Organisation For Research And Treatment Of Cancer",
    "hospital": "ICO Badalona",
+   "active": 1,
+   "not_started": 1,
+   "finished": 0,
+   "total": 2
+  },
+  {
+   "sponsor": "European Organisation For Research And Treatment Of Cancer",
+   "hospital": "ICO L'Hospitalet",
    "active": 1,
    "not_started": 1,
    "finished": 0,
@@ -5841,18 +5833,18 @@
   {
    "sponsor": "GSK",
    "hospital": "Vall d'Hebron",
-   "active": 13,
+   "active": 12,
    "not_started": 8,
    "finished": 2,
-   "total": 23
+   "total": 22
   },
   {
    "sponsor": "GSK",
    "hospital": "Hospital Clínic",
-   "active": 4,
-   "not_started": 8,
+   "active": 3,
+   "not_started": 7,
    "finished": 2,
-   "total": 14
+   "total": 12
   },
   {
    "sponsor": "GSK",
@@ -5917,14 +5909,6 @@
    "not_started": 2,
    "finished": 0,
    "total": 2
-  },
-  {
-   "sponsor": "GSK",
-   "hospital": "HM Delfos",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
   },
   {
    "sponsor": "GSK",
@@ -6097,8 +6081,8 @@
   {
    "sponsor": "Generate Biomedicines Inc.",
    "hospital": "Germans Trias i Pujol",
-   "active": 0,
-   "not_started": 1,
+   "active": 1,
+   "not_started": 0,
    "finished": 0,
    "total": 1
   },
@@ -6465,8 +6449,8 @@
   {
    "sponsor": "Grupo Cooperativo De Estudio Y Tratamiento De Las Leucemias Agudas Y Mielodisplasias",
    "hospital": "Hospital del Mar",
-   "active": 0,
-   "not_started": 1,
+   "active": 1,
+   "not_started": 0,
    "finished": 0,
    "total": 1
   },
@@ -7329,6 +7313,46 @@
   {
    "sponsor": "Idp Discovery Pharma S.L.",
    "hospital": "ICO L'Hospitalet",
+   "active": 1,
+   "not_started": 0,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Idrx Inc.",
+   "hospital": "Vall d'Hebron",
+   "active": 2,
+   "not_started": 0,
+   "finished": 0,
+   "total": 2
+  },
+  {
+   "sponsor": "Idrx Inc.",
+   "hospital": "BarcelonaBeta Brain Research Center",
+   "active": 1,
+   "not_started": 0,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Idrx Inc.",
+   "hospital": "Fundació ACE",
+   "active": 1,
+   "not_started": 0,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Idrx Inc.",
+   "hospital": "Germans Trias i Pujol",
+   "active": 1,
+   "not_started": 0,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Idrx Inc.",
+   "hospital": "Hospital Sant Joan de Déu",
    "active": 1,
    "not_started": 0,
    "finished": 0,
@@ -9073,10 +9097,10 @@
   {
    "sponsor": "MSD",
    "hospital": "Vall d'Hebron",
-   "active": 41,
+   "active": 40,
    "not_started": 3,
    "finished": 2,
-   "total": 46
+   "total": 45
   },
   {
    "sponsor": "MSD",
@@ -9256,38 +9280,6 @@
   },
   {
    "sponsor": "Marinus Pharmaceuticals Inc.",
-   "hospital": "Vall d'Hebron",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Medac Gesellschaft fuer klinische Spezialprapaerate mbH",
-   "hospital": "Germans Trias i Pujol",
-   "active": 0,
-   "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Medac Gesellschaft fuer klinische Spezialprapaerate mbH",
-   "hospital": "ICO Badalona",
-   "active": 0,
-   "not_started": 0,
-   "finished": 1,
-   "total": 1
-  },
-  {
-   "sponsor": "Medac Gesellschaft fuer klinische Spezialprapaerate mbH",
-   "hospital": "ICO L'Hospitalet",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Medac Gesellschaft fuer klinische Spezialprapaerate mbH",
    "hospital": "Vall d'Hebron",
    "active": 1,
    "not_started": 0,
@@ -9928,19 +9920,19 @@
   },
   {
    "sponsor": "Novartis",
-   "hospital": "Hospital Sant Joan de Déu",
-   "active": 4,
-   "not_started": 5,
-   "finished": 0,
-   "total": 9
-  },
-  {
-   "sponsor": "Novartis",
    "hospital": "Parc Taulí (Sabadell)",
    "active": 1,
    "not_started": 6,
    "finished": 2,
    "total": 9
+  },
+  {
+   "sponsor": "Novartis",
+   "hospital": "Hospital Sant Joan de Déu",
+   "active": 3,
+   "not_started": 5,
+   "finished": 0,
+   "total": 8
   },
   {
    "sponsor": "Novartis",
@@ -9954,9 +9946,9 @@
    "sponsor": "Novartis",
    "hospital": "Hospital de Sant Pau",
    "active": 4,
-   "not_started": 4,
+   "not_started": 3,
    "finished": 0,
-   "total": 8
+   "total": 7
   },
   {
    "sponsor": "Novartis",
@@ -10681,10 +10673,10 @@
   {
    "sponsor": "Pfizer",
    "hospital": "Vall d'Hebron",
-   "active": 22,
+   "active": 21,
    "not_started": 1,
    "finished": 1,
-   "total": 24
+   "total": 23
   },
   {
    "sponsor": "Pfizer",
@@ -10706,9 +10698,9 @@
    "sponsor": "Pfizer",
    "hospital": "Hospital Sant Joan de Déu",
    "active": 3,
-   "not_started": 4,
+   "not_started": 3,
    "finished": 0,
-   "total": 7
+   "total": 6
   },
   {
    "sponsor": "Pfizer",
@@ -10729,10 +10721,10 @@
   {
    "sponsor": "Pfizer",
    "hospital": "Germans Trias i Pujol",
-   "active": 2,
+   "active": 1,
    "not_started": 2,
    "finished": 0,
-   "total": 4
+   "total": 3
   },
   {
    "sponsor": "Pfizer",
@@ -11561,26 +11553,10 @@
   {
    "sponsor": "Relay Therapeutics Inc.",
    "hospital": "Vall d'Hebron",
-   "active": 2,
+   "active": 1,
    "not_started": 1,
    "finished": 0,
-   "total": 3
-  },
-  {
-   "sponsor": "Relay Therapeutics Inc.",
-   "hospital": "ICO Badalona",
-   "active": 2,
-   "not_started": 0,
-   "finished": 0,
    "total": 2
-  },
-  {
-   "sponsor": "Relay Therapeutics Inc.",
-   "hospital": "HM Delfos",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
   },
   {
    "sponsor": "Relay Therapeutics Inc.",
@@ -11603,6 +11579,14 @@
    "hospital": "Hospital Sant Joan de Déu",
    "active": 0,
    "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Relay Therapeutics Inc.",
+   "hospital": "ICO Badalona",
+   "active": 1,
+   "not_started": 0,
    "finished": 0,
    "total": 1
   },
@@ -11745,18 +11729,18 @@
   {
    "sponsor": "Roche",
    "hospital": "Vall d'Hebron",
-   "active": 23,
+   "active": 22,
    "not_started": 9,
    "finished": 3,
-   "total": 35
+   "total": 34
   },
   {
    "sponsor": "Roche",
    "hospital": "Hospital Clínic",
-   "active": 9,
+   "active": 8,
    "not_started": 3,
    "finished": 1,
-   "total": 13
+   "total": 12
   },
   {
    "sponsor": "Roche",
@@ -11769,10 +11753,10 @@
   {
    "sponsor": "Roche",
    "hospital": "Hospital de Sant Pau",
-   "active": 5,
-   "not_started": 3,
+   "active": 6,
+   "not_started": 1,
    "finished": 0,
-   "total": 8
+   "total": 7
   },
   {
    "sponsor": "Roche",
@@ -11792,14 +11776,6 @@
   },
   {
    "sponsor": "Roche",
-   "hospital": "Hospital del Mar",
-   "active": 3,
-   "not_started": 1,
-   "finished": 0,
-   "total": 4
-  },
-  {
-   "sponsor": "Roche",
    "hospital": "Fundació ACE",
    "active": 1,
    "not_started": 2,
@@ -11816,9 +11792,9 @@
   },
   {
    "sponsor": "Roche",
-   "hospital": "Hospital de Bellvitge",
-   "active": 1,
-   "not_started": 2,
+   "hospital": "Hospital del Mar",
+   "active": 2,
+   "not_started": 1,
    "finished": 0,
    "total": 3
   },
@@ -11851,6 +11827,14 @@
    "hospital": "Centro Médico Teknon",
    "active": 2,
    "not_started": 0,
+   "finished": 0,
+   "total": 2
+  },
+  {
+   "sponsor": "Roche",
+   "hospital": "Hospital de Bellvitge",
+   "active": 1,
+   "not_started": 1,
    "finished": 0,
    "total": 2
   },
@@ -11993,10 +11977,10 @@
   {
    "sponsor": "Sanofi",
    "hospital": "Vall d'Hebron",
-   "active": 13,
+   "active": 12,
    "not_started": 5,
    "finished": 0,
-   "total": 18
+   "total": 17
   },
   {
    "sponsor": "Sanofi",
@@ -12056,23 +12040,7 @@
   },
   {
    "sponsor": "Sanofi",
-   "hospital": "BarcelonaBeta Brain Research Center",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Sanofi",
    "hospital": "Centro Médico Teknon",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Sanofi",
-   "hospital": "Fundació ACE",
    "active": 1,
    "not_started": 0,
    "finished": 0,
@@ -12578,9 +12546,9 @@
    "sponsor": "Summit Therapeutics Inc.",
    "hospital": "ICO Badalona",
    "active": 0,
-   "not_started": 2,
+   "not_started": 3,
    "finished": 0,
-   "total": 2
+   "total": 3
   },
   {
    "sponsor": "Summit Therapeutics Inc.",
