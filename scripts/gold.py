@@ -5,6 +5,7 @@
     data/gold/new.json               last 7 days: new trials, and hospitals joining listed trials
     data/gold/sponsors.json          latest day: trials per sponsor, type and country
     data/gold/sponsor_hospitals.json latest day: trials per sponsor and hospital, by site status (the map's company picker)
+    data/gold/hospital_trials.json   latest day: each hospital's open trials, in list order (click a hospital)
 
 Every file says which day it describes and what its numbers are counted out of
 (decision 30 Nov: every number shows its base).
@@ -257,6 +258,55 @@ def build_sponsor_hospitals(day):
     }
 
 
+FLAGS = {"ENFERMEDAD RARA": "rare_disease", "TERAPIA AVANZADA": "advanced_therapy", "INCLUYE PLACEBO": "placebo"}
+
+
+def build_hospital_trials(day, new, sponsors):
+    """Each hospital's open trials, for the list that opens when you click a hospital on the map.
+    Only pairs that are not finished (scope rule 1 Dec). Trial facts are stored once in 'trials';
+    each hospital lists [trial id, status here, new here in the last 7 days].
+    Order (decision 21 Dec): not started first, then new ones, then sponsors with the most
+    open trials in Barcelona, then sponsor name and trial id so every machine writes the same order."""
+    sites = load(day, "sites")
+    sites = sites[~sites["hospital"].str.startswith("Other: ") & (sites["ESTADO"] != "Finalizado")]
+    trials = load(day, "trials").set_index("IDENTIFICADOR")
+    trial_sponsor = load(day, "sponsors").set_index("IDENTIFICADOR")
+    size = {r["sponsor"]: r["open_trials"] for r in sponsors["sponsors"]}
+
+    # pairs that are new in new.json's window: every hospital of a new trial, and each hospital joining
+    new_pairs = {(t["id"], h["hospital"]) for t in new["new_trials"] for h in t["hospitals"]}
+    new_pairs |= {(r["id"], r["hospital"]) for r in new["hospitals_joining"]}
+
+    facts = {}
+    for tid in sorted(set(sites["IDENTIFICADOR"])):
+        sponsor = trial_sponsor.at[tid, "sponsor"] if tid in trial_sponsor.index else None
+        facts[tid] = {
+            "sponsor": sponsor,
+            "sponsor_type": trial_sponsor.at[tid, "TIPO PROMOTOR"] if tid in trial_sponsor.index else None,
+            "areas": areas(trials.at[tid, "ÁREA TERAPÉUTICA"]),
+            "title_es": str(trials.at[tid, "TITULO PÚBLICO"]).strip(),
+            **{key: trials.at[tid, col] == "Si" for col, key in FLAGS.items()},
+            "hospitals": sorted(sites.loc[sites["IDENTIFICADOR"] == tid, "hospital"]),
+        }
+
+    lists = {}
+    for hosp, group in sites.groupby("hospital"):
+        rows = [[tid, STATUS_KEYS[s], (tid, hosp) in new_pairs]
+                for tid, s in zip(group["IDENTIFICADOR"], group["ESTADO"])]
+        rows.sort(key=lambda r: (r[1] != "not_started", not r[2],
+                                 -size.get(facts[r[0]]["sponsor"], 0), facts[r[0]]["sponsor"] or "", r[0]))
+        lists[hosp] = rows
+
+    return {
+        "snapshot_date": day,
+        "base": {"open_pairs": len(sites), "open_trials": len(facts), "hospitals": len(lists),
+                 "new_window": new["window"]},
+        "columns": ["id", "status", "new"],
+        "trials": facts,
+        "hospitals": lists,
+    }
+
+
 def write(name, data):
     GOLD.mkdir(parents=True, exist_ok=True)
     with open(GOLD / f"{name}.json", "w", encoding="utf-8") as f:
@@ -272,12 +322,14 @@ def main():
     new = build_new(days)
     sponsors = build_sponsors(latest)
     sponsor_hospitals = build_sponsor_hospitals(latest)
+    hospital_trials = build_hospital_trials(latest, new, sponsors)
 
     write("hospitals", hospitals)
     write("hospitals_by_day", by_day)
     write("new", new)
     write("sponsors", sponsors)
     write("sponsor_hospitals", sponsor_hospitals)
+    write("hospital_trials", hospital_trials)
 
     top = hospitals["hospitals"][0]
     print(f"Gold {latest} (from {len(days)} silver days)")
@@ -291,6 +343,9 @@ def main():
           f"{sponsors['sponsors'][0]['trials']} trials")
     print(f"  sponsor_hospitals.json: {len(sponsor_hospitals['rows'])} rows, "
           f"{sponsor_hospitals['base']['pairs_without_a_sponsor']} pairs without a sponsor")
+    b = hospital_trials["base"]
+    print(f"  hospital_trials.json: {b['open_pairs']} open trial and hospital pairs, "
+          f"{b['open_trials']} trials, {b['hospitals']} hospitals")
 
 
 if __name__ == "__main__":
