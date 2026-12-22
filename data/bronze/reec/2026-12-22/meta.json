@@ -1,0 +1,12 @@
+{
+  "source": "REec (AEMPS), reec.aemps.es, Excel export",
+  "filters": "province Barcelona, status recruiting",
+  "downloaded_at": "2026-12-22T06:18:22+00:00",
+  "search_trials": 1545,
+  "snapshot_date": "2026-12-22",
+  "rows": {
+    "trials": 1545,
+    "sites": 13699,
+    "sponsors": 1545
+  }
+}
