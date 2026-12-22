@@ -1,18 +1,14 @@
 {
- "snapshot_date": "2026-12-21",
+ "snapshot_date": "2026-12-22",
  "base": {
-  "open_pairs": 3208,
-  "open_trials": 1493,
+  "open_pairs": 3199,
+  "open_trials": 1490,
   "hospitals": 35,
   "new_window": {
    "days": 7,
-   "from": "2026-12-15",
-   "to": "2026-12-21",
+   "from": "2026-12-16",
+   "to": "2026-12-22",
    "compared": [
-    [
-     "2026-12-14",
-     "2026-12-15"
-    ],
     [
      "2026-12-15",
      "2026-12-16"
@@ -36,6 +32,10 @@
     [
      "2026-12-20",
      "2026-12-21"
+    ],
+    [
+     "2026-12-21",
+     "2026-12-22"
     ]
    ],
    "skipped_gaps": []
@@ -1358,7 +1358,7 @@
    "areas": [
     "Cancer"
    ],
-   "title_es": "Estudio abierto en el que se compara lutecio (177Lu) vipivotida tetraxetano (también denominado [177Lu]Lu-PSMA-617 o 177Lu-PSMA-617 y, en adelante, denominado AAA617) frente a la observación en CPOM positivo para PSMA.",
+   "title_es": "An International, Prospective, Open-label, Multi-center, Randomized Phase III Study comparing lutetium (177Lu) vipivotide tetraxetan (AAA617) versus Observation to delay castration or disease recurrence in adult male patients with prostate-specific membrane antigen (PSMA) positive Oligometastatic Prostate Cancer (OMPC)",
    "rare_disease": false,
    "advanced_therapy": false,
    "placebo": false,
@@ -1914,21 +1914,6 @@
    "placebo": true,
    "hospitals": [
     "Hospital de Sant Pau"
-   ]
-  },
-  "2023-503698-40-00": {
-   "sponsor": "Fundacion Para La Formacion E Investigacion Sanitaria De La Region De Murcia",
-   "sponsor_type": "No Comercial",
-   "areas": [
-    "Female urology, gynaecology and pregnancy"
-   ],
-   "title_es": "Uso de Aspirina versus placebo en la prevención de preeclampsia en embarazos gemelares:  Estudio controlado aleatorizado, multicéntrico, doble ciego (ASPRE-T)",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": true,
-   "hospitals": [
-    "Quirónsalud Dexeus",
-    "Vall d'Hebron"
    ]
   },
   "2023-503708-10-00": {
@@ -3171,20 +3156,6 @@
    "hospitals": [
     "Germans Trias i Pujol",
     "ICO L'Hospitalet",
-    "Vall d'Hebron"
-   ]
-  },
-  "2023-505635-13-00": {
-   "sponsor": "Biogen Idec Research Limited",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Immune system diseases"
-   ],
-   "title_es": "Estudio para evaluar la eficacia y la seguridad continuas de litifilimab (BIIB059) en adultos con lupus eritematoso sistémico activo (EMERALD)",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": true,
-   "hospitals": [
     "Vall d'Hebron"
    ]
   },
@@ -9061,7 +9032,7 @@
    "areas": [
     "Cancer"
    ],
-   "title_es": "Estudio en fase I/II del inhibidor selectivo de la cinasa del linfoma anaplásico (ALK) NVL-655 en pacientes con CPNM avanzado y otros tumores sólidos (ALKOVE-1)",
+   "title_es": "A Phase 1/2 Study of the Selective Anaplastic Lymphoma Kinase (ALK) Inhibitor NVL-655 in Patients with Advanced NSCLC and Other Solid Tumors (ALKOVE-1)",
    "rare_disease": false,
    "advanced_therapy": false,
    "placebo": false,
@@ -9390,7 +9361,7 @@
    "areas": [
     "Cancer"
    ],
-   "title_es": "Estudio de fase 1b/2, abierto y multicéntrico para evaluar la seguridad y la eficacia de raludotatug deruxtecán, con o sin otros fármacos antineoplásicos en investigación, en participantes con carcinoma epitelial de ovario seroso de alto grado, carcinoma peritoneal primario o carcinoma de trompas de Falopio que han recidivado después de recibir quimioterapia con derivados del platino.",
+   "title_es": "A Phase 1b/2 Open-label, Multicenter Study to Evaluate the Safety and Efficacy of Raludotatug Deruxtecan With or Without Other Anticancer Investigational Agents in Participants with High-grade Serous Epithelial Ovarian, Primary Peritoneal, or Fallopian Tube Cancer Who Have Relapsed After Prior Platinum-based Chemotherapy",
    "rare_disease": false,
    "advanced_therapy": false,
    "placebo": false,
@@ -9534,22 +9505,6 @@
    "hospitals": [
     "ICO Badalona",
     "ICO L'Hospitalet"
-   ]
-  },
-  "2024-514974-39-00": {
-   "sponsor": "Longboard Pharmaceuticals Inc.",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Nervous system diseases"
-   ],
-   "title_es": "Estudio abierto de fase 3 para investigar bexicaserina (LP352) en niños y adultos con encefalopatía epiléptica y del desarrollo",
-   "rare_disease": true,
-   "advanced_therapy": false,
-   "placebo": true,
-   "hospitals": [
-    "Hospital Sant Joan de Déu",
-    "Hospital de Sant Pau",
-    "Vall d'Hebron"
    ]
   },
   "2024-514991-41-01": {
@@ -10801,20 +10756,6 @@
     "Vall d'Hebron"
    ]
   },
-  "2024-516623-14-00": {
-   "sponsor": "Pierre Fabre Medicament",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Immune system diseases"
-   ],
-   "title_es": "Estudio en fase II, abierto, de tabelecleucel en pacientes con enfermedades asociadas al virus de Epstein-Barr (EBVision)",
-   "rare_disease": true,
-   "advanced_therapy": true,
-   "placebo": false,
-   "hospitals": [
-    "Vall d'Hebron"
-   ]
-  },
   "2024-516633-12-00": {
    "sponsor": "Shanghai Henlius Biotech Inc.",
    "sponsor_type": "Comercial",
@@ -11165,7 +11106,7 @@
    "areas": [
     "Immune system diseases"
    ],
-   "title_es": "Estudio de seguridad y eficacia a largo plazo de riliprubart en participantes con CIDP",
+   "title_es": "Long-term safety and efficacy study of riliprubart in participants with CIDP",
    "rare_disease": true,
    "advanced_therapy": false,
    "placebo": false,
@@ -11400,22 +11341,6 @@
    "placebo": false,
    "hospitals": [
     "Hospital del Mar",
-    "Vall d'Hebron"
-   ]
-  },
-  "2024-517432-21-00": {
-   "sponsor": "Corcept Therapeutics Inc.",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Cancer"
-   ],
-   "title_es": "Estudio abierto, mundial y multigrupo para evaluar la eficacia y la seguridad de relacorilant en combinación con diferentes planes de tratamiento en pacientes con cánceres ginecológicos (BELLA)",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": false,
-   "hospitals": [
-    "Germans Trias i Pujol",
-    "ICO Badalona",
     "Vall d'Hebron"
    ]
   },
@@ -11809,20 +11734,6 @@
     "Hospital Clínic",
     "Hospital Quirónsalud Barcelona",
     "Quirónsalud Dexeus"
-   ]
-  },
-  "2024-517992-19-00": {
-   "sponsor": "Eleva GmbH",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Immune system diseases"
-   ],
-   "title_es": "Ensayo clínico para comprobar la seguridad, la tolerabilidad y la forma en que el organismo procesa el CPV-104 en personas sanas y pacientes con glomerulopatía C3.",
-   "rare_disease": true,
-   "advanced_therapy": false,
-   "placebo": false,
-   "hospitals": [
-    "Fundació Puigvert"
    ]
   },
   "2024-518011-19-01": {
@@ -15058,29 +14969,13 @@
     "Vall d'Hebron"
    ]
   },
-  "2025-521152-34-00": {
-   "sponsor": "AstraZeneca",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Blood diseases"
-   ],
-   "title_es": "Estudio para evaluar acalabrutinib, en combinación con el estándar de tratamiento R-CHOP, para el linfoma de células del manto no tratado previamente en España",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": false,
-   "hospitals": [
-    "Hospital Clínic",
-    "ICO Badalona",
-    "Vall d'Hebron"
-   ]
-  },
   "2025-521173-13-00": {
    "sponsor": "Daiichi Sankyo Inc.",
    "sponsor_type": "Comercial",
    "areas": [
     "Cancer"
    ],
-   "title_es": "Ensayo en fase I, llevado a cabo por primera vez en humanos de DS3610a en participantes con tumores sólidos en estadio avanzado",
+   "title_es": "First-in-Human Trial of DS3610a in Participants with Advanced Solid Tumors",
    "rare_disease": false,
    "advanced_therapy": false,
    "placebo": false,
@@ -15216,7 +15111,7 @@
    "areas": [
     "Cancer"
    ],
-   "title_es": "Estudio en fase II, multicéntrico y abierto de TYRA-300 en el cáncer de vejiga sin invasión muscular",
+   "title_es": "A multicenter, open-label, Phase 2 study of TYRA-300 in non-muscle invasive bladder cancer",
    "rare_disease": false,
    "advanced_therapy": false,
    "placebo": false,
@@ -15762,13 +15657,12 @@
    "areas": [
     "Blood diseases"
    ],
-   "title_es": "Ensayo de fase III de VMX-C001 frente a la atención farmacológica habitual en pacientes que toman un anticoagulante oral directo del FXa que requieren una intervención quirúrgica urgente con o sin heparina",
+   "title_es": "Phase 3 trial of VMX-C001 vs usual pharmacological care in patients taking a FXa direct oral anticoagulant who require urgent surgery with or without heparin",
    "rare_disease": false,
    "advanced_therapy": false,
    "placebo": false,
    "hospitals": [
     "Hospital Clínic",
-    "Hospital de Bellvitge",
     "Hospital del Mar"
    ]
   },
@@ -16058,7 +15952,7 @@
    "areas": [
     "Female urology, gynaecology and pregnancy"
    ],
-   "title_es": "Un estudio de fase I para evaluar la seguridad y la tolerabilidad de MBF-362 en mujeres sanas y la eficacia preliminar en mujeres sanas con diagnóstico de dismenorrea primaria.",
+   "title_es": "A phase I Study to Assess the Safety and Tolerability of MBF-362 in Healthy Women, and Preliminary Efficacy in Otherwise Healthy Women diagnosed with Primary Dysmenorrhea",
    "rare_disease": false,
    "advanced_therapy": false,
    "placebo": false,
@@ -16247,7 +16141,7 @@
    "areas": [
     "Cancer"
    ],
-   "title_es": "Escalado y expansión de dosis en abierto seguido de un estudio de fase II de tulmimetostat (DZR123) y JSB462 (luxdegalutamida) en pacientes con cáncer de próstata metastásico resistente a la castración (CPMRC) en progresión.",
+   "title_es": "A clinical trial to learn about the effects of DZR123 and JSB462 given together in men with advanced prostate cancer that has stopped responding to other treatments",
    "rare_disease": false,
    "advanced_therapy": false,
    "placebo": false,
@@ -16549,7 +16443,7 @@
    "areas": [
     "Immune system diseases"
    ],
-   "title_es": "Estudio para evaluar la eficacia y la seguridad del deucrictibant para profilaxis y tratamiento a demanda de los episodios de angioedema en adultos con angioedema adquirido",
+   "title_es": "Study to Evaluate the Efficacy and Safety of Deucrictibant for Prophylactic and On-demand Treatment of Angioedema Attacks in Adults with Acquired Angioedema",
    "rare_disease": true,
    "advanced_therapy": false,
    "placebo": true,
@@ -17964,6 +17858,7 @@
    "advanced_therapy": false,
    "placebo": false,
    "hospitals": [
+    "Hospital de Bellvitge",
     "ICO L'Hospitalet"
    ]
   },
@@ -19009,6 +18904,20 @@
     "Hospital Clínic",
     "Parc Taulí (Sabadell)",
     "Vall d'Hebron"
+   ]
+  },
+  "2025-523539-20-00": {
+   "sponsor": "Tyra Biosciences Inc.",
+   "sponsor_type": "Comercial",
+   "areas": [
+    "Cancer"
+   ],
+   "title_es": "A study to investigate dabogratinib (TYRA-300) in participants with Low Grade Upper Tract  Urothelial Carcinoma",
+   "rare_disease": true,
+   "advanced_therapy": false,
+   "placebo": false,
+   "hospitals": [
+    "Fundació Puigvert"
    ]
   },
   "2025-523552-31-00": {
@@ -21001,7 +20910,7 @@
    "areas": [
     "Cancer"
    ],
-   "title_es": "Estudio aleatorizado de fase 2, doble ciego, controlado con placebo de tocilizumab profiláctico para prevenir el síndrome de liberación de citocinas en mieloma múltiple recidivante/refractario.",
+   "title_es": "Phase 2 Randomized, Double-blind, Placebo-controlled Study of Prophylactic\nTocilizumab to Prevent Cytokine Release Syndrome in Relapsed/Refractory Multiple Myeloma",
    "rare_disease": false,
    "advanced_therapy": false,
    "placebo": true,
@@ -22359,6 +22268,20 @@
     "HM Delfos"
    ]
   },
+  "2026-526240-13-00": {
+   "sponsor": "MSD",
+   "sponsor_type": "Comercial",
+   "areas": [
+    "Cancer"
+   ],
+   "title_es": "A clinical trial of sacituzumab tirumotecan to treat prostate cancer (MK-2870-01A)",
+   "rare_disease": false,
+   "advanced_therapy": false,
+   "placebo": false,
+   "hospitals": [
+    "Parc Taulí (Sabadell)"
+   ]
+  },
   "2026-526241-98-00": {
    "sponsor": "Kymera Therapeutics Inc.",
    "sponsor_type": "Comercial",
@@ -22371,6 +22294,21 @@
    "placebo": false,
    "hospitals": [
     "Clínica Respira Dr Juanola"
+   ]
+  },
+  "2026-526262-24-00": {
+   "sponsor": "Janssen",
+   "sponsor_type": "Comercial",
+   "areas": [
+    "Immune system diseases"
+   ],
+   "title_es": "A Study of JNJ-95597528 in Participants With Inadequately Controlled Moderate to Severe Asthma ( READY-BREATHE)",
+   "rare_disease": false,
+   "advanced_therapy": false,
+   "placebo": true,
+   "hospitals": [
+    "Germans Trias i Pujol",
+    "Hospital de Sant Pau"
    ]
   },
   "2026-526264-20-00": {
@@ -22491,6 +22429,20 @@
    "hospitals": [
     "Hospital Clínic",
     "Vall d'Hebron"
+   ]
+  },
+  "2026-526407-30-00": {
+   "sponsor": "MSD",
+   "sponsor_type": "Comercial",
+   "areas": [
+    "Cancer"
+   ],
+   "title_es": "A clinical trial of sacituzumab tirumotecan (sac-TMT) and pembrolizumab in participants with bladder cancer (MK-2870-055)",
+   "rare_disease": false,
+   "advanced_therapy": false,
+   "placebo": false,
+   "hospitals": [
+    "Parc Taulí (Sabadell)"
    ]
   },
   "2026-526415-11-00": {
@@ -23114,6 +23066,11 @@
   ],
   "Fundació Puigvert": [
    [
+    "2025-523539-20-00",
+    "not_started",
+    true
+   ],
+   [
     "2025-521756-39-00",
     "not_started",
     false
@@ -23125,11 +23082,6 @@
    ],
    [
     "2024-512177-27-01",
-    "not_started",
-    false
-   ],
-   [
-    "2024-517992-19-00",
     "not_started",
     false
    ],
@@ -23222,6 +23174,11 @@
    ]
   ],
   "Germans Trias i Pujol": [
+   [
+    "2026-526262-24-00",
+    "not_started",
+    true
+   ],
    [
     "2023-506460-14-00",
     "not_started",
@@ -23913,11 +23870,6 @@
     false
    ],
    [
-    "2024-517432-21-00",
-    "active",
-    false
-   ],
-   [
     "2024-517529-26-00",
     "active",
     false
@@ -24369,11 +24321,6 @@
     true
    ],
    [
-    "2026-526742-27-00",
-    "not_started",
-    true
-   ],
-   [
     "2024-518450-16-00",
     "not_started",
     true
@@ -24450,6 +24397,11 @@
    ],
    [
     "2025-524314-29-00",
+    "not_started",
+    false
+   ],
+   [
+    "2026-526742-27-00",
     "not_started",
     false
    ],
@@ -25234,11 +25186,6 @@
     false
    ],
    [
-    "2025-521152-34-00",
-    "active",
-    false
-   ],
-   [
     "2025-521614-26-00",
     "active",
     false
@@ -25954,11 +25901,6 @@
     false
    ],
    [
-    "2025-521742-15-00",
-    "active",
-    false
-   ],
-   [
     "2025-523495-23-00",
     "active",
     false
@@ -25974,17 +25916,17 @@
     false
    ],
    [
+    "2025-521742-15-00",
+    "active",
+    false
+   ],
+   [
     "2024-512960-75-00",
     "active",
     false
    ],
    [
     "2024-515201-26-00",
-    "active",
-    false
-   ],
-   [
-    "2024-516331-27-00",
     "active",
     false
    ],
@@ -26065,6 +26007,11 @@
    ],
    [
     "2023-507119-36-00",
+    "active",
+    false
+   ],
+   [
+    "2024-516331-27-00",
     "active",
     false
    ],
@@ -26865,11 +26812,6 @@
   ],
   "Hospital Quirónsalud Barcelona": [
    [
-    "2025-521737-91-00",
-    "not_started",
-    false
-   ],
-   [
     "2025-522791-92-00",
     "not_started",
     false
@@ -26980,6 +26922,11 @@
     false
    ],
    [
+    "2025-521737-91-00",
+    "active",
+    false
+   ],
+   [
     "2025-521000-22-00",
     "active",
     false
@@ -27040,12 +26987,12 @@
     false
    ],
    [
-    "2023-510203-21-00",
+    "2025-522960-34-00",
     "active",
     false
    ],
    [
-    "2025-522960-34-00",
+    "2023-510203-21-00",
     "active",
     false
    ],
@@ -27317,12 +27264,12 @@
     false
    ],
    [
-    "2024-514239-21-00",
+    "2023-506546-23-00",
     "not_started",
     false
    ],
    [
-    "2023-506546-23-00",
+    "2024-514239-21-00",
     "not_started",
     false
    ],
@@ -27852,11 +27799,6 @@
     false
    ],
    [
-    "2024-514974-39-00",
-    "active",
-    false
-   ],
-   [
     "2022-503067-15-00",
     "active",
     false
@@ -27926,17 +27868,12 @@
   ],
   "Hospital de Bellvitge": [
    [
-    "2026-526742-27-00",
+    "2025-522914-22-00",
     "not_started",
     true
    ],
    [
     "2025-524660-38-00",
-    "not_started",
-    true
-   ],
-   [
-    "2026-527229-36-00",
     "not_started",
     true
    ],
@@ -27991,7 +27928,7 @@
     false
    ],
    [
-    "2025-523884-39-00",
+    "2026-526742-27-00",
     "not_started",
     false
    ],
@@ -28111,6 +28048,11 @@
     false
    ],
    [
+    "2026-527229-36-00",
+    "not_started",
+    false
+   ],
+   [
     "2026-527885-60-00",
     "not_started",
     false
@@ -28172,11 +28114,6 @@
    ],
    [
     "2025-524490-17-00",
-    "not_started",
-    false
-   ],
-   [
-    "2025-521632-12-00",
     "not_started",
     false
    ],
@@ -28247,6 +28184,11 @@
    ],
    [
     "2025-522542-40-00",
+    "active",
+    false
+   ],
+   [
+    "2025-523884-39-00",
     "active",
     false
    ],
@@ -28431,6 +28373,11 @@
     false
    ],
    [
+    "2025-521277-14-00",
+    "active",
+    false
+   ],
+   [
     "2024-516277-68-00",
     "active",
     false
@@ -28517,11 +28464,6 @@
    ],
    [
     "2024-516559-41-00",
-    "active",
-    false
-   ],
-   [
-    "2025-521277-14-00",
     "active",
     false
    ],
@@ -28642,6 +28584,11 @@
     true
    ],
    [
+    "2026-526262-24-00",
+    "not_started",
+    true
+   ],
+   [
     "2024-519994-20-00",
     "not_started",
     true
@@ -28653,11 +28600,6 @@
    ],
    [
     "2026-525757-37-00",
-    "not_started",
-    true
-   ],
-   [
-    "2024-518450-16-00",
     "not_started",
     true
    ],
@@ -29255,6 +29197,11 @@
     "2022-502972-22-00",
     "not_started",
     false
+   ],
+   [
+    "2024-518450-16-00",
+    "active",
+    true
    ],
    [
     "2023-505866-27-00",
@@ -29992,11 +29939,6 @@
     false
    ],
    [
-    "2024-514974-39-00",
-    "active",
-    false
-   ],
-   [
     "2024-512798-29-00",
     "active",
     false
@@ -30168,11 +30110,6 @@
   ],
   "Hospital del Mar": [
    [
-    "2026-526742-27-00",
-    "not_started",
-    true
-   ],
-   [
     "2025-524660-38-00",
     "not_started",
     true
@@ -30189,6 +30126,11 @@
    ],
    [
     "2025-524078-40-00",
+    "not_started",
+    false
+   ],
+   [
+    "2026-526742-27-00",
     "not_started",
     false
    ],
@@ -30998,6 +30940,11 @@
     false
    ],
    [
+    "2025-521277-14-00",
+    "active",
+    false
+   ],
+   [
     "2024-516380-81-00",
     "active",
     false
@@ -31173,11 +31120,6 @@
     false
    ],
    [
-    "2025-521277-14-00",
-    "active",
-    false
-   ],
-   [
     "2025-521632-12-00",
     "active",
     false
@@ -31330,11 +31272,6 @@
     false
    ],
    [
-    "2025-523684-38-00",
-    "not_started",
-    false
-   ],
-   [
     "2024-512659-19-00",
     "not_started",
     false
@@ -31430,11 +31367,6 @@
     false
    ],
    [
-    "2024-517432-21-00",
-    "not_started",
-    false
-   ],
-   [
     "2023-509336-25-00",
     "not_started",
     false
@@ -31521,11 +31453,6 @@
    ],
    [
     "2025-520466-22-00",
-    "active",
-    false
-   ],
-   [
-    "2025-521152-34-00",
     "active",
     false
    ],
@@ -31701,6 +31628,11 @@
    ],
    [
     "2024-517247-31-00",
+    "active",
+    false
+   ],
+   [
+    "2025-523684-38-00",
     "active",
     false
    ],
@@ -32192,11 +32124,6 @@
     false
    ],
    [
-    "2024-516622-57-00",
-    "not_started",
-    false
-   ],
-   [
     "2025-520675-86-00",
     "not_started",
     false
@@ -32208,6 +32135,11 @@
    ],
    [
     "2025-521128-31-00",
+    "not_started",
+    false
+   ],
+   [
+    "2024-516622-57-00",
     "not_started",
     false
    ],
@@ -33405,6 +33337,16 @@
   ],
   "Parc Taulí (Sabadell)": [
    [
+    "2026-526240-13-00",
+    "not_started",
+    true
+   ],
+   [
+    "2026-526407-30-00",
+    "not_started",
+    true
+   ],
+   [
     "2025-523670-17-00",
     "not_started",
     false
@@ -34169,11 +34111,6 @@
     false
    ],
    [
-    "2023-503698-40-00",
-    "not_started",
-    false
-   ],
-   [
     "2025-521919-39-00",
     "not_started",
     false
@@ -34354,11 +34291,6 @@
    ],
    [
     "2024-512410-18-00",
-    "not_started",
-    true
-   ],
-   [
-    "2026-526392-39-00",
     "not_started",
     true
    ],
@@ -34993,16 +34925,6 @@
     false
    ],
    [
-    "2023-506759-51-00",
-    "not_started",
-    false
-   ],
-   [
-    "2024-516623-14-00",
-    "not_started",
-    false
-   ],
-   [
     "2024-519822-18-00",
     "not_started",
     false
@@ -35069,6 +34991,11 @@
    ],
    [
     "2023-507119-36-00",
+    "not_started",
+    false
+   ],
+   [
+    "2023-506759-51-00",
     "not_started",
     false
    ],
@@ -35403,6 +35330,11 @@
     false
    ],
    [
+    "2026-526392-39-00",
+    "not_started",
+    false
+   ],
+   [
     "2026-525810-80-00",
     "not_started",
     false
@@ -35614,11 +35546,6 @@
    ],
    [
     "2024-513578-23-00",
-    "not_started",
-    false
-   ],
-   [
-    "2023-503698-40-00",
     "not_started",
     false
    ],
@@ -35994,11 +35921,6 @@
    ],
    [
     "2025-520626-37-00",
-    "active",
-    false
-   ],
-   [
-    "2025-521152-34-00",
     "active",
     false
    ],
@@ -37573,21 +37495,6 @@
     false
    ],
    [
-    "2023-505635-13-00",
-    "active",
-    false
-   ],
-   [
-    "2024-519345-30-00",
-    "active",
-    false
-   ],
-   [
-    "2025-521742-15-00",
-    "active",
-    false
-   ],
-   [
     "2023-504999-25-00",
     "active",
     false
@@ -37619,6 +37526,16 @@
    ],
    [
     "2025-523495-23-00",
+    "active",
+    false
+   ],
+   [
+    "2024-519345-30-00",
+    "active",
+    false
+   ],
+   [
+    "2025-521742-15-00",
     "active",
     false
    ],
@@ -37669,16 +37586,6 @@
    ],
    [
     "2023-508644-22-00",
-    "active",
-    false
-   ],
-   [
-    "2023-510203-21-00",
-    "active",
-    false
-   ],
-   [
-    "2024-516622-57-00",
     "active",
     false
    ],
@@ -37784,6 +37691,16 @@
    ],
    [
     "2025-521314-25-00",
+    "active",
+    false
+   ],
+   [
+    "2023-510203-21-00",
+    "active",
+    false
+   ],
+   [
+    "2024-516622-57-00",
     "active",
     false
    ],
@@ -38443,11 +38360,6 @@
     false
    ],
    [
-    "2024-517432-21-00",
-    "active",
-    false
-   ],
-   [
     "2024-519521-37-01",
     "active",
     false
@@ -38644,11 +38556,6 @@
    ],
    [
     "2023-509532-25-00",
-    "active",
-    false
-   ],
-   [
-    "2024-514974-39-00",
     "active",
     false
    ],

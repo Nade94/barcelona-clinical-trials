@@ -1,14 +1,10 @@
 {
- "snapshot_date": "2026-12-21",
+ "snapshot_date": "2026-12-22",
  "window": {
   "days": 7,
-  "from": "2026-12-15",
-  "to": "2026-12-21",
+  "from": "2026-12-16",
+  "to": "2026-12-22",
   "compared": [
-   [
-    "2026-12-14",
-    "2026-12-15"
-   ],
    [
     "2026-12-15",
     "2026-12-16"
@@ -32,15 +28,91 @@
    [
     "2026-12-20",
     "2026-12-21"
+   ],
+   [
+    "2026-12-21",
+    "2026-12-22"
    ]
   ],
   "skipped_gaps": []
  },
  "base": {
-  "trials_now": 1548,
-  "pairs_now": 3428
+  "trials_now": 1545,
+  "pairs_now": 3420
  },
  "new_trials": [
+  {
+   "found": "2026-12-22",
+   "id": "2025-523539-20-00",
+   "areas": [
+    "Cancer"
+   ],
+   "sponsor": "Tyra Biosciences Inc.",
+   "sponsor_type": "Comercial",
+   "title_es": "A study to investigate dabogratinib (TYRA-300) in participants with Low Grade Upper Tract  Urothelial Carcinoma",
+   "hospitals": [
+    {
+     "hospital": "Fundació Puigvert",
+     "status": "not_started"
+    }
+   ]
+  },
+  {
+   "found": "2026-12-22",
+   "id": "2026-526240-13-00",
+   "areas": [
+    "Cancer"
+   ],
+   "sponsor": "MSD",
+   "sponsor_type": "Comercial",
+   "title_es": "A clinical trial of sacituzumab tirumotecan to treat prostate cancer (MK-2870-01A)",
+   "hospitals": [
+    {
+     "hospital": "Parc Taulí (Sabadell)",
+     "status": "not_started"
+    }
+   ]
+  },
+  {
+   "found": "2026-12-22",
+   "id": "2026-526262-24-00",
+   "areas": [
+    "Immune system diseases"
+   ],
+   "sponsor": "Janssen",
+   "sponsor_type": "Comercial",
+   "title_es": "A Study of JNJ-95597528 in Participants With Inadequately Controlled Moderate to Severe Asthma ( READY-BREATHE)",
+   "hospitals": [
+    {
+     "hospital": "Germans Trias i Pujol",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Hospital de Sant Pau",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Other: Pectus Respiratory Health S.L.",
+     "status": "not_started"
+    }
+   ]
+  },
+  {
+   "found": "2026-12-22",
+   "id": "2026-526407-30-00",
+   "areas": [
+    "Cancer"
+   ],
+   "sponsor": "MSD",
+   "sponsor_type": "Comercial",
+   "title_es": "A clinical trial of sacituzumab tirumotecan (sac-TMT) and pembrolizumab in participants with bladder cancer (MK-2870-055)",
+   "hospitals": [
+    {
+     "hospital": "Parc Taulí (Sabadell)",
+     "status": "not_started"
+    }
+   ]
+  },
   {
    "found": "2026-12-19",
    "id": "2024-518450-16-00",
@@ -61,7 +133,7 @@
     },
     {
      "hospital": "Hospital de Sant Pau",
-     "status": "not_started"
+     "status": "active"
     },
     {
      "hospital": "Vall d'Hebron",
@@ -260,67 +332,27 @@
      "status": "not_started"
     }
    ]
-  },
-  {
-   "found": "2026-12-15",
-   "id": "2026-526392-39-00",
-   "areas": [
-    "Immune system diseases"
-   ],
-   "sponsor": "Swedish Orphan Biovitrum AB (publ)",
-   "sponsor_type": "Comercial",
-   "title_es": "Estudio de 2 años en el que se evalúa si el pegcetacoplán puede prevenir de forma segura la reaparición de la glomerulopatía C3 o la glomerulonefritis membranoproliferativa mediada por complejos inmunes primaria después de un trasplante de riñón",
-   "hospitals": [
-    {
-     "hospital": "Vall d'Hebron",
-     "status": "not_started"
-    }
-   ]
-  },
-  {
-   "found": "2026-12-15",
-   "id": "2026-526742-27-00",
-   "areas": [
-    "Cancer"
-   ],
-   "sponsor": "Roche",
-   "sponsor_type": "Comercial",
-   "title_es": "A Study to Learn How Well Patients with a Specific Type of Early Breast Cancer (Estrogen Receptor-Positive, HER2-Negative) Tolerate and Stay on Treatment with Giredestrant and How They Feel During Treatment",
-   "hospitals": [
-    {
-     "hospital": "Hospital Clínic",
-     "status": "not_started"
-    },
-    {
-     "hospital": "Hospital de Bellvitge",
-     "status": "not_started"
-    },
-    {
-     "hospital": "Hospital del Mar",
-     "status": "not_started"
-    }
-   ]
-  },
-  {
-   "found": "2026-12-15",
-   "id": "2026-527229-36-00",
-   "areas": [
-    "Eye diseases",
-    "Endocrine diseases",
-    "Immune system diseases"
-   ],
-   "sponsor": "Sling Therapeutics Inc.",
-   "sponsor_type": "Comercial",
-   "title_es": "Study to Assess Linsitinib in Participants with Moderate to Severe Active Thyroid Eye Disease (TED)",
-   "hospitals": [
-    {
-     "hospital": "Hospital de Bellvitge",
-     "status": "not_started"
-    }
-   ]
   }
  ],
  "hospitals_joining": [
+  {
+   "found": "2026-12-22",
+   "hospital": "Hospital de Bellvitge",
+   "status": "not_started",
+   "id": "2025-522914-22-00",
+   "areas": [
+    "Cancer"
+   ],
+   "sponsor": "Janssen",
+   "sponsor_type": "Comercial",
+   "title_es": "A Study of JNJ-90301900 in Combination with Concurrent Chemoradiation Therapy in LA HNSCC",
+   "already_at": [
+    {
+     "hospital": "ICO L'Hospitalet",
+     "status": "active"
+    }
+   ]
+  },
   {
    "found": "2026-12-19",
    "hospital": "ICO Badalona",

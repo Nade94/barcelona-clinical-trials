@@ -1,29 +1,29 @@
 {
- "snapshot_date": "2026-12-21",
+ "snapshot_date": "2026-12-22",
  "base": {
-  "trials_in_barcelona": 1548,
-  "open_trials": 1503,
-  "trial_hospital_pairs": 3428,
-  "pairs_without_a_matched_hospital": 96,
+  "trials_in_barcelona": 1545,
+  "open_trials": 1500,
+  "trial_hospital_pairs": 3420,
+  "pairs_without_a_matched_hospital": 97,
   "hospitals": 35,
   "hospitals_on_map": 33
  },
  "hospitals": [
   {
    "hospital": "Vall d'Hebron",
-   "active": 601,
-   "not_started": 308,
+   "active": 597,
+   "not_started": 306,
    "finished": 35,
-   "total": 944,
+   "total": 938,
    "lat": 41.42803,
    "lon": 2.14069
   },
   {
    "hospital": "Hospital Clínic",
-   "active": 301,
+   "active": 300,
    "not_started": 163,
    "finished": 19,
-   "total": 483,
+   "total": 482,
    "lat": 41.38945,
    "lon": 2.15228
   },
@@ -56,8 +56,8 @@
   },
   {
    "hospital": "Germans Trias i Pujol",
-   "active": 87,
-   "not_started": 73,
+   "active": 86,
+   "not_started": 74,
    "finished": 6,
    "total": 166,
    "lat": 41.48121,
@@ -65,26 +65,26 @@
   },
   {
    "hospital": "Hospital Sant Joan de Déu",
-   "active": 77,
+   "active": 76,
    "not_started": 71,
    "finished": 5,
-   "total": 153,
+   "total": 152,
    "lat": 41.38438,
    "lon": 2.10194
   },
   {
    "hospital": "ICO Badalona",
    "active": 82,
-   "not_started": 62,
+   "not_started": 60,
    "finished": 1,
-   "total": 145,
+   "total": 143,
    "lat": 41.48121,
    "lon": 2.23765
   },
   {
    "hospital": "Hospital de Bellvitge",
-   "active": 70,
-   "not_started": 53,
+   "active": 71,
+   "not_started": 52,
    "finished": 6,
    "total": 129,
    "lat": 41.34536,
@@ -93,9 +93,9 @@
   {
    "hospital": "Parc Taulí (Sabadell)",
    "active": 51,
-   "not_started": 56,
+   "not_started": 58,
    "finished": 4,
-   "total": 111,
+   "total": 113,
    "lat": 41.55672,
    "lon": 2.1094
   },
@@ -110,8 +110,8 @@
   },
   {
    "hospital": "Hospital Quirónsalud Barcelona",
-   "active": 37,
-   "not_started": 23,
+   "active": 38,
+   "not_started": 22,
    "finished": 3,
    "total": 63,
    "lat": 41.41583,
@@ -120,9 +120,9 @@
   {
    "hospital": "Quirónsalud Dexeus",
    "active": 26,
-   "not_started": 28,
+   "not_started": 27,
    "finished": 2,
-   "total": 56,
+   "total": 55,
    "lat": 41.38482,
    "lon": 2.12577
   },

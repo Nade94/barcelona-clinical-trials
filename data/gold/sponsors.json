@@ -1,23 +1,23 @@
 {
- "snapshot_date": "2026-12-21",
+ "snapshot_date": "2026-12-22",
  "base": {
-  "trials": 1548,
-  "open_trials": 1503,
-  "sponsors": 584
+  "trials": 1545,
+  "open_trials": 1500,
+  "sponsors": 580
  },
  "sponsors": [
   {
    "sponsor": "AstraZeneca",
-   "trials": 69,
-   "open_trials": 67,
+   "trials": 68,
+   "open_trials": 66,
    "type": "Comercial",
    "country": "Sweden",
    "based": "Abroad"
   },
   {
    "sponsor": "MSD",
-   "trials": 60,
-   "open_trials": 58,
+   "trials": 62,
+   "open_trials": 60,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
@@ -40,8 +40,8 @@
   },
   {
    "sponsor": "Janssen",
-   "trials": 39,
-   "open_trials": 39,
+   "trials": 40,
+   "open_trials": 40,
    "type": "Comercial",
    "country": "Belgium",
    "based": "Abroad"
@@ -287,14 +287,6 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Biogen Idec Research Limited",
-   "trials": 6,
-   "open_trials": 6,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "Prinses Maxima Centrum voor Kinderoncologie B.V.",
    "trials": 6,
    "open_trials": 6,
@@ -317,6 +309,14 @@
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
+  },
+  {
+   "sponsor": "Biogen Idec Research Limited",
+   "trials": 5,
+   "open_trials": 5,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
   },
   {
    "sponsor": "Eikon Therapeutics Inc.",
@@ -381,14 +381,6 @@
    "type": "Comercial",
    "country": "Spain",
    "based": "Spain"
-  },
-  {
-   "sponsor": "Pierre Fabre Medicament",
-   "trials": 5,
-   "open_trials": 5,
-   "type": "Comercial",
-   "country": "France",
-   "based": "Abroad"
   },
   {
    "sponsor": "Unicancer",
@@ -508,6 +500,14 @@
    "open_trials": 4,
    "type": "Comercial",
    "country": "Italy",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Pierre Fabre Medicament",
+   "trials": 4,
+   "open_trials": 4,
+   "type": "Comercial",
+   "country": "France",
    "based": "Abroad"
   },
   {
@@ -1471,6 +1471,14 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "Tyra Biosciences Inc.",
+   "trials": 2,
+   "open_trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "Universita Degli Studi Di Milano Bicocca",
    "trials": 2,
    "open_trials": 2,
@@ -2287,14 +2295,6 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Corcept Therapeutics Inc.",
-   "trials": 1,
-   "open_trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "Corxel Pharmaceuticals Co. Ltd.",
    "trials": 1,
    "open_trials": 1,
@@ -2444,14 +2444,6 @@
    "open_trials": 1,
    "type": "Comercial",
    "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Eleva GmbH",
-   "trials": 1,
-   "open_trials": 1,
-   "type": "Comercial",
-   "country": "Germany",
    "based": "Abroad"
   },
   {
@@ -2672,14 +2664,6 @@
   },
   {
    "sponsor": "Fundacion Oncosur",
-   "trials": 1,
-   "open_trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Fundacion Para La Formacion E Investigacion Sanitaria De La Region De Murcia",
    "trials": 1,
    "open_trials": 1,
    "type": "No Comercial",
@@ -3416,14 +3400,6 @@
   },
   {
    "sponsor": "Liquidia Technologies Inc.",
-   "trials": 1,
-   "open_trials": 1,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Longboard Pharmaceuticals Inc.",
    "trials": 1,
    "open_trials": 1,
    "type": "Comercial",
@@ -4380,14 +4356,6 @@
    "open_trials": 1,
    "type": "Comercial",
    "country": "Germany",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Tyra Biosciences Inc.",
-   "trials": 1,
-   "open_trials": 1,
-   "type": "Comercial",
-   "country": "United States",
    "based": "Abroad"
   },
   {

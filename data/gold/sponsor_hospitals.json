@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-21",
+ "snapshot_date": "2026-12-22",
  "base": {
-  "trial_hospital_pairs": 3332,
+  "trial_hospital_pairs": 3323,
   "pairs_without_a_sponsor": 0,
-  "sponsors": 579
+  "sponsors": 575
  },
  "rows": [
   {
@@ -41,8 +41,8 @@
   {
    "sponsor": "4TEEN4 Pharmaceuticals GmbH",
    "hospital": "Hospital de Sant Pau",
-   "active": 0,
-   "not_started": 1,
+   "active": 1,
+   "not_started": 0,
    "finished": 0,
    "total": 1
   },
@@ -1529,8 +1529,8 @@
   {
    "sponsor": "Astellas Pharma Global Development Inc.",
    "hospital": "ICO Badalona",
-   "active": 0,
-   "not_started": 1,
+   "active": 1,
+   "not_started": 0,
    "finished": 0,
    "total": 1
   },
@@ -1585,18 +1585,18 @@
   {
    "sponsor": "AstraZeneca",
    "hospital": "Vall d'Hebron",
-   "active": 34,
+   "active": 33,
    "not_started": 13,
    "finished": 2,
-   "total": 49
+   "total": 48
   },
   {
    "sponsor": "AstraZeneca",
    "hospital": "Hospital Clínic",
-   "active": 17,
+   "active": 16,
    "not_started": 8,
    "finished": 1,
-   "total": 26
+   "total": 25
   },
   {
    "sponsor": "AstraZeneca",
@@ -1624,15 +1624,15 @@
   },
   {
    "sponsor": "AstraZeneca",
-   "hospital": "ICO Badalona",
-   "active": 5,
+   "hospital": "Germans Trias i Pujol",
+   "active": 4,
    "not_started": 2,
    "finished": 0,
-   "total": 7
+   "total": 6
   },
   {
    "sponsor": "AstraZeneca",
-   "hospital": "Germans Trias i Pujol",
+   "hospital": "ICO Badalona",
    "active": 4,
    "not_started": 2,
    "finished": 0,
@@ -2489,10 +2489,10 @@
   {
    "sponsor": "Biogen Idec Research Limited",
    "hospital": "Vall d'Hebron",
-   "active": 4,
+   "active": 3,
    "not_started": 0,
    "finished": 0,
-   "total": 4
+   "total": 3
   },
   {
    "sponsor": "Biogen Idec Research Limited",
@@ -2617,8 +2617,8 @@
   {
    "sponsor": "Boehringer Ingelheim",
    "hospital": "Hospital de Bellvitge",
-   "active": 5,
-   "not_started": 3,
+   "active": 6,
+   "not_started": 2,
    "finished": 0,
    "total": 8
   },
@@ -3487,30 +3487,6 @@
    "total": 1
   },
   {
-   "sponsor": "Corcept Therapeutics Inc.",
-   "hospital": "Germans Trias i Pujol",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Corcept Therapeutics Inc.",
-   "hospital": "ICO Badalona",
-   "active": 0,
-   "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Corcept Therapeutics Inc.",
-   "hospital": "Vall d'Hebron",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
    "sponsor": "Corxel Pharmaceuticals Co. Ltd.",
    "hospital": "Hospital del Mar",
    "active": 1,
@@ -4131,14 +4107,6 @@
    "hospital": "Vall d'Hebron",
    "active": 1,
    "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Eleva GmbH",
-   "hospital": "Fundació Puigvert",
-   "active": 0,
-   "not_started": 1,
    "finished": 0,
    "total": 1
   },
@@ -5400,22 +5368,6 @@
   },
   {
    "sponsor": "Fundacion PETHEMA",
-   "hospital": "Vall d'Hebron",
-   "active": 0,
-   "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Fundacion Para La Formacion E Investigacion Sanitaria De La Region De Murcia",
-   "hospital": "Quirónsalud Dexeus",
-   "active": 0,
-   "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Fundacion Para La Formacion E Investigacion Sanitaria De La Region De Murcia",
    "hospital": "Vall d'Hebron",
    "active": 0,
    "not_started": 1,
@@ -8322,17 +8274,17 @@
    "sponsor": "Janssen",
    "hospital": "Hospital de Sant Pau",
    "active": 7,
-   "not_started": 1,
+   "not_started": 2,
    "finished": 0,
-   "total": 8
+   "total": 9
   },
   {
    "sponsor": "Janssen",
    "hospital": "Germans Trias i Pujol",
    "active": 6,
-   "not_started": 0,
+   "not_started": 1,
    "finished": 0,
-   "total": 6
+   "total": 7
   },
   {
    "sponsor": "Janssen",
@@ -8357,6 +8309,14 @@
    "not_started": 1,
    "finished": 0,
    "total": 3
+  },
+  {
+   "sponsor": "Janssen",
+   "hospital": "Hospital de Bellvitge",
+   "active": 1,
+   "not_started": 1,
+   "finished": 0,
+   "total": 2
   },
   {
    "sponsor": "Janssen",
@@ -8401,14 +8361,6 @@
   {
    "sponsor": "Janssen",
    "hospital": "Hospital Sant Joan de Déu",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Janssen",
-   "hospital": "Hospital de Bellvitge",
    "active": 1,
    "not_started": 0,
    "finished": 0,
@@ -9031,30 +8983,6 @@
    "total": 1
   },
   {
-   "sponsor": "Longboard Pharmaceuticals Inc.",
-   "hospital": "Hospital Sant Joan de Déu",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Longboard Pharmaceuticals Inc.",
-   "hospital": "Hospital de Sant Pau",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Longboard Pharmaceuticals Inc.",
-   "hospital": "Vall d'Hebron",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
    "sponsor": "Loxo Oncology Inc.",
    "hospital": "Hospital Clínic",
    "active": 1,
@@ -9152,6 +9080,14 @@
   },
   {
    "sponsor": "MSD",
+   "hospital": "Parc Taulí (Sabadell)",
+   "active": 1,
+   "not_started": 2,
+   "finished": 0,
+   "total": 3
+  },
+  {
+   "sponsor": "MSD",
    "hospital": "Hospital de Sant Pau",
    "active": 0,
    "not_started": 1,
@@ -9177,8 +9113,8 @@
   {
    "sponsor": "MSD",
    "hospital": "Hospital Quirónsalud Barcelona",
-   "active": 0,
-   "not_started": 1,
+   "active": 1,
+   "not_started": 0,
    "finished": 0,
    "total": 1
   },
@@ -9201,14 +9137,6 @@
   {
    "sponsor": "MSD",
    "hospital": "Mútua Terrassa",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "MSD",
-   "hospital": "Parc Taulí (Sabadell)",
    "active": 1,
    "not_started": 0,
    "finished": 0,
@@ -11002,9 +10930,9 @@
    "sponsor": "Pierre Fabre Medicament",
    "hospital": "Vall d'Hebron",
    "active": 2,
-   "not_started": 2,
+   "not_started": 1,
    "finished": 1,
-   "total": 5
+   "total": 4
   },
   {
    "sponsor": "Pierre Fabre Medicament",
@@ -13312,6 +13240,14 @@
   },
   {
    "sponsor": "Tyra Biosciences Inc.",
+   "hospital": "Fundació Puigvert",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Tyra Biosciences Inc.",
    "hospital": "Hospital de Bellvitge",
    "active": 1,
    "not_started": 0,
@@ -13931,14 +13867,6 @@
    "hospital": "Hospital Clínic",
    "active": 1,
    "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "VarmX B.V.",
-   "hospital": "Hospital de Bellvitge",
-   "active": 0,
-   "not_started": 1,
    "finished": 0,
    "total": 1
   },
