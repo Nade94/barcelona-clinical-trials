@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-22",
+ "snapshot_date": "2026-12-23",
  "base": {
-  "trials": 1545,
-  "open_trials": 1500,
-  "sponsors": 580
+  "trials": 1547,
+  "open_trials": 1502,
+  "sponsors": 582
  },
  "sponsors": [
   {
@@ -24,16 +24,16 @@
   },
   {
    "sponsor": "Novartis",
-   "trials": 48,
-   "open_trials": 46,
+   "trials": 47,
+   "open_trials": 45,
    "type": "Comercial",
    "country": "Switzerland",
    "based": "Abroad"
   },
   {
    "sponsor": "Roche",
-   "trials": 45,
-   "open_trials": 44,
+   "trials": 44,
+   "open_trials": 43,
    "type": "Comercial",
    "country": "Switzerland",
    "based": "Abroad"
@@ -48,8 +48,8 @@
   },
   {
    "sponsor": "Pfizer",
-   "trials": 36,
-   "open_trials": 35,
+   "trials": 38,
+   "open_trials": 37,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
@@ -87,19 +87,19 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Sanofi",
-   "trials": 28,
-   "open_trials": 27,
-   "type": "Comercial",
-   "country": "France",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "AbbVie",
    "trials": 27,
    "open_trials": 26,
    "type": "Comercial",
    "country": "Germany",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Sanofi",
+   "trials": 27,
+   "open_trials": 26,
+   "type": "Comercial",
+   "country": "France",
    "based": "Abroad"
   },
   {
@@ -255,6 +255,14 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "Revolution Medicines Inc.",
+   "trials": 7,
+   "open_trials": 7,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "Takeda Development Center Americas Inc.",
    "trials": 7,
    "open_trials": 7,
@@ -292,14 +300,6 @@
    "open_trials": 6,
    "type": "No Comercial",
    "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Revolution Medicines Inc.",
-   "trials": 6,
-   "open_trials": 6,
-   "type": "Comercial",
-   "country": "United States",
    "based": "Abroad"
   },
   {
@@ -4111,6 +4111,14 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "Skyhawk Therapeutics Inc.",
+   "trials": 1,
+   "open_trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "Sol-Gel Technologies Ltd.",
    "trials": 1,
    "open_trials": 1,
@@ -4564,6 +4572,14 @@
    "open_trials": 1,
    "type": "No Comercial",
    "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Windward Bio AG",
+   "trials": 1,
+   "open_trials": 1,
+   "type": "Comercial",
+   "country": "Switzerland",
    "based": "Abroad"
   },
   {

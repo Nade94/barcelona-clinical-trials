@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-22",
+ "snapshot_date": "2026-12-23",
  "base": {
-  "trial_hospital_pairs": 3323,
+  "trial_hospital_pairs": 3324,
   "pairs_without_a_sponsor": 0,
-  "sponsors": 575
+  "sponsors": 577
  },
  "rows": [
   {
@@ -6961,8 +6961,8 @@
   {
    "sponsor": "Hemato-Oncologie voor Volwassenen Nederland (Hovon) Stichting",
    "hospital": "ICO L'Hospitalet",
-   "active": 1,
-   "not_started": 1,
+   "active": 2,
+   "not_started": 0,
    "finished": 0,
    "total": 2
   },
@@ -7481,8 +7481,8 @@
   {
    "sponsor": "Immunovant Sciences GmbH",
    "hospital": "Germans Trias i Pujol",
-   "active": 0,
-   "not_started": 1,
+   "active": 1,
+   "not_started": 0,
    "finished": 0,
    "total": 1
   },
@@ -9025,8 +9025,8 @@
   {
    "sponsor": "MSD",
    "hospital": "Vall d'Hebron",
-   "active": 40,
-   "not_started": 3,
+   "active": 41,
+   "not_started": 2,
    "finished": 2,
    "total": 45
   },
@@ -9833,10 +9833,10 @@
   {
    "sponsor": "Novartis",
    "hospital": "Vall d'Hebron",
-   "active": 20,
+   "active": 19,
    "not_started": 10,
    "finished": 0,
-   "total": 30
+   "total": 29
   },
   {
    "sponsor": "Novartis",
@@ -9880,15 +9880,15 @@
   },
   {
    "sponsor": "Novartis",
-   "hospital": "ICO L'Hospitalet",
-   "active": 6,
+   "hospital": "Hospital del Mar",
+   "active": 5,
    "not_started": 1,
    "finished": 0,
-   "total": 7
+   "total": 6
   },
   {
    "sponsor": "Novartis",
-   "hospital": "Hospital del Mar",
+   "hospital": "ICO L'Hospitalet",
    "active": 5,
    "not_started": 1,
    "finished": 0,
@@ -10601,10 +10601,10 @@
   {
    "sponsor": "Pfizer",
    "hospital": "Vall d'Hebron",
-   "active": 21,
-   "not_started": 1,
+   "active": 22,
+   "not_started": 2,
    "finished": 1,
-   "total": 23
+   "total": 25
   },
   {
    "sponsor": "Pfizer",
@@ -11618,31 +11618,31 @@
    "sponsor": "Revolution Medicines Inc.",
    "hospital": "Vall d'Hebron",
    "active": 4,
-   "not_started": 1,
+   "not_started": 2,
    "finished": 0,
-   "total": 5
+   "total": 6
   },
   {
    "sponsor": "Revolution Medicines Inc.",
    "hospital": "Hospital Clínic",
    "active": 2,
-   "not_started": 0,
+   "not_started": 1,
    "finished": 0,
-   "total": 2
+   "total": 3
+  },
+  {
+   "sponsor": "Revolution Medicines Inc.",
+   "hospital": "ICO L'Hospitalet",
+   "active": 0,
+   "not_started": 3,
+   "finished": 0,
+   "total": 3
   },
   {
    "sponsor": "Revolution Medicines Inc.",
    "hospital": "ICO Badalona",
    "active": 2,
    "not_started": 0,
-   "finished": 0,
-   "total": 2
-  },
-  {
-   "sponsor": "Revolution Medicines Inc.",
-   "hospital": "ICO L'Hospitalet",
-   "active": 0,
-   "not_started": 2,
    "finished": 0,
    "total": 2
   },
@@ -11655,12 +11655,20 @@
    "total": 1
   },
   {
+   "sponsor": "Revolution Medicines Inc.",
+   "hospital": "Hospital del Mar",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
    "sponsor": "Roche",
    "hospital": "Vall d'Hebron",
-   "active": 22,
-   "not_started": 9,
+   "active": 23,
+   "not_started": 7,
    "finished": 3,
-   "total": 34
+   "total": 33
   },
   {
    "sponsor": "Roche",
@@ -11744,14 +11752,6 @@
   },
   {
    "sponsor": "Roche",
-   "hospital": "Quirónsalud Dexeus",
-   "active": 2,
-   "not_started": 1,
-   "finished": 0,
-   "total": 3
-  },
-  {
-   "sponsor": "Roche",
    "hospital": "Centro Médico Teknon",
    "active": 2,
    "not_started": 0,
@@ -11763,6 +11763,14 @@
    "hospital": "Hospital de Bellvitge",
    "active": 1,
    "not_started": 1,
+   "finished": 0,
+   "total": 2
+  },
+  {
+   "sponsor": "Roche",
+   "hospital": "Quirónsalud Dexeus",
+   "active": 2,
+   "not_started": 0,
    "finished": 0,
    "total": 2
   },
@@ -11905,10 +11913,10 @@
   {
    "sponsor": "Sanofi",
    "hospital": "Vall d'Hebron",
-   "active": 12,
+   "active": 11,
    "not_started": 5,
    "finished": 0,
-   "total": 17
+   "total": 16
   },
   {
    "sponsor": "Sanofi",
@@ -11917,14 +11925,6 @@
    "not_started": 1,
    "finished": 1,
    "total": 6
-  },
-  {
-   "sponsor": "Sanofi",
-   "hospital": "Hospital Clínic",
-   "active": 4,
-   "not_started": 1,
-   "finished": 0,
-   "total": 5
   },
   {
    "sponsor": "Sanofi",
@@ -11944,7 +11944,7 @@
   },
   {
    "sponsor": "Sanofi",
-   "hospital": "Hospital de Bellvitge",
+   "hospital": "Hospital Clínic",
    "active": 3,
    "not_started": 1,
    "finished": 0,
@@ -11952,7 +11952,7 @@
   },
   {
    "sponsor": "Sanofi",
-   "hospital": "Hospital del Mar",
+   "hospital": "Hospital de Bellvitge",
    "active": 2,
    "not_started": 1,
    "finished": 0,
@@ -11961,6 +11961,14 @@
   {
    "sponsor": "Sanofi",
    "hospital": "Germans Trias i Pujol",
+   "active": 1,
+   "not_started": 1,
+   "finished": 0,
+   "total": 2
+  },
+  {
+   "sponsor": "Sanofi",
+   "hospital": "Hospital del Mar",
    "active": 1,
    "not_started": 1,
    "finished": 0,
@@ -12289,6 +12297,22 @@
   {
    "sponsor": "Sk Life Science Inc.",
    "hospital": "Vall d'Hebron",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Skyhawk Therapeutics Inc.",
+   "hospital": "Hospital Clínic",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Skyhawk Therapeutics Inc.",
+   "hospital": "Hospital de Sant Pau",
    "active": 0,
    "not_started": 1,
    "finished": 0,
@@ -14203,6 +14227,14 @@
    "hospital": "Hospital Clínic",
    "active": 1,
    "not_started": 0,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Windward Bio AG",
+   "hospital": "Clínica Respira Dr Juanola",
+   "active": 0,
+   "not_started": 1,
    "finished": 0,
    "total": 1
   },

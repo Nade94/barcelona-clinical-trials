@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-22",
+ "snapshot_date": "2026-12-23",
  "base": {
-  "trials_in_barcelona": 1545,
-  "open_trials": 1500,
-  "trial_hospital_pairs": 3420,
+  "trials_in_barcelona": 1547,
+  "open_trials": 1502,
+  "trial_hospital_pairs": 3421,
   "pairs_without_a_matched_hospital": 97,
   "hospitals": 35,
   "hospitals_on_map": 33
@@ -11,8 +11,8 @@
  "hospitals": [
   {
    "hospital": "Vall d'Hebron",
-   "active": 597,
-   "not_started": 306,
+   "active": 598,
+   "not_started": 305,
    "finished": 35,
    "total": 938,
    "lat": 41.42803,
@@ -20,19 +20,19 @@
   },
   {
    "hospital": "Hospital Clínic",
-   "active": 300,
-   "not_started": 163,
+   "active": 299,
+   "not_started": 165,
    "finished": 19,
-   "total": 482,
+   "total": 483,
    "lat": 41.38945,
    "lon": 2.15228
   },
   {
    "hospital": "Hospital de Sant Pau",
    "active": 161,
-   "not_started": 124,
+   "not_started": 125,
    "finished": 15,
-   "total": 300,
+   "total": 301,
    "lat": 41.41398,
    "lon": 2.17555
   },
@@ -47,8 +47,8 @@
   },
   {
    "hospital": "Hospital del Mar",
-   "active": 126,
-   "not_started": 79,
+   "active": 125,
+   "not_started": 80,
    "finished": 7,
    "total": 212,
    "lat": 41.38371,
@@ -56,8 +56,8 @@
   },
   {
    "hospital": "Germans Trias i Pujol",
-   "active": 86,
-   "not_started": 74,
+   "active": 87,
+   "not_started": 73,
    "finished": 6,
    "total": 166,
    "lat": 41.48121,
@@ -83,10 +83,10 @@
   },
   {
    "hospital": "Hospital de Bellvitge",
-   "active": 71,
+   "active": 70,
    "not_started": 52,
    "finished": 6,
-   "total": 129,
+   "total": 128,
    "lat": 41.34536,
    "lon": 2.10479
   },
@@ -120,9 +120,9 @@
   {
    "hospital": "Quirónsalud Dexeus",
    "active": 26,
-   "not_started": 27,
+   "not_started": 26,
    "finished": 2,
-   "total": 55,
+   "total": 54,
    "lat": 41.38482,
    "lon": 2.12577
   },
@@ -280,6 +280,15 @@
    "lon": 2.26014
   },
   {
+   "hospital": "Clínica Respira Dr Juanola",
+   "active": 2,
+   "not_started": 2,
+   "finished": 0,
+   "total": 4,
+   "lat": 41.54075,
+   "lon": 2.44089
+  },
+  {
    "hospital": "Parc Sanitari Sant Joan de Déu (Sant Boi)",
    "active": 2,
    "not_started": 2,
@@ -296,15 +305,6 @@
    "total": 3,
    "lat": 41.4258,
    "lon": 2.14062
-  },
-  {
-   "hospital": "Clínica Respira Dr Juanola",
-   "active": 2,
-   "not_started": 1,
-   "finished": 0,
-   "total": 3,
-   "lat": 41.54075,
-   "lon": 2.44089
   },
   {
    "hospital": "Centre Sociosanitari Sant Jordi",
