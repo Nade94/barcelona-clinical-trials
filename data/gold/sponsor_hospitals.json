@@ -3,7 +3,7 @@
  "base": {
   "trial_hospital_pairs": 3323,
   "pairs_without_a_sponsor": 0,
-  "sponsors": 579
+  "sponsors": 575
  },
  "rows": [
   {
@@ -3991,6 +3991,78 @@
    "total": 1
   },
   {
+   "sponsor": "EORTC",
+   "hospital": "Hospital de Sant Pau",
+   "active": 3,
+   "not_started": 1,
+   "finished": 0,
+   "total": 4
+  },
+  {
+   "sponsor": "EORTC",
+   "hospital": "Vall d'Hebron",
+   "active": 2,
+   "not_started": 1,
+   "finished": 0,
+   "total": 3
+  },
+  {
+   "sponsor": "EORTC",
+   "hospital": "ICO Badalona",
+   "active": 1,
+   "not_started": 1,
+   "finished": 0,
+   "total": 2
+  },
+  {
+   "sponsor": "EORTC",
+   "hospital": "ICO L'Hospitalet",
+   "active": 1,
+   "not_started": 1,
+   "finished": 0,
+   "total": 2
+  },
+  {
+   "sponsor": "EORTC",
+   "hospital": "Althaia (Manresa)",
+   "active": 1,
+   "not_started": 0,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "EORTC",
+   "hospital": "Germans Trias i Pujol",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "EORTC",
+   "hospital": "Hospital Clínic",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "EORTC",
+   "hospital": "Hospital del Mar",
+   "active": 1,
+   "not_started": 0,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "EORTC",
+   "hospital": "Parc Taulí (Sabadell)",
+   "active": 1,
+   "not_started": 0,
+   "finished": 0,
+   "total": 1
+  },
+  {
    "sponsor": "ETOP IBCSG Partners Foundation",
    "hospital": "Hospital de Sant Pau",
    "active": 2,
@@ -4503,78 +4575,6 @@
    "total": 1
   },
   {
-   "sponsor": "European Organisation For Research And Treatment Of Cancer",
-   "hospital": "Hospital de Sant Pau",
-   "active": 2,
-   "not_started": 0,
-   "finished": 0,
-   "total": 2
-  },
-  {
-   "sponsor": "European Organisation For Research And Treatment Of Cancer",
-   "hospital": "ICO Badalona",
-   "active": 1,
-   "not_started": 1,
-   "finished": 0,
-   "total": 2
-  },
-  {
-   "sponsor": "European Organisation For Research And Treatment Of Cancer",
-   "hospital": "ICO L'Hospitalet",
-   "active": 1,
-   "not_started": 1,
-   "finished": 0,
-   "total": 2
-  },
-  {
-   "sponsor": "European Organisation For Research And Treatment Of Cancer",
-   "hospital": "Althaia (Manresa)",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "European Organisation For Research And Treatment Of Cancer",
-   "hospital": "Germans Trias i Pujol",
-   "active": 0,
-   "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "European Organisation For Research And Treatment Of Cancer",
-   "hospital": "Hospital Clínic",
-   "active": 0,
-   "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "European Organisation For Research And Treatment Of Cancer",
-   "hospital": "Hospital del Mar",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "European Organisation For Research And Treatment Of Cancer",
-   "hospital": "Parc Taulí (Sabadell)",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "European Organisation For Research And Treatment Of Cancer",
-   "hospital": "Vall d'Hebron",
-   "active": 0,
-   "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
    "sponsor": "European Uro-Oncology Group Stichting",
    "hospital": "Fundació Puigvert",
    "active": 1,
@@ -4631,22 +4631,6 @@
    "total": 1
   },
   {
-   "sponsor": "Europese Organisatie Voor Onderzoek En Behandeling Van Kanker Organisation Europeenne Pour La Recherche Et Le Traitement Du Cancer European Organi",
-   "hospital": "Hospital de Sant Pau",
-   "active": 1,
-   "not_started": 1,
-   "finished": 0,
-   "total": 2
-  },
-  {
-   "sponsor": "Europese Organisatie Voor Onderzoek En Behandeling Van Kanker Organisation Europeenne Pour La Recherche Et Le Traitement Du Cancer European Organi",
-   "hospital": "Vall d'Hebron",
-   "active": 2,
-   "not_started": 0,
-   "finished": 0,
-   "total": 2
-  },
-  {
    "sponsor": "Exciva GmbH",
    "hospital": "Germans Trias i Pujol",
    "active": 0,
@@ -4683,6 +4667,78 @@
    "hospital": "Vall d'Hebron",
    "active": 0,
    "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "FISEVI (Sevilla)",
+   "hospital": "Hospital de Sant Pau",
+   "active": 2,
+   "not_started": 3,
+   "finished": 0,
+   "total": 5
+  },
+  {
+   "sponsor": "FISEVI (Sevilla)",
+   "hospital": "Hospital Clínic",
+   "active": 2,
+   "not_started": 2,
+   "finished": 0,
+   "total": 4
+  },
+  {
+   "sponsor": "FISEVI (Sevilla)",
+   "hospital": "Hospital del Mar",
+   "active": 2,
+   "not_started": 2,
+   "finished": 0,
+   "total": 4
+  },
+  {
+   "sponsor": "FISEVI (Sevilla)",
+   "hospital": "Vall d'Hebron",
+   "active": 1,
+   "not_started": 3,
+   "finished": 0,
+   "total": 4
+  },
+  {
+   "sponsor": "FISEVI (Sevilla)",
+   "hospital": "Hospital de Bellvitge",
+   "active": 1,
+   "not_started": 2,
+   "finished": 0,
+   "total": 3
+  },
+  {
+   "sponsor": "FISEVI (Sevilla)",
+   "hospital": "Mútua Terrassa",
+   "active": 1,
+   "not_started": 2,
+   "finished": 0,
+   "total": 3
+  },
+  {
+   "sponsor": "FISEVI (Sevilla)",
+   "hospital": "Parc Taulí (Sabadell)",
+   "active": 2,
+   "not_started": 1,
+   "finished": 0,
+   "total": 3
+  },
+  {
+   "sponsor": "FISEVI (Sevilla)",
+   "hospital": "Germanes Hospitalàries",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "FISEVI (Sevilla)",
+   "hospital": "Germans Trias i Pujol",
+   "active": 1,
+   "not_started": 0,
    "finished": 0,
    "total": 1
   },
@@ -5423,54 +5479,6 @@
    "total": 1
   },
   {
-   "sponsor": "Fundacion Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Hospital de Bellvitge",
-   "active": 0,
-   "not_started": 2,
-   "finished": 0,
-   "total": 2
-  },
-  {
-   "sponsor": "Fundacion Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Hospital del Mar",
-   "active": 0,
-   "not_started": 2,
-   "finished": 0,
-   "total": 2
-  },
-  {
-   "sponsor": "Fundacion Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Hospital Clínic",
-   "active": 0,
-   "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Fundacion Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Hospital de Sant Pau",
-   "active": 0,
-   "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Fundacion Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Mútua Terrassa",
-   "active": 0,
-   "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Fundacion Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Vall d'Hebron",
-   "active": 0,
-   "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
    "sponsor": "Fundacion Para La Investigacion Biomedica De Cordoba",
    "hospital": "Hospital del Mar",
    "active": 1,
@@ -5655,78 +5663,6 @@
    "total": 1
   },
   {
-   "sponsor": "Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Hospital Clínic",
-   "active": 2,
-   "not_started": 1,
-   "finished": 0,
-   "total": 3
-  },
-  {
-   "sponsor": "Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Hospital de Sant Pau",
-   "active": 2,
-   "not_started": 1,
-   "finished": 0,
-   "total": 3
-  },
-  {
-   "sponsor": "Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Parc Taulí (Sabadell)",
-   "active": 2,
-   "not_started": 1,
-   "finished": 0,
-   "total": 3
-  },
-  {
-   "sponsor": "Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Vall d'Hebron",
-   "active": 1,
-   "not_started": 2,
-   "finished": 0,
-   "total": 3
-  },
-  {
-   "sponsor": "Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Hospital del Mar",
-   "active": 2,
-   "not_started": 0,
-   "finished": 0,
-   "total": 2
-  },
-  {
-   "sponsor": "Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Mútua Terrassa",
-   "active": 1,
-   "not_started": 1,
-   "finished": 0,
-   "total": 2
-  },
-  {
-   "sponsor": "Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Germanes Hospitalàries",
-   "active": 0,
-   "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Germans Trias i Pujol",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla",
-   "hospital": "Hospital de Bellvitge",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
    "sponsor": "Fundacion Publica Andaluza Para La Investigacion De Malaga En Biomedicina Y Salud",
    "hospital": "Hospital Clínic",
    "active": 1,
@@ -5753,14 +5689,6 @@
   {
    "sponsor": "Fundacion Publica Andaluza Para La Investigacion De Malaga En Biomedicina Y Salud",
    "hospital": "Parc Taulí (Sabadell)",
-   "active": 0,
-   "not_started": 1,
-   "finished": 0,
-   "total": 1
-  },
-  {
-   "sponsor": "Fundacion Publica Andaluza para la Gestion de la Investigacion en Salud de Sevilla (FISEVI)",
-   "hospital": "Hospital de Sant Pau",
    "active": 0,
    "not_started": 1,
    "finished": 0,
@@ -11159,36 +11087,20 @@
    "total": 1
   },
   {
-   "sponsor": "Princess Maxima Center For Pediatric Oncology",
-   "hospital": "Hospital Sant Joan de Déu",
-   "active": 0,
-   "not_started": 3,
-   "finished": 0,
-   "total": 3
-  },
-  {
-   "sponsor": "Princess Maxima Center For Pediatric Oncology",
-   "hospital": "Vall d'Hebron",
-   "active": 0,
-   "not_started": 3,
-   "finished": 0,
-   "total": 3
-  },
-  {
-   "sponsor": "Prinses Maxima Centrum voor Kinderoncologie B.V.",
+   "sponsor": "Princess Máxima Center",
    "hospital": "Vall d'Hebron",
    "active": 3,
-   "not_started": 3,
+   "not_started": 6,
    "finished": 0,
-   "total": 6
+   "total": 9
   },
   {
-   "sponsor": "Prinses Maxima Centrum voor Kinderoncologie B.V.",
+   "sponsor": "Princess Máxima Center",
    "hospital": "Hospital Sant Joan de Déu",
    "active": 2,
-   "not_started": 1,
+   "not_started": 4,
    "finished": 0,
-   "total": 3
+   "total": 6
   },
   {
    "sponsor": "Probelte Pharma S.L.",

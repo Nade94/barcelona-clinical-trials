@@ -158,6 +158,10 @@ SPONSOR_RULES = [
     (r"bellvitge",                    "Bellvitge (IDIBELL)"),
     (r"germans trias",                "Germans Trias i Pujol (IGTP)"),
     (r"august pi i sunyer|\bidibaps\b|recerca clinic barcelona", "Clínic Barcelona (FRCB-IDIBAPS)"),
+    # Non commercial sponsors listed under several names (translations, old and new names)
+    (r"prin(ses|cess) maxima",        "Princess Máxima Center"),
+    (r"research and treatment of cancer|onderzoek en behandeling van kanker", "EORTC"),
+    (r"investigacion en salud de sevilla", "FISEVI (Sevilla)"),
 ]
 
 

@@ -1,4 +1,4 @@
-"""Check that rules.py gives the same results as the notebooks, on the 1 Dec data.
+"""Check that rules.py gives the same results as the notebooks, on the 23 Dec data.
 
 The expected numbers are the outputs saved in 01_hospitals and 02_sponsors.
 If a rule changes on purpose, these numbers change too: update them here.
@@ -12,24 +12,24 @@ import pandas as pd
 
 import rules
 
-DAY = Path(__file__).resolve().parent.parent / "data" / "bronze" / "reec" / "2026-12-01"
+DAY = Path(__file__).resolve().parent.parent / "data" / "bronze" / "reec" / "2026-12-23"
 
 EXPECTED = {
     # 01_hospitals
-    "Barcelona site rows": 3651,
+    "Barcelona site rows": 3648,
     "raw site names": 237,
     "hospitals": 75,
-    "trial and hospital pairs": 3419,
-    "Vall d'Hebron trials": 941,
-    "Vall d'Hebron not started": 301,
+    "trial and hospital pairs": 3421,
+    "Vall d'Hebron trials": 938,
+    "Vall d'Hebron not started": 305,
     # 02_sponsors
-    "sponsor rows": 1542,
-    "raw sponsor names": 599,
-    "sponsors after rules": 579,
+    "sponsor rows": 1547,
+    "raw sponsor names": 601,
+    "sponsors after rules": 578,
     "sponsors with both types": 9,
-    "sponsors based in Spain": 261,
-    "AstraZeneca trials": 70,
-    "top 15 sponsors, trials": 549,
+    "sponsors based in Spain": 256,
+    "AstraZeneca trials": 68,
+    "top 15 sponsors, trials": 540,
 }
 
 sites = pd.read_csv(DAY / "sites.csv")

@@ -121,7 +121,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2023-505251-43-00,Ipsen Bioscience Inc.,Comercial,United States,Ipsen Bioscience Inc.
 2026-12-14,2022-500273-14-00,CSL Behring LLC,Comercial,United States,CSL Behring LLC
 2026-12-14,2023-507119-36-00,Philogen S.p.A.,Comercial,Italy,Philogen S.p.A.
-2026-12-14,2023-505261-84-00,European Organisation For Research And Treatment Of Cancer,No Comercial,Belgium,European Organisation For Research And Treatment Of Cancer
+2026-12-14,2023-505261-84-00,European Organisation For Research And Treatment Of Cancer,No Comercial,Belgium,EORTC
 2026-12-14,2024-516604-41-00,Nuvation Bio Inc.,Comercial,United States,Nuvation Bio Inc.
 2026-12-14,2023-506027-29-00,Institut Gustave Roussy,No Comercial,France,Institut Gustave Roussy
 2026-12-14,2024-514544-90-00,Fundacion De Investigacion Biomedica De Salamanca,No Comercial,Spain,Fundacion De Investigacion Biomedica De Salamanca
@@ -130,14 +130,14 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2024-515698-85-00,Bristol-Myers Squibb Services Unlimited Company,Comercial,Ireland,Bristol Myers Squibb
 2026-12-14,2025-524675-23-00,Grupo Espanol De Trabajo En Enfermedad De Crohn y Colitis Ulcerosa,No Comercial,Spain,Grupo Espanol De Trabajo En Enfermedad De Crohn y Colitis Ulcerosa
 2026-12-14,2024-517388-22-00,Exciva GmbH,Comercial,Germany,Exciva GmbH
-2026-12-14,2025-521388-11-00,Fundacion Para La Gestion De La Investigacion En Salud De Sevilla,No Comercial,Spain,Fundacion Para La Gestion De La Investigacion En Salud De Sevilla
+2026-12-14,2025-521388-11-00,Fundacion Para La Gestion De La Investigacion En Salud De Sevilla,No Comercial,Spain,FISEVI (Sevilla)
 2026-12-14,2023-504135-40-00,Travere Therapeutics Inc.,Comercial,United States,Travere Therapeutics Inc.
 2026-12-14,2025-524794-16-00,Fundacio Institut D&#39;Investigacio Biomedica De Bellvitge IDIBELL,No Comercial,Spain,Bellvitge (IDIBELL)
 2026-12-14,2025-524498-17-00,F. Hoffmann-La Roche AG,Comercial,Switzerland,Roche
 2026-12-14,2025-521590-13-00,Janssen Cilag International,Comercial,Belgium,Janssen
 2026-12-14,2026-525646-29-00,Itb-Med LLC,Comercial,United States,Itb-Med LLC
 2026-12-14,2026-526682-14-00,GlaxoSmithKline Biologicals,Comercial,Belgium,GSK
-2026-12-14,2023-508442-18-00,Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla,No Comercial,Spain,Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla
+2026-12-14,2023-508442-18-00,Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla,No Comercial,Spain,FISEVI (Sevilla)
 2026-12-14,2023-507751-30-00,BeOne Medicines AG,Comercial,Switzerland,BeOne Medicines AG
 2026-12-14,2023-508101-24-00,Universitaetsklinikum Muenster AöR,No Comercial,Germany,Universitaetsklinikum Muenster AöR
 2026-12-14,2023-508517-16-00,D3 Bio (Wuxi) Co. Ltd.,Comercial,China,D3 Bio (Wuxi) Co. Ltd.
@@ -185,7 +185,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2023-508112-35-00,Medica Scientia Innovation Research S.L.,Comercial,Spain,Medica Scientia Innovation Research S.L.
 2026-12-14,2024-518628-57-00,Epygenix Therapeutics Inc.,Comercial,United States,Epygenix Therapeutics Inc.
 2026-12-14,2024-513739-25-00,Boehringer Ingelheim International GmbH,Comercial,Germany,Boehringer Ingelheim
-2026-12-14,2024-513443-93-00,Europese Organisatie Voor Onderzoek En Behandeling Van Kanker Organisation Europeenne Pour La Recherche Et Le Traitement Du Cancer European Organi,No Comercial,Belgium,Europese Organisatie Voor Onderzoek En Behandeling Van Kanker Organisation Europeenne Pour La Recherche Et Le Traitement Du Cancer European Organi
+2026-12-14,2024-513443-93-00,Europese Organisatie Voor Onderzoek En Behandeling Van Kanker Organisation Europeenne Pour La Recherche Et Le Traitement Du Cancer European Organi,No Comercial,Belgium,EORTC
 2026-12-14,2024-518508-31-00,Hamilton Health Sciences Corporation,No Comercial,Canada,Hamilton Health Sciences Corporation
 2026-12-14,2024-514281-39-00,AstraZeneca AB,Comercial,Sweden,AstraZeneca
 2026-12-14,2024-519961-23-00,Barcelonabeta Brain Research Center,No Comercial,Spain,Barcelonabeta Brain Research Center
@@ -212,7 +212,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2023-509694-22-00,Pfizer Inc.,Comercial,United States,Pfizer
 2026-12-14,2023-510213-25-01,Fundacion Casa Del Corazon,No Comercial,Spain,Fundacion Casa Del Corazon
 2026-12-14,2022-503142-41-00,Jcr Pharmaceuticals Co. Ltd.,Comercial,Japan,Jcr Pharmaceuticals Co. Ltd.
-2026-12-14,2022-501453-36-00,European Organisation For Research And Treatment Of Cancer,No Comercial,Belgium,European Organisation For Research And Treatment Of Cancer
+2026-12-14,2022-501453-36-00,European Organisation For Research And Treatment Of Cancer,No Comercial,Belgium,EORTC
 2026-12-14,2023-508455-38-00,AstraZeneca AB,Comercial,Sweden,AstraZeneca
 2026-12-14,2024-510977-27-00,AstraZeneca AB,Comercial,Sweden,AstraZeneca
 2026-12-14,2023-507030-24-00,Glaukos Corp.,Comercial,United States,Glaukos Corp.
@@ -425,7 +425,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2025-522713-29-00,Janssen Cilag International,Comercial,Belgium,Janssen
 2026-12-14,2024-519711-33-01,Ionis Pharmaceuticals Inc.,Comercial,United States,Ionis Pharmaceuticals Inc.
 2026-12-14,2023-507717-94-00,Cutiss AG,Comercial,Switzerland,Cutiss AG
-2026-12-14,2024-511719-40-00,Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla,No Comercial,Spain,Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla
+2026-12-14,2024-511719-40-00,Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla,No Comercial,Spain,FISEVI (Sevilla)
 2026-12-14,2023-508760-29-00,Eli Lilly &amp; Co.,Comercial,United States,Eli Lilly
 2026-12-14,2024-514016-26-00,Fundacion Pethema,No Comercial,Spain,Fundacion Pethema
 2026-12-14,2024-516289-12-00,Cyclacel Limited,Comercial,United Kingdom,Cyclacel Limited
@@ -437,13 +437,13 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2024-512264-66-00,ORIC Pharmaceuticals Inc.,Comercial,United States,ORIC Pharmaceuticals Inc.
 2026-12-14,2023-510361-97-00,Syros Pharmaceuticals Inc.,Comercial,United States,Syros Pharmaceuticals Inc.
 2026-12-14,2024-511472-32-00,Eli Lilly &amp; Co.,Comercial,United States,Eli Lilly
-2026-12-14,2022-501869-41-00,Princess Maxima Center For Pediatric Oncology,No Comercial,Netherlands,Princess Maxima Center For Pediatric Oncology
+2026-12-14,2022-501869-41-00,Princess Maxima Center For Pediatric Oncology,No Comercial,Netherlands,Princess Máxima Center
 2026-12-14,2024-512798-29-00,MEDA Pharma GmbH &amp; Co. KG,Comercial,Germany,MEDA Pharma GmbH & Co. KG
 2026-12-14,2024-514382-19-00,Amgen Inc.,Comercial,United States,Amgen
 2026-12-14,2023-505825-15-00,F. Hoffmann-La Roche AG,Comercial,Switzerland,Roche
 2026-12-14,2023-504735-41-00,Janssen - Cilag International,Comercial,Belgium,Janssen
 2026-12-14,2024-516741-39-00,HZRM Haemophilie-Zentrum Rhein Main GmbH,No Comercial,Germany,HZRM Haemophilie-Zentrum Rhein Main GmbH
-2026-12-14,2023-506546-23-00,Prinses Maxima Centrum voor Kinderoncologie B.V.,No Comercial,Netherlands,Prinses Maxima Centrum voor Kinderoncologie B.V.
+2026-12-14,2023-506546-23-00,Prinses Maxima Centrum voor Kinderoncologie B.V.,No Comercial,Netherlands,Princess Máxima Center
 2026-12-14,2024-510950-29-00,UCB Biopharma,Comercial,Belgium,UCB Biopharma
 2026-12-14,2024-511179-13-00,Lupin Atlantis Holdings SA,Comercial,Switzerland,Lupin Atlantis Holdings SA
 2026-12-14,2024-514266-39-00,Nuvalent Inc.,Comercial,United States,Nuvalent Inc.
@@ -537,7 +537,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2024-513312-95-00,Curis Inc.,Comercial,United States,Curis Inc.
 2026-12-14,2023-504853-11-00,Merck Sharp &amp; Dohme LLC,Comercial,United States,MSD
 2026-12-14,2023-504773-20-00,Takeda Development Center Americas Inc.,Comercial,United States,Takeda Development Center Americas Inc.
-2026-12-14,2023-504999-25-00,Prinses Maxima Centrum voor Kinderoncologie B.V.,No Comercial,Netherlands,Prinses Maxima Centrum voor Kinderoncologie B.V.
+2026-12-14,2023-504999-25-00,Prinses Maxima Centrum voor Kinderoncologie B.V.,No Comercial,Netherlands,Princess Máxima Center
 2026-12-14,2023-504364-42-00,Amgen Inc.,Comercial,United States,Amgen
 2026-12-14,2024-511454-45-00,Regeneron Pharmaceuticals Inc.,Comercial,United States,Regeneron Pharmaceuticals Inc.
 2026-12-14,2024-511740-11-00,Karuna Therapeutics Inc.,Comercial,United States,Karuna Therapeutics Inc.
@@ -569,7 +569,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2024-510579-40-00,The University Of Birmingham,No Comercial,United Kingdom,The University Of Birmingham
 2026-12-14,2024-514333-37-00,iOnctura SA,Comercial,Switzerland,iOnctura SA
 2026-12-14,2024-519194-19-00,Idp Discovery Pharma S.L.,Comercial,Spain,Idp Discovery Pharma S.L.
-2026-12-14,2023-505000-27-01,Prinses Maxima Centrum voor Kinderoncologie B.V.,No Comercial,Netherlands,Prinses Maxima Centrum voor Kinderoncologie B.V.
+2026-12-14,2023-505000-27-01,Prinses Maxima Centrum voor Kinderoncologie B.V.,No Comercial,Netherlands,Princess Máxima Center
 2026-12-14,2024-512730-15-00,Glaxosmithkline Research &amp; Development Limited,Comercial,United Kingdom,GSK
 2026-12-14,2024-514449-12-00,Sling Therapeutics Inc.,Comercial,United States,Sling Therapeutics Inc.
 2026-12-14,2023-504721-39-02,AstraZeneca AB,Comercial,Sweden,AstraZeneca
@@ -604,7 +604,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2024-518289-28-00,Avalyn Pharma Inc.,Comercial,United States,Avalyn Pharma Inc.
 2026-12-14,2024-518629-14-00,Summit Therapeutics Inc.,Comercial,United States,Summit Therapeutics Inc.
 2026-12-14,2024-518296-56-00,Merck Sharp &amp; Dohme LLC,Comercial,United States,MSD
-2026-12-14,2025-521476-65-00,Fundacion Para La Gestion De La Investigacion En Salud De Sevilla,No Comercial,Spain,Fundacion Para La Gestion De La Investigacion En Salud De Sevilla
+2026-12-14,2025-521476-65-00,Fundacion Para La Gestion De La Investigacion En Salud De Sevilla,No Comercial,Spain,FISEVI (Sevilla)
 2026-12-14,2024-519590-19-00,Ono Pharmaceutical Co. Ltd.,Comercial,Japan,Ono Pharmaceutical Co. Ltd.
 2026-12-14,2025-520541-72-00,Neurocrine Biosciences Inc.,Comercial,United States,Neurocrine Biosciences Inc.
 2026-12-14,2024-519655-28-00,Unicancer,No Comercial,France,Unicancer
@@ -751,7 +751,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2023-508139-29-00,Inhibrx Biosciences Inc.,Comercial,United States,Inhibrx Biosciences Inc.
 2026-12-14,2023-508407-20-00,Fundacion Para La Investigacion Biomedica Del Hospital Gregorio Maranon,No Comercial,Spain,Fundacion Para La Investigacion Biomedica Del Hospital Gregorio Maranon
 2026-12-14,2024-514035-19-00,Santiago Dexeus Font Fundacio Privada,No Comercial,Spain,Santiago Dexeus Font Fundacio Privada
-2026-12-14,2022-503063-15-00,Fundacion Publica Andaluza para la Gestion de la Investigacion en Salud de Sevilla (FISEVI),No Comercial,Spain,Fundacion Publica Andaluza para la Gestion de la Investigacion en Salud de Sevilla (FISEVI)
+2026-12-14,2022-503063-15-00,Fundacion Publica Andaluza para la Gestion de la Investigacion en Salud de Sevilla (FISEVI),No Comercial,Spain,FISEVI (Sevilla)
 2026-12-14,2023-503631-18-01,Sanofi-Aventis Recherche &amp; Developpement,Comercial,France,Sanofi
 2026-12-14,2023-505929-14-00,Novartis Pharma AG,Comercial,Switzerland,Novartis
 2026-12-14,2024-516728-32-00,Blueprint Medicines Corp.,Comercial,United States,Blueprint Medicines Corp.
@@ -790,7 +790,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2023-509230-19-00,Eikon Therapeutics Inc.,Comercial,United States,Eikon Therapeutics Inc.
 2026-12-14,2024-511477-29-00,Fundacio Institut De Recerca De L Hospital De La Santa Creu I Sant Pau,No Comercial,Spain,Sant Pau Research Institute
 2026-12-14,2025-522525-34-00,Santiago Dexeus Font Fundacio Privada,No Comercial,Spain,Santiago Dexeus Font Fundacio Privada
-2026-12-14,2024-519404-27-00,Europese Organisatie Voor Onderzoek En Behandeling Van Kanker Organisation Europeenne Pour La Recherche Et Le Traitement Du Cancer European Organi,No Comercial,Belgium,Europese Organisatie Voor Onderzoek En Behandeling Van Kanker Organisation Europeenne Pour La Recherche Et Le Traitement Du Cancer European Organi
+2026-12-14,2024-519404-27-00,Europese Organisatie Voor Onderzoek En Behandeling Van Kanker Organisation Europeenne Pour La Recherche Et Le Traitement Du Cancer European Organi,No Comercial,Belgium,EORTC
 2026-12-14,2025-520623-24-00,Bayer AG,Comercial,Germany,Bayer
 2026-12-14,2024-519493-39-00,Janssen Cilag International,Comercial,Belgium,Janssen
 2026-12-14,2024-518871-74-00,AbbVie Deutschland GmbH &amp; Co. KG,Comercial,Germany,AbbVie
@@ -837,7 +837,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2024-520171-27-00,Oils4cure S.L.,Comercial,Spain,Oils4cure S.L.
 2026-12-14,2023-505242-25-00,Regeneron Pharmaceuticals Inc.,Comercial,United States,Regeneron Pharmaceuticals Inc.
 2026-12-14,2024-514084-26-00,Ascentage Pharma Group Inc.,Comercial,United States,Ascentage Pharma Group Inc.
-2026-12-14,2024-517899-38-00,Europese Organisatie Voor Onderzoek En Behandeling Van Kanker Organisation Europeenne Pour La Recherche Et Le Traitement Du Cancer European Organi,No Comercial,Belgium,Europese Organisatie Voor Onderzoek En Behandeling Van Kanker Organisation Europeenne Pour La Recherche Et Le Traitement Du Cancer European Organi
+2026-12-14,2024-517899-38-00,Europese Organisatie Voor Onderzoek En Behandeling Van Kanker Organisation Europeenne Pour La Recherche Et Le Traitement Du Cancer European Organi,No Comercial,Belgium,EORTC
 2026-12-14,2023-503850-11-00,Prokrea Bcn S.L.,Comercial,Spain,Prokrea Bcn S.L.
 2026-12-14,2023-510440-20-00,Consorci Mar Parc De Salut De Barcelona,No Comercial,Spain,Hospital del Mar (Parc de Salut Mar)
 2026-12-14,2024-513613-12-00,Novartis Pharma AG,Comercial,Switzerland,Novartis
@@ -883,7 +883,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2026-525170-19-00,Bristol-Myers Squibb Services Unlimited Company,Comercial,Ireland,Bristol Myers Squibb
 2026-12-14,2023-505739-12-01,Novartis Pharma AG,Comercial,Switzerland,Novartis
 2026-12-14,2024-516699-14-00,AstraZeneca AB,Comercial,Sweden,AstraZeneca
-2026-12-14,2023-509673-22-00,Prinses Maxima Centrum voor Kinderoncologie B.V.,No Comercial,Netherlands,Prinses Maxima Centrum voor Kinderoncologie B.V.
+2026-12-14,2023-509673-22-00,Prinses Maxima Centrum voor Kinderoncologie B.V.,No Comercial,Netherlands,Princess Máxima Center
 2026-12-14,2025-524067-20-00,Zydus Therapeutics Inc.,Comercial,United States,Zydus Therapeutics Inc.
 2026-12-14,2025-524616-11-00,AstraZeneca AB,Comercial,Sweden,AstraZeneca
 2026-12-14,2026-526514-85-00,Antares Therapeutics Inc.,Comercial,United States,Antares Therapeutics Inc.
@@ -895,7 +895,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2024-516622-57-00,Pierre Fabre Medicament,Comercial,France,Pierre Fabre Medicament
 2026-12-14,2023-510395-31-00,89bio Inc.,Comercial,United States,89bio Inc.
 2026-12-14,2023-508275-37-00,AstraZeneca AB,Comercial,Sweden,AstraZeneca
-2026-12-14,2022-501867-42-01,Princess Maxima Center For Pediatric Oncology,No Comercial,Netherlands,Princess Maxima Center For Pediatric Oncology
+2026-12-14,2022-501867-42-01,Princess Maxima Center For Pediatric Oncology,No Comercial,Netherlands,Princess Máxima Center
 2026-12-14,2025-521701-41-00,Fundacio De Recerca Clinic Barcelona-Institut D¿Investigacions Biomediques August Pi I Sunyer,No Comercial,Spain,Clínic Barcelona (FRCB-IDIBAPS)
 2026-12-14,2024-518677-34-00,Fundacio Parc Tauli,No Comercial,Spain,Fundacio Parc Tauli
 2026-12-14,2025-521975-30-00,Janssen Cilag International,Comercial,Belgium,Janssen
@@ -967,7 +967,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2024-514177-21-00,Boehringer Ingelheim International GmbH,Comercial,Germany,Boehringer Ingelheim
 2026-12-14,2024-515499-12-00,Universita Degli Studi Di Milano Bicocca,No Comercial,Italy,Universita Degli Studi Di Milano Bicocca
 2026-12-14,2022-501456-28-00,GPOH gGmbH,No Comercial,Germany,GPOH gGmbH
-2026-12-14,2022-501866-22-00,Princess Maxima Center For Pediatric Oncology,No Comercial,Netherlands,Princess Maxima Center For Pediatric Oncology
+2026-12-14,2022-501866-22-00,Princess Maxima Center For Pediatric Oncology,No Comercial,Netherlands,Princess Máxima Center
 2026-12-14,2024-515661-34-00,Fundacion Para La Investigacion Biomedica Del Hospital Universitario Puerta De Hierro Majadahonda,No Comercial,Spain,Fundacion Para La Investigacion Biomedica Del Hospital Universitario Puerta De Hierro Majadahonda
 2026-12-14,2024-515069-33-00,GWT-Tud GmbH,No Comercial,Germany,GWT-Tud GmbH
 2026-12-14,2024-519149-31-00,Fundacio Hospital Universitari Vall D¿Hebron Institut De Recerca,No Comercial,Spain,VHIR (Vall d'Hebron Research Institute)
@@ -1224,7 +1224,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2025-524843-11-00,AstraZeneca AB,Comercial,Sweden,AstraZeneca
 2026-12-14,2024-516559-41-00,Stichting TRICALS Foundation,No Comercial,Netherlands,Stichting TRICALS Foundation
 2026-12-14,2023-504246-64-02,Fir Huvh Fundacio Institut De Recerca Hospital Universitari Vall De Hebron,No Comercial,Spain,VHIR (Vall d'Hebron Research Institute)
-2026-12-14,2024-513412-10-00,Prinses Maxima Centrum voor Kinderoncologie B.V.,No Comercial,Netherlands,Prinses Maxima Centrum voor Kinderoncologie B.V.
+2026-12-14,2024-513412-10-00,Prinses Maxima Centrum voor Kinderoncologie B.V.,No Comercial,Netherlands,Princess Máxima Center
 2026-12-14,2024-516248-24-00,Pharvaris Netherlands B.V.,Comercial,Netherlands,Pharvaris Netherlands B.V.
 2026-12-14,2025-521260-35-00,University Medical Center Hamburg-Eppendorf,No Comercial,Germany,University Medical Center Hamburg-Eppendorf
 2026-12-14,2025-521522-15-00,Asac Pharmaceutical Inmunology S.A.,Comercial,Spain,Asac Pharmaceutical Inmunology S.A.
@@ -1297,7 +1297,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2026-526787-20-00,Merck Sharp &amp; Dohme LLC,Comercial,United States,MSD
 2026-12-14,2026-525558-13-00,Glaxosmithkline Research &amp; Development Limited,Comercial,United Kingdom,GSK
 2026-12-14,2023-507495-48-00,F. Hoffmann-La Roche AG,Comercial,Switzerland,Roche
-2026-12-14,2023-508440-21-00,Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla,No Comercial,Spain,Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla
+2026-12-14,2023-508440-21-00,Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla,No Comercial,Spain,FISEVI (Sevilla)
 2026-12-14,2024-513601-31-00,Fundacio De Recerca Clinic Barcelona-Institut D¿Investigacions Biomediques August Pi I Sunyer,No Comercial,Spain,Clínic Barcelona (FRCB-IDIBAPS)
 2026-12-14,2024-512388-29-00,LFB-Biotechnologies,Comercial,France,LFB-Biotechnologies
 2026-12-14,2023-508218-41-00,Otsuka Pharmaceutical Development &amp; Commercialization Inc.,Comercial,United States,Otsuka Pharmaceutical Development & Commercialization Inc.
@@ -1313,15 +1313,15 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2024-516277-68-00,Universitair Medisch Centrum Groningen,No Comercial,Netherlands,Universitair Medisch Centrum Groningen
 2026-12-14,2022-502972-22-00,Vedanta Biosciences Inc.,Comercial,United States,Vedanta Biosciences Inc.
 2026-12-14,2023-506327-29-00,Merck Sharp &amp; Dohme LLC,Comercial,United States,MSD
-2026-12-14,2023-504478-39-00,European Organisation For Research And Treatment Of Cancer,No Comercial,Belgium,European Organisation For Research And Treatment Of Cancer
+2026-12-14,2023-504478-39-00,European Organisation For Research And Treatment Of Cancer,No Comercial,Belgium,EORTC
 2026-12-14,2023-510109-16-00,Bioaegis Therapeutics Inc.,Comercial,United States,Bioaegis Therapeutics Inc.
 2026-12-14,2023-509680-25-00,Parnassia Groep B.V.,No Comercial,Netherlands,Parnassia Groep B.V.
 2026-12-14,2022-502559-69-01,Nord Ostdeutsche Gesellschaft Fuer Gynaekologische Onkologie e.V.,No Comercial,Germany,Nord Ostdeutsche Gesellschaft Fuer Gynaekologische Onkologie e.V.
 2026-12-14,2022-500747-21-00,Janssen - Cilag International,Comercial,Belgium,Janssen
-2026-12-14,2024-512672-34-00,Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla,No Comercial,Spain,Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla
+2026-12-14,2024-512672-34-00,Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla,No Comercial,Spain,FISEVI (Sevilla)
 2026-12-14,2024-512421-92-00,Salubris Biotherapeutics Inc.,Comercial,United States,Salubris Biotherapeutics Inc.
 2026-12-14,2024-511377-30-00,Cytokinetics Inc.,Comercial,United States,Cytokinetics Inc.
-2026-12-14,2023-505262-28-00,Prinses Maxima Centrum voor Kinderoncologie B.V.,No Comercial,Netherlands,Prinses Maxima Centrum voor Kinderoncologie B.V.
+2026-12-14,2023-505262-28-00,Prinses Maxima Centrum voor Kinderoncologie B.V.,No Comercial,Netherlands,Princess Máxima Center
 2026-12-14,2023-504962-52-00,Merck Sharp &amp; Dohme LLC,Comercial,United States,MSD
 2026-12-14,2024-510959-35-00,Fundacio Institut De Recerca De L Hospital De La Santa Creu I Sant Pau,No Comercial,Spain,Sant Pau Research Institute
 2026-12-14,2023-507528-21-00,Sol-Gel Technologies Ltd.,Comercial,Israel,Sol-Gel Technologies Ltd.
@@ -1348,7 +1348,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE PROMOTOR,TIPO PROMOTOR,PAIS,sponsor
 2026-12-14,2025-524423-50-00,Somagenetix AG,No Comercial,Switzerland,Somagenetix AG
 2026-12-14,2023-504973-19-01,CEEGOG z.s.,No Comercial,Czechia,CEEGOG z.s.
 2026-12-14,2023-503244-14-00,Aptose Biosciences Inc.,Comercial,United States,Aptose Biosciences Inc.
-2026-12-14,2023-506817-23-01,European Organisation For Research And Treatment Of Cancer,No Comercial,Belgium,European Organisation For Research And Treatment Of Cancer
+2026-12-14,2023-506817-23-01,European Organisation For Research And Treatment Of Cancer,No Comercial,Belgium,EORTC
 2026-12-14,2022-503067-15-00,Marinus Pharmaceuticals Inc.,Comercial,United States,Marinus Pharmaceuticals Inc.
 2026-12-14,2012-003647-30,Teva Pharmaceutical Industries Ltd,Comercial,Israel,Teva Pharmaceutical Industries Ltd
 2026-12-14,2026-525550-11-00,Alianza Multidisciplinar Para La Investigacion De Los Tumores Genitourinarios Guard,Comercial,Spain,Alianza Multidisciplinar Para La Investigacion De Los Tumores Genitourinarios Guard

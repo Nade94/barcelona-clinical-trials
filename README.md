@@ -1,66 +1,70 @@
 # Barcelona Clinical Trials
 
-Which hospitals in Barcelona province run active clinical trials, and which companies are behind them?
+Which hospitals in Barcelona province are about to start clinical trials, and which companies are behind them?
 
-This project answers that from official public registers, so anyone looking for work in clinical research in Barcelona can see where trials happen, who sponsors them, and where new ones are just starting.
+**Live map:** [Where clinical trials are about to start in Barcelona](https://nade94.github.io/posts/barcelona-trials-atlas/)
 
-## Questions it answers
+A trial about to start at a hospital is about to need people: study coordinators, data managers, research nurses, monitors. This project turns Spain's public trials register into a map anyone looking for work in clinical research in Barcelona can use. It updates itself every morning.
 
-- Which hospitals run the most active trials?
-- Which companies are involved: the sponsor, and other organisations named in the trial record (for example central laboratories)?
-- Is each trial still recruiting, and at which hospitals is it not started yet?
+## What the map shows
 
-## Scope
+- Every hospital in Barcelona province with active drug trials, sized by trials, split into **not started yet** and **active**
+- Click a hospital for its trial list: sponsor, therapeutic area, status, and a link to the trial in the register
+- Pick a company or a therapeutic area to see where its trials run
+- **New in Barcelona:** trials and hospitals added in the last 7 days
 
-- **Area:** Barcelona province
-- **Trials:** interventional drug trials that are active (not yet recruiting at a site, recruiting, or active but no longer recruiting)
-- **Organisations only.** No names or contact details of people are stored or shown.
+## How it updates
 
-## Data sources
+Every day at 07:17 (Barcelona time) a GitHub Action downloads the register and rebuilds the data in three layers:
 
-| Source | What it provides |
-|---|---|
-| [REec](https://reec.aemps.es), Spanish Clinical Studies Registry (AEMPS) | Which trials run at which hospital, status per hospital, sponsor type |
-| [EU CTIS public register](https://euclinicaltrials.eu) (EMA) | Trial details (phase, condition, product, dates) and organisations named in each trial |
+| Layer | Script | What it does |
+|---|---|---|
+| Bronze | `scripts/ingest.py` | Downloads REec's export of recruiting trials in Barcelona province and saves it as it comes, one folder per day. Columns with personal contact details are dropped before anything is written. |
+| Silver | `scripts/clean.py` | Cleans each day with the rules in `scripts/rules.py`: matches the many spellings of site names to their hospitals, gives each sponsor one clean name. The run stops if fewer than 95% of trial and hospital pairs match a hospital. |
+| Gold | `scripts/gold.py` | Builds the small JSON files the map reads (`data/gold/`). |
 
-Trials are linked across registers by their EU trial number.
+The cleaning rules were worked out in the notebooks first and moved into `rules.py` unchanged, so the notebooks and the pipeline share one set of rules. `scripts/check_rules.py` checks that they still give the notebooks' numbers.
 
-## First look (1 Dec 2026)
+The run is started by [cron-job.org](https://cron-job.org) through GitHub's API, because GitHub's own scheduler never fired for this repository.
 
-From the REec registry, 1 December 2026:
+## First analysis (23 Dec 2026)
 
-- 1,542 trials registered as recruiting in Spain list at least one hospital in Barcelona province.
-- 712 of them have a Barcelona hospital where the trial has not started yet: sites setting up new studies.
-- 1,234 of the 1,542 have a commercial sponsor.
+The notebooks look at one day, 23 December 2026, so these numbers stay fixed while the map updates every morning.
 
-Hospital names in REec come in many spellings. The 237 site names in Barcelona province become 75 sites: 35 hospitals and centres matched by name rules, and 40 smaller sites kept under their own names (2.7% of trial and hospital pairs).
-
-## Where trials are about to start
+### Where trials are about to start
 
 ![Top 10 Barcelona hospitals by trials not started yet](figures/01_not_started_top10.png)
 
-Vall d'Hebron leads with 332 trials that have not started yet at the hospital. I show these trials because a trial about to start at a hospital is about to need people, and that matters to anyone looking for work in clinical research. At Sant Joan de Déu and Parc Taulí, around half of the trials have not started yet.
+Vall d'Hebron led with 305 trials not started yet at the hospital. At Sant Joan de Déu and Parc Taulí, around half of the trials had not started yet.
 
-## Who sponsors the trials
+### Who sponsors the trials
 
-80% of the 1,542 trials have a commercial sponsor, and 94% of those sponsors are based abroad. 13 of the top 15 sponsors are pharmaceutical companies, together behind 36% of all trials. A company abroad rarely hires in Barcelona for its trial, so this chart shows the non commercial sponsors with 5 or more trials.
+80% of the 1,547 trials had a commercial sponsor, and 95% of those trials had a sponsor based abroad. The register doesn't show which of these companies have a team in Barcelona. Non commercial sponsors are often local institutes, so this chart shows the ones with 5 or more trials.
 
 ![Non commercial sponsors with 5 or more trials, Spain vs abroad](figures/02_noncommercial_sponsors.png)
 
-Six Barcelona research institutes lead the non commercial sponsors: Sant Pau, Clínic (FRCB-IDIBAPS), VHIR, Hospital del Mar, VHIO and Bellvitge (IDIBELL). Together they sponsor 79 of the 308 non commercial trials (26%). Only 2 of the 11 sponsors shown are based abroad. For a job seeker this matters more than the pharma ranking: an institute that sponsors its own trial often runs it locally and hires the coordinators, data managers and research staff for it.
+Four Barcelona research institutes led the non commercial sponsors: Sant Pau, Clínic (FRCB-IDIBAPS), VHIR and Hospital del Mar. Together they sponsored 59 of the 304 non commercial trials (19%). An institute that sponsors its own trial often runs it locally and hires the coordinators, data managers and research staff for it.
+
+## Limits
+
+- **It counts trials, not jobs.** A big ring means more studies, not an open vacancy.
+- **One company per trial:** the main sponsor as REec lists it. CROs running trials for sponsors are not shown yet.
+- **The status is only as current as the register.** Most sites marked not started have no date in REec, so the map can't say how long a trial has been waiting.
+- **REec keeps no history.** The record starts on 1 Dec 2026 (downloaded by hand) and runs daily from 14 Dec.
+- **Organisations only.** No names or contact details of people are stored or shown.
+
+## Coming next
+
+- Trial details from the [EU CTIS register](https://euclinicaltrials.eu) (phase, product, dates), linked by EU trial number
+- CROs and co-sponsors as an extra layer on the company picker
+- Trends over time, once a few months of daily data exist
 
 ## Data and code
 
-- [`notebooks/01_hospitals.ipynb`](notebooks/01_hospitals.ipynb): loading the data, matching hospital names, the chart
-- [`notebooks/02_sponsors.ipynb`](notebooks/02_sponsors.ipynb): commercial vs non commercial, sponsor name matching (599 names to 579 sponsors), both charts
-- [`data/reec_centros_20261201.csv`](data/reec_centros_20261201.csv): one row per trial and site, with site status. The department column is left out because it is free text and some entries are personal emails. The full export is not published because it names contact persons.
+- [`notebooks/01_hospitals.ipynb`](notebooks/01_hospitals.ipynb): loading the data, matching hospital names, the first chart
+- [`notebooks/02_sponsors.ipynb`](notebooks/02_sponsors.ipynb): commercial vs non commercial, sponsor name matching, both charts
+- `scripts/`: the daily pipeline (above)
+- `data/bronze/`, `data/silver/`, `data/gold/`: every day's data, layer by layer
+- `data/reference/hospital_locations.csv`: where each hospital is, with the source of each location
 
-Source: AEMPS, REec. Data as of 1 Dec 2026.
-
-## Status
-
-Work in progress. Hospital names cleaned (notebook 01), sponsors (notebook 02). Next: the other organisations named in each trial, such as central laboratories and CROs, from CTIS.
-
-## Author
-
-Nade Cvetanovska, data analyst with veterinary domain expertise · [GitHub](https://github.com/Nade94)
+Source: [REec](https://reec.aemps.es) (Registro Español de Estudios Clínicos), [AEMPS](https://www.aemps.gob.es). Map boundaries: © [ICGC](https://www.icgc.cat), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

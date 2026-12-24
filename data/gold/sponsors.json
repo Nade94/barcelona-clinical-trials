@@ -3,7 +3,7 @@
  "base": {
   "trials": 1547,
   "open_trials": 1502,
-  "sponsors": 584
+  "sponsors": 580
  },
  "sponsors": [
   {
@@ -207,6 +207,14 @@
    "based": "Spain"
   },
   {
+   "sponsor": "Princess Máxima Center",
+   "trials": 9,
+   "open_trials": 9,
+   "type": "No Comercial",
+   "country": "Netherlands",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "BeOne Medicines AG",
    "trials": 8,
    "open_trials": 8,
@@ -255,6 +263,22 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "EORTC",
+   "trials": 7,
+   "open_trials": 7,
+   "type": "No Comercial",
+   "country": "Belgium",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "FISEVI (Sevilla)",
+   "trials": 7,
+   "open_trials": 7,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
    "sponsor": "Revolution Medicines Inc.",
    "trials": 7,
    "open_trials": 7,
@@ -292,14 +316,6 @@
    "open_trials": 6,
    "type": "Comercial",
    "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Prinses Maxima Centrum voor Kinderoncologie B.V.",
-   "trials": 6,
-   "open_trials": 6,
-   "type": "No Comercial",
-   "country": "Netherlands",
    "based": "Abroad"
   },
   {
@@ -424,22 +440,6 @@
   },
   {
    "sponsor": "Consorcio Centro De Investigacion Biomedica En Red",
-   "trials": 4,
-   "open_trials": 4,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "European Organisation For Research And Treatment Of Cancer",
-   "trials": 4,
-   "open_trials": 4,
-   "type": "No Comercial",
-   "country": "Belgium",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Fundacion Publica Andaluza Para La Gestion De La Investigacion En Salud De Sevilla",
    "trials": 4,
    "open_trials": 4,
    "type": "No Comercial",
@@ -615,14 +615,6 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Europese Organisatie Voor Onderzoek En Behandeling Van Kanker Organisation Europeenne Pour La Recherche Et Le Traitement Du Cancer European Organi",
-   "trials": 3,
-   "open_trials": 3,
-   "type": "No Comercial",
-   "country": "Belgium",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "H. Lundbeck A/S",
    "trials": 3,
    "open_trials": 3,
@@ -724,14 +716,6 @@
    "open_trials": 3,
    "type": "Comercial",
    "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Princess Maxima Center For Pediatric Oncology",
-   "trials": 3,
-   "open_trials": 3,
-   "type": "No Comercial",
-   "country": "Netherlands",
    "based": "Abroad"
   },
   {
@@ -1080,14 +1064,6 @@
   },
   {
    "sponsor": "Fundacion PETHEMA",
-   "trials": 2,
-   "open_trials": 2,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Fundacion Para La Gestion De La Investigacion En Salud De Sevilla",
    "trials": 2,
    "open_trials": 2,
    "type": "No Comercial",
@@ -2712,14 +2688,6 @@
   },
   {
    "sponsor": "Fundacion Publica Andaluza Para La Investigacion De Malaga En Biomedicina Y Salud",
-   "trials": 1,
-   "open_trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Fundacion Publica Andaluza para la Gestion de la Investigacion en Salud de Sevilla (FISEVI)",
    "trials": 1,
    "open_trials": 1,
    "type": "No Comercial",
