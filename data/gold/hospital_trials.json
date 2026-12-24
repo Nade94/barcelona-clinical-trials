@@ -1,18 +1,14 @@
 {
- "snapshot_date": "2026-12-23",
+ "snapshot_date": "2026-12-24",
  "base": {
-  "open_pairs": 3200,
+  "open_pairs": 3199,
   "open_trials": 1492,
   "hospitals": 35,
   "new_window": {
    "days": 7,
-   "from": "2026-12-17",
-   "to": "2026-12-23",
+   "from": "2026-12-18",
+   "to": "2026-12-24",
    "compared": [
-    [
-     "2026-12-16",
-     "2026-12-17"
-    ],
     [
      "2026-12-17",
      "2026-12-18"
@@ -36,6 +32,10 @@
     [
      "2026-12-22",
      "2026-12-23"
+    ],
+    [
+     "2026-12-23",
+     "2026-12-24"
     ]
    ],
    "skipped_gaps": []
@@ -1945,21 +1945,6 @@
     "Hospital General de Catalunya"
    ]
   },
-  "2023-503766-24-00": {
-   "sponsor": "Bristol Myers Squibb",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Immune system diseases"
-   ],
-   "title_es": "Estudio de seguridad a largo plazo de deucravacitinib frente a ustekinumab en participantes con psoriasis (PRAGMATYK)",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": false,
-   "hospitals": [
-    "Germans Trias i Pujol",
-    "Hospital Clínic"
-   ]
-  },
   "2023-503799-25-00": {
    "sponsor": "Hospital del Mar (Parc de Salut Mar)",
    "sponsor_type": "Comercial",
@@ -3487,22 +3472,6 @@
    "hospitals": [
     "Hospital Clínic",
     "ICO Badalona"
-   ]
-  },
-  "2023-506294-36-00": {
-   "sponsor": "AstraZeneca",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Cancer"
-   ],
-   "title_es": "A trial to learn if volrustomig is safe and works in adults with advanced head and neck cancer who recently received chemoradiotherapy that did not receive surgery.",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": false,
-   "hospitals": [
-    "Hospital Clínic",
-    "ICO Badalona",
-    "Vall d'Hebron"
    ]
   },
   "2023-506296-97-00": {
@@ -6355,7 +6324,7 @@
    "areas": [
     "Cancer"
    ],
-   "title_es": "Un ensayo de fase 1 para estudiar qué tan seguro y tolerable es el Lunresertib, solo o en combinación\nCombinación con RP-3500 o Debio 0123, cuando se administra en pacientes con ciertos\ntipos de cáncer",
+   "title_es": "Un ensayo de fase 1 para estudiar qué tan seguro y tolerable es el RP-6306, solo o en combinación\nCombinación con RP-3500 o Debio 0123, cuando se administra en pacientes con ciertos\ntipos de cáncer",
    "rare_disease": false,
    "advanced_therapy": false,
    "placebo": false,
@@ -12151,7 +12120,7 @@
    "areas": [
     "Cancer"
    ],
-   "title_es": "Estudio para evaluar los eventos adversos, cambios en la actividad de la enfermedas de Telisotuzumab Adizutecan intravenoso en combinación con Osimertinib como tratamiento de primera línea en pacientes con cáncer de pulmón no microcítico no escamoso con mutación en EGFR, localmente avanzado irresecable o metastásico",
+   "title_es": "A Study to Assess Adverse Events, Change in Disease Activity of Intravenous Telisotuzumab Adizutecan in Combination with Osimertinib as First-Line Treatment in Adult Participants with Locally Advanced Unresectable or Metastatic EGFR-Mutated Non-Squamous Non-Small Cell Lung Cancer",
    "rare_disease": false,
    "advanced_therapy": false,
    "placebo": false,
@@ -13293,7 +13262,7 @@
    "areas": [
     "Cancer"
    ],
-   "title_es": "Estudio de BMS-986504 en participantes con cáncer de pulmón no microcítico avanzado o metastásico tratado previamente, con deleción homocigótica de MTAP",
+   "title_es": "A Study of Navlimetostat (BMS-986504) Monotherapy and in Combination with Izalontamab Brengitecan in Participants with Pre-treated Advanced or Metastatic Non-small Cell Lung Cancer with Homozygous MTAP Deletion or MTAP Loss",
    "rare_disease": false,
    "advanced_therapy": false,
    "placebo": false,
@@ -14236,23 +14205,6 @@
    "hospitals": [
     "Hestia Palau",
     "Hospital Clínic",
-    "Vall d'Hebron"
-   ]
-  },
-  "2025-520555-89-00": {
-   "sponsor": "Amgen",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Cancer"
-   ],
-   "title_es": "Estudio de fase 3 de xaluritamig junto con abiraterona frente al tratamiento de elección del investigador en cáncer de próstata resistente a la castración metastásico no tratado con quimioterapia",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": false,
-   "hospitals": [
-    "Hospital Clínic",
-    "Hospital de Sant Pau",
-    "ICO L'Hospitalet",
     "Vall d'Hebron"
    ]
   },
@@ -20121,6 +20073,21 @@
     "Vall d'Hebron"
    ]
   },
+  "2025-524270-42-00": {
+   "sponsor": "MSD",
+   "sponsor_type": "Comercial",
+   "areas": [
+    "Respiratory diseases"
+   ],
+   "title_es": "A clinical trial of tulisokibart in participants with pulmonary sarcoidosis (MK-7240-016)",
+   "rare_disease": true,
+   "advanced_therapy": false,
+   "placebo": true,
+   "hospitals": [
+    "Hospital Clínic",
+    "Vall d'Hebron"
+   ]
+  },
   "2025-524285-18-00": {
    "sponsor": "Bristol Myers Squibb",
    "sponsor_type": "Comercial",
@@ -21248,6 +21215,22 @@
    "placebo": false,
    "hospitals": [
     "Hospital Clínic",
+    "ICO L'Hospitalet",
+    "Vall d'Hebron"
+   ]
+  },
+  "2025-525093-11-00": {
+   "sponsor": "Alvotech Swiss AG",
+   "sponsor_type": "Comercial",
+   "areas": [
+    "Cancer"
+   ],
+   "title_es": "A Randomized, Double-Blind, Pharmacokinetic Similarity Study to Compare AVT32-DRL_PB with Keytruda® in Participants with Fully Resected Melanoma",
+   "rare_disease": false,
+   "advanced_therapy": false,
+   "placebo": false,
+   "hospitals": [
+    "ICO Badalona",
     "ICO L'Hospitalet",
     "Vall d'Hebron"
    ]
@@ -22655,6 +22638,22 @@
     "Hospital de Sant Pau"
    ]
   },
+  "2026-527010-23-00": {
+   "sponsor": "Fundacion Grupo Espanol De Investigacion En Cancer Ginecologico",
+   "sponsor_type": "Comercial",
+   "areas": [
+    "Cancer"
+   ],
+   "title_es": "Un estudio que compara trastuzumab deruxtecán con la quimioterapia estándar en cáncer de ovario que ha reaparecido",
+   "rare_disease": false,
+   "advanced_therapy": false,
+   "placebo": false,
+   "hospitals": [
+    "ICO L'Hospitalet",
+    "Parc Taulí (Sabadell)",
+    "Vall d'Hebron"
+   ]
+  },
   "2026-527014-23-00": {
    "sponsor": "Pfizer",
    "sponsor_type": "Comercial",
@@ -23013,14 +23012,14 @@
   ],
   "Clínica Respira Dr Juanola": [
    [
-    "2025-521391-58-00",
-    "not_started",
-    true
-   ],
-   [
     "2026-526241-98-00",
     "not_started",
     false
+   ],
+   [
+    "2025-521391-58-00",
+    "active",
+    true
    ],
    [
     "2025-523180-38-00",
@@ -23267,11 +23266,6 @@
    ],
    [
     "2026-526028-38-00",
-    "not_started",
-    false
-   ],
-   [
-    "2023-503766-24-00",
     "not_started",
     false
    ],
@@ -24442,11 +24436,6 @@
     false
    ],
    [
-    "2026-526742-27-00",
-    "not_started",
-    false
-   ],
-   [
     "2023-505530-10-00",
     "not_started",
     false
@@ -24498,11 +24487,6 @@
    ],
    [
     "2025-523602-33-00",
-    "not_started",
-    false
-   ],
-   [
-    "2026-525170-19-00",
     "not_started",
     false
    ],
@@ -24977,11 +24961,6 @@
     false
    ],
    [
-    "2025-522151-26-00",
-    "not_started",
-    false
-   ],
-   [
     "2023-510109-16-00",
     "not_started",
     false
@@ -25172,17 +25151,17 @@
     false
    ],
    [
+    "2025-524270-42-00",
+    "active",
+    true
+   ],
+   [
     "2025-524660-38-00",
     "active",
     true
    ],
    [
     "2023-505077-32-00",
-    "active",
-    false
-   ],
-   [
-    "2023-506294-36-00",
     "active",
     false
    ],
@@ -25427,6 +25406,11 @@
     false
    ],
    [
+    "2026-526742-27-00",
+    "active",
+    false
+   ],
+   [
     "2023-503679-12-00",
     "active",
     false
@@ -25612,17 +25596,17 @@
     false
    ],
    [
-    "2023-503766-24-00",
-    "active",
-    false
-   ],
-   [
     "2023-506914-32-00",
     "active",
     false
    ],
    [
     "2025-520746-30-00",
+    "active",
+    false
+   ],
+   [
+    "2026-525170-19-00",
     "active",
     false
    ],
@@ -25708,11 +25692,6 @@
    ],
    [
     "2024-516654-22-00",
-    "active",
-    false
-   ],
-   [
-    "2025-520555-89-00",
     "active",
     false
    ],
@@ -26333,6 +26312,11 @@
    ],
    [
     "2023-503244-14-00",
+    "active",
+    false
+   ],
+   [
+    "2025-522151-26-00",
     "active",
     false
    ],
@@ -28620,16 +28604,6 @@
     true
    ],
    [
-    "2024-519994-20-00",
-    "not_started",
-    true
-   ],
-   [
-    "2026-525757-37-00",
-    "not_started",
-    true
-   ],
-   [
     "2025-522263-14-00",
     "not_started",
     true
@@ -28705,17 +28679,17 @@
     false
    ],
    [
+    "2024-519994-20-00",
+    "not_started",
+    false
+   ],
+   [
     "2025-520613-31-00",
     "not_started",
     false
    ],
    [
     "2025-521908-22-00",
-    "not_started",
-    false
-   ],
-   [
-    "2026-525170-19-00",
     "not_started",
     false
    ],
@@ -28741,6 +28715,11 @@
    ],
    [
     "2026-525558-13-00",
+    "not_started",
+    false
+   ],
+   [
+    "2026-525757-37-00",
     "not_started",
     false
    ],
@@ -29455,6 +29434,11 @@
     false
    ],
    [
+    "2026-525170-19-00",
+    "active",
+    false
+   ],
+   [
     "2023-503219-14-01",
     "active",
     false
@@ -29521,11 +29505,6 @@
    ],
    [
     "2024-516654-22-00",
-    "active",
-    false
-   ],
-   [
-    "2025-520555-89-00",
     "active",
     false
    ],
@@ -31183,6 +31162,11 @@
     true
    ],
    [
+    "2025-525093-11-00",
+    "not_started",
+    true
+   ],
+   [
     "2024-512982-15-00",
     "not_started",
     false
@@ -31224,11 +31208,6 @@
    ],
    [
     "2025-522203-23-00",
-    "not_started",
-    false
-   ],
-   [
-    "2026-525170-19-00",
     "not_started",
     false
    ],
@@ -31473,11 +31452,6 @@
     false
    ],
    [
-    "2023-506294-36-00",
-    "active",
-    false
-   ],
-   [
     "2024-517780-24-00",
     "active",
     false
@@ -31589,6 +31563,11 @@
    ],
    [
     "2025-523224-45-00",
+    "active",
+    false
+   ],
+   [
+    "2026-525170-19-00",
     "active",
     false
    ],
@@ -31886,6 +31865,16 @@
   "ICO L'Hospitalet": [
    [
     "2025-524969-24-00",
+    "not_started",
+    true
+   ],
+   [
+    "2025-525093-11-00",
+    "not_started",
+    true
+   ],
+   [
+    "2026-527010-23-00",
     "not_started",
     true
    ],
@@ -32196,11 +32185,6 @@
    ],
    [
     "2024-517553-26-00",
-    "not_started",
-    false
-   ],
-   [
-    "2022-503061-29-00",
     "not_started",
     false
    ],
@@ -32720,11 +32704,6 @@
     false
    ],
    [
-    "2025-520555-89-00",
-    "active",
-    false
-   ],
-   [
     "2025-521459-22-00",
     "active",
     false
@@ -32921,6 +32900,11 @@
    ],
    [
     "2025-524648-37-00",
+    "active",
+    false
+   ],
+   [
+    "2022-503061-29-00",
     "active",
     false
    ],
@@ -33378,7 +33362,7 @@
     true
    ],
    [
-    "2026-526407-30-00",
+    "2026-527010-23-00",
     "not_started",
     true
    ],
@@ -33661,6 +33645,11 @@
     "2025-524103-69-00",
     "not_started",
     false
+   ],
+   [
+    "2026-526407-30-00",
+    "active",
+    true
    ],
    [
     "2025-522076-85-00",
@@ -34341,6 +34330,16 @@
     true
    ],
    [
+    "2025-525093-11-00",
+    "not_started",
+    true
+   ],
+   [
+    "2026-527010-23-00",
+    "not_started",
+    true
+   ],
+   [
     "2023-504374-38-00",
     "not_started",
     false
@@ -34572,11 +34571,6 @@
    ],
    [
     "2025-523263-37-00",
-    "not_started",
-    false
-   ],
-   [
-    "2026-525170-19-00",
     "not_started",
     false
    ],
@@ -35666,11 +35660,6 @@
     false
    ],
    [
-    "2026-526661-26-00",
-    "not_started",
-    false
-   ],
-   [
     "2024-515448-22-00",
     "not_started",
     false
@@ -35831,12 +35820,12 @@
     false
    ],
    [
-    "2025-524387-38-00",
+    "2025-524270-42-00",
     "active",
     true
    ],
    [
-    "2026-525757-37-00",
+    "2025-524387-38-00",
     "active",
     true
    ],
@@ -35877,11 +35866,6 @@
    ],
    [
     "2023-505789-27-00",
-    "active",
-    false
-   ],
-   [
-    "2023-506294-36-00",
     "active",
     false
    ],
@@ -36876,6 +36860,11 @@
     false
    ],
    [
+    "2026-525170-19-00",
+    "active",
+    false
+   ],
+   [
     "2023-503219-14-01",
     "active",
     false
@@ -36927,6 +36916,11 @@
    ],
    [
     "2025-523675-39-00",
+    "active",
+    false
+   ],
+   [
+    "2026-525757-37-00",
     "active",
     false
    ],
@@ -37077,11 +37071,6 @@
    ],
    [
     "2024-516654-22-00",
-    "active",
-    false
-   ],
-   [
-    "2025-520555-89-00",
     "active",
     false
    ],
@@ -38617,6 +38606,11 @@
    ],
    [
     "2023-508922-83-00",
+    "active",
+    false
+   ],
+   [
+    "2026-526661-26-00",
     "active",
     false
    ],

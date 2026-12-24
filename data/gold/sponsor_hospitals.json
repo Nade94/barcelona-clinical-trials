@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-23",
+ "snapshot_date": "2026-12-24",
  "base": {
-  "trial_hospital_pairs": 3324,
+  "trial_hospital_pairs": 3323,
   "pairs_without_a_sponsor": 0,
-  "sponsors": 577
+  "sponsors": 579
  },
  "rows": [
   {
@@ -751,28 +751,52 @@
    "total": 1
   },
   {
+   "sponsor": "Alvotech Swiss AG",
+   "hospital": "ICO Badalona",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Alvotech Swiss AG",
+   "hospital": "ICO L'Hospitalet",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Alvotech Swiss AG",
+   "hospital": "Vall d'Hebron",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
    "sponsor": "Amgen",
    "hospital": "Vall d'Hebron",
-   "active": 15,
+   "active": 14,
    "not_started": 3,
    "finished": 2,
-   "total": 20
+   "total": 19
   },
   {
    "sponsor": "Amgen",
    "hospital": "Hospital Clínic",
-   "active": 5,
+   "active": 4,
    "not_started": 2,
    "finished": 0,
-   "total": 7
+   "total": 6
   },
   {
    "sponsor": "Amgen",
    "hospital": "Hospital de Sant Pau",
-   "active": 5,
+   "active": 4,
    "not_started": 1,
    "finished": 0,
-   "total": 6
+   "total": 5
   },
   {
    "sponsor": "Amgen",
@@ -784,17 +808,17 @@
   },
   {
    "sponsor": "Amgen",
-   "hospital": "ICO L'Hospitalet",
-   "active": 3,
-   "not_started": 1,
-   "finished": 0,
-   "total": 4
-  },
-  {
-   "sponsor": "Amgen",
    "hospital": "Germans Trias i Pujol",
    "active": 3,
    "not_started": 0,
+   "finished": 0,
+   "total": 3
+  },
+  {
+   "sponsor": "Amgen",
+   "hospital": "ICO L'Hospitalet",
+   "active": 2,
+   "not_started": 1,
    "finished": 0,
    "total": 3
   },
@@ -1169,8 +1193,8 @@
   {
    "sponsor": "Arrivent Biopharma Inc.",
    "hospital": "Hospital Clínic",
-   "active": 0,
-   "not_started": 1,
+   "active": 1,
+   "not_started": 0,
    "finished": 0,
    "total": 1
   },
@@ -1585,18 +1609,18 @@
   {
    "sponsor": "AstraZeneca",
    "hospital": "Vall d'Hebron",
-   "active": 33,
+   "active": 32,
    "not_started": 13,
    "finished": 2,
-   "total": 48
+   "total": 47
   },
   {
    "sponsor": "AstraZeneca",
    "hospital": "Hospital Clínic",
-   "active": 16,
+   "active": 15,
    "not_started": 8,
    "finished": 1,
-   "total": 25
+   "total": 24
   },
   {
    "sponsor": "AstraZeneca",
@@ -1633,10 +1657,10 @@
   {
    "sponsor": "AstraZeneca",
    "hospital": "ICO Badalona",
-   "active": 4,
+   "active": 3,
    "not_started": 2,
    "finished": 0,
-   "total": 6
+   "total": 5
   },
   {
    "sponsor": "AstraZeneca",
@@ -2721,16 +2745,16 @@
   {
    "sponsor": "Bristol Myers Squibb",
    "hospital": "Vall d'Hebron",
-   "active": 16,
-   "not_started": 4,
+   "active": 17,
+   "not_started": 3,
    "finished": 0,
    "total": 20
   },
   {
    "sponsor": "Bristol Myers Squibb",
    "hospital": "Hospital de Sant Pau",
-   "active": 6,
-   "not_started": 5,
+   "active": 7,
+   "not_started": 4,
    "finished": 0,
    "total": 11
   },
@@ -2738,9 +2762,9 @@
    "sponsor": "Bristol Myers Squibb",
    "hospital": "Hospital Clínic",
    "active": 4,
-   "not_started": 4,
+   "not_started": 3,
    "finished": 0,
-   "total": 8
+   "total": 7
   },
   {
    "sponsor": "Bristol Myers Squibb",
@@ -2752,19 +2776,19 @@
   },
   {
    "sponsor": "Bristol Myers Squibb",
-   "hospital": "Germans Trias i Pujol",
-   "active": 4,
-   "not_started": 1,
+   "hospital": "ICO Badalona",
+   "active": 2,
+   "not_started": 3,
    "finished": 0,
    "total": 5
   },
   {
    "sponsor": "Bristol Myers Squibb",
-   "hospital": "ICO Badalona",
-   "active": 1,
-   "not_started": 4,
+   "hospital": "Germans Trias i Pujol",
+   "active": 4,
+   "not_started": 0,
    "finished": 0,
-   "total": 5
+   "total": 4
   },
   {
    "sponsor": "Bristol Myers Squibb",
@@ -5257,6 +5281,30 @@
   {
    "sponsor": "Fundacion Grupo Espanol De Investigacion En Cancer De Mama",
    "hospital": "ICO Badalona",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Fundacion Grupo Espanol De Investigacion En Cancer Ginecologico",
+   "hospital": "ICO L'Hospitalet",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Fundacion Grupo Espanol De Investigacion En Cancer Ginecologico",
+   "hospital": "Parc Taulí (Sabadell)",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Fundacion Grupo Espanol De Investigacion En Cancer Ginecologico",
+   "hospital": "Vall d'Hebron",
    "active": 0,
    "not_started": 1,
    "finished": 0,
@@ -9025,10 +9073,18 @@
   {
    "sponsor": "MSD",
    "hospital": "Vall d'Hebron",
-   "active": 41,
+   "active": 42,
    "not_started": 2,
    "finished": 2,
-   "total": 45
+   "total": 46
+  },
+  {
+   "sponsor": "MSD",
+   "hospital": "Hospital Clínic",
+   "active": 17,
+   "not_started": 1,
+   "finished": 1,
+   "total": 19
   },
   {
    "sponsor": "MSD",
@@ -9037,14 +9093,6 @@
    "not_started": 0,
    "finished": 0,
    "total": 19
-  },
-  {
-   "sponsor": "MSD",
-   "hospital": "Hospital Clínic",
-   "active": 16,
-   "not_started": 1,
-   "finished": 1,
-   "total": 18
   },
   {
    "sponsor": "MSD",
@@ -9081,8 +9129,8 @@
   {
    "sponsor": "MSD",
    "hospital": "Parc Taulí (Sabadell)",
-   "active": 1,
-   "not_started": 2,
+   "active": 2,
+   "not_started": 1,
    "finished": 0,
    "total": 3
   },
@@ -9625,8 +9673,8 @@
   {
    "sponsor": "Modex Therapeutics Inc.",
    "hospital": "Vall d'Hebron",
-   "active": 0,
-   "not_started": 1,
+   "active": 1,
+   "not_started": 0,
    "finished": 0,
    "total": 1
   },
@@ -10409,8 +10457,8 @@
   {
    "sponsor": "Orion Corporation",
    "hospital": "ICO L'Hospitalet",
-   "active": 1,
-   "not_started": 1,
+   "active": 2,
+   "not_started": 0,
    "finished": 0,
    "total": 2
   },
@@ -11673,8 +11721,8 @@
   {
    "sponsor": "Roche",
    "hospital": "Hospital Clínic",
-   "active": 8,
-   "not_started": 3,
+   "active": 9,
+   "not_started": 2,
    "finished": 1,
    "total": 12
   },
@@ -14233,8 +14281,8 @@
   {
    "sponsor": "Windward Bio AG",
    "hospital": "Clínica Respira Dr Juanola",
-   "active": 0,
-   "not_started": 1,
+   "active": 1,
+   "not_started": 0,
    "finished": 0,
    "total": 1
   },

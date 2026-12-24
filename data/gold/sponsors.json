@@ -1,23 +1,23 @@
 {
- "snapshot_date": "2026-12-23",
+ "snapshot_date": "2026-12-24",
  "base": {
   "trials": 1547,
   "open_trials": 1502,
-  "sponsors": 582
+  "sponsors": 584
  },
  "sponsors": [
   {
    "sponsor": "AstraZeneca",
-   "trials": 68,
-   "open_trials": 66,
+   "trials": 67,
+   "open_trials": 65,
    "type": "Comercial",
    "country": "Sweden",
    "based": "Abroad"
   },
   {
    "sponsor": "MSD",
-   "trials": 62,
-   "open_trials": 60,
+   "trials": 63,
+   "open_trials": 61,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
@@ -72,8 +72,8 @@
   },
   {
    "sponsor": "Bristol Myers Squibb",
-   "trials": 31,
-   "open_trials": 31,
+   "trials": 30,
+   "open_trials": 30,
    "type": "Comercial",
    "country": "Ireland",
    "based": "Abroad"
@@ -104,8 +104,8 @@
   },
   {
    "sponsor": "Amgen",
-   "trials": 24,
-   "open_trials": 23,
+   "trials": 23,
+   "open_trials": 22,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
@@ -1775,6 +1775,14 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "Alvotech Swiss AG",
+   "trials": 1,
+   "open_trials": 1,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "Amicus Therapeutics Inc.",
    "trials": 1,
    "open_trials": 0,
@@ -2643,6 +2651,14 @@
    "trials": 1,
    "open_trials": 1,
    "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
+   "sponsor": "Fundacion Grupo Espanol De Investigacion En Cancer Ginecologico",
+   "trials": 1,
+   "open_trials": 1,
+   "type": "Comercial",
    "country": "Spain",
    "based": "Spain"
   },

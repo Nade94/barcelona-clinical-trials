@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-23",
+ "snapshot_date": "2026-12-24",
  "base": {
   "trials_in_barcelona": 1547,
   "open_trials": 1502,
-  "trial_hospital_pairs": 3421,
+  "trial_hospital_pairs": 3420,
   "pairs_without_a_matched_hospital": 97,
   "hospitals": 35,
   "hospitals_on_map": 33
@@ -11,37 +11,37 @@
  "hospitals": [
   {
    "hospital": "Vall d'Hebron",
-   "active": 598,
+   "active": 599,
    "not_started": 305,
    "finished": 35,
-   "total": 938,
+   "total": 939,
    "lat": 41.42803,
    "lon": 2.14069
   },
   {
    "hospital": "Hospital Clínic",
-   "active": 299,
-   "not_started": 165,
+   "active": 300,
+   "not_started": 162,
    "finished": 19,
-   "total": 483,
+   "total": 481,
    "lat": 41.38945,
    "lon": 2.15228
   },
   {
    "hospital": "Hospital de Sant Pau",
    "active": 161,
-   "not_started": 125,
+   "not_started": 124,
    "finished": 15,
-   "total": 301,
+   "total": 300,
    "lat": 41.41398,
    "lon": 2.17555
   },
   {
    "hospital": "ICO L'Hospitalet",
    "active": 153,
-   "not_started": 102,
+   "not_started": 103,
    "finished": 6,
-   "total": 261,
+   "total": 262,
    "lat": 41.34528,
    "lon": 2.1113
   },
@@ -57,9 +57,9 @@
   {
    "hospital": "Germans Trias i Pujol",
    "active": 87,
-   "not_started": 73,
+   "not_started": 72,
    "finished": 6,
-   "total": 166,
+   "total": 165,
    "lat": 41.48121,
    "lon": 2.23765
   },
@@ -92,10 +92,10 @@
   },
   {
    "hospital": "Parc Taulí (Sabadell)",
-   "active": 51,
+   "active": 52,
    "not_started": 58,
    "finished": 4,
-   "total": 113,
+   "total": 114,
    "lat": 41.55672,
    "lon": 2.1094
   },
@@ -280,15 +280,6 @@
    "lon": 2.26014
   },
   {
-   "hospital": "Clínica Respira Dr Juanola",
-   "active": 2,
-   "not_started": 2,
-   "finished": 0,
-   "total": 4,
-   "lat": 41.54075,
-   "lon": 2.44089
-  },
-  {
    "hospital": "Parc Sanitari Sant Joan de Déu (Sant Boi)",
    "active": 2,
    "not_started": 2,
@@ -296,6 +287,15 @@
    "total": 4,
    "lat": 41.3528,
    "lon": 2.03389
+  },
+  {
+   "hospital": "Clínica Respira Dr Juanola",
+   "active": 3,
+   "not_started": 1,
+   "finished": 0,
+   "total": 4,
+   "lat": 41.54075,
+   "lon": 2.44089
   },
   {
    "hospital": "Germanes Hospitalàries",

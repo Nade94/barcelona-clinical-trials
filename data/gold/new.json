@@ -1,14 +1,10 @@
 {
- "snapshot_date": "2026-12-23",
+ "snapshot_date": "2026-12-24",
  "window": {
   "days": 7,
-  "from": "2026-12-17",
-  "to": "2026-12-23",
+  "from": "2026-12-18",
+  "to": "2026-12-24",
   "compared": [
-   [
-    "2026-12-16",
-    "2026-12-17"
-   ],
    [
     "2026-12-17",
     "2026-12-18"
@@ -32,15 +28,87 @@
    [
     "2026-12-22",
     "2026-12-23"
+   ],
+   [
+    "2026-12-23",
+    "2026-12-24"
    ]
   ],
   "skipped_gaps": []
  },
  "base": {
   "trials_now": 1547,
-  "pairs_now": 3421
+  "pairs_now": 3420
  },
  "new_trials": [
+  {
+   "found": "2026-12-24",
+   "id": "2025-524270-42-00",
+   "areas": [
+    "Respiratory diseases"
+   ],
+   "sponsor": "MSD",
+   "sponsor_type": "Comercial",
+   "title_es": "A clinical trial of tulisokibart in participants with pulmonary sarcoidosis (MK-7240-016)",
+   "hospitals": [
+    {
+     "hospital": "Hospital Clínic",
+     "status": "active"
+    },
+    {
+     "hospital": "Vall d'Hebron",
+     "status": "active"
+    }
+   ]
+  },
+  {
+   "found": "2026-12-24",
+   "id": "2025-525093-11-00",
+   "areas": [
+    "Cancer"
+   ],
+   "sponsor": "Alvotech Swiss AG",
+   "sponsor_type": "Comercial",
+   "title_es": "A Randomized, Double-Blind, Pharmacokinetic Similarity Study to Compare AVT32-DRL_PB with Keytruda® in Participants with Fully Resected Melanoma",
+   "hospitals": [
+    {
+     "hospital": "ICO Badalona",
+     "status": "not_started"
+    },
+    {
+     "hospital": "ICO L'Hospitalet",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Vall d'Hebron",
+     "status": "not_started"
+    }
+   ]
+  },
+  {
+   "found": "2026-12-24",
+   "id": "2026-527010-23-00",
+   "areas": [
+    "Cancer"
+   ],
+   "sponsor": "Fundacion Grupo Espanol De Investigacion En Cancer Ginecologico",
+   "sponsor_type": "Comercial",
+   "title_es": "Un estudio que compara trastuzumab deruxtecán con la quimioterapia estándar en cáncer de ovario que ha reaparecido",
+   "hospitals": [
+    {
+     "hospital": "ICO L'Hospitalet",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Parc Taulí (Sabadell)",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Vall d'Hebron",
+     "status": "not_started"
+    }
+   ]
+  },
   {
    "found": "2026-12-23",
    "id": "2025-521391-58-00",
@@ -53,7 +121,7 @@
    "hospitals": [
     {
      "hospital": "Clínica Respira Dr Juanola",
-     "status": "not_started"
+     "status": "active"
     }
    ]
   },
@@ -205,7 +273,7 @@
    "hospitals": [
     {
      "hospital": "Parc Taulí (Sabadell)",
-     "status": "not_started"
+     "status": "active"
     }
    ]
   },
@@ -388,30 +456,6 @@
      "status": "not_started"
     }
    ]
-  },
-  {
-   "found": "2026-12-17",
-   "id": "2026-525757-37-00",
-   "areas": [
-    "Nutritional and metabolic diseases"
-   ],
-   "sponsor": "GSK",
-   "sponsor_type": "Comercial",
-   "title_es": "Estudio para estudiar la seguridad y la eficacia de la efimosfermina en comparación con un placebo en participantes adultos con cirrosis compensada (fibrosis en estadio F4) debido a EADM (NEBULA-2)",
-   "hospitals": [
-    {
-     "hospital": "Hospital de Sant Pau",
-     "status": "not_started"
-    },
-    {
-     "hospital": "Other: Pratia Mcc Clinic Spain S.L.",
-     "status": "not_started"
-    },
-    {
-     "hospital": "Vall d'Hebron",
-     "status": "active"
-    }
-   ]
   }
  ],
  "hospitals_joining": [
@@ -470,24 +514,6 @@
     {
      "hospital": "Hospital Quirónsalud Barcelona",
      "status": "not_started"
-    }
-   ]
-  },
-  {
-   "found": "2026-12-17",
-   "hospital": "Hospital de Sant Pau",
-   "status": "not_started",
-   "id": "2024-519994-20-00",
-   "areas": [
-    "Mental disorders"
-   ],
-   "sponsor": "Bristol Myers Squibb",
-   "sponsor_type": "Comercial",
-   "title_es": "Extensión abierta de KarXT + KarX-EC para la agitación en la enfermedad de Alzheimer",
-   "already_at": [
-    {
-     "hospital": "Mútua Terrassa",
-     "status": "active"
     }
    ]
   }
