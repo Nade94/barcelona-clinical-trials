@@ -4,18 +4,17 @@ Prints counts only. Nothing is saved, and no personal data is printed
 (GitHub Action logs of a public repository are public).
 """
 
-import requests
+import time
 
 from ingest import download_export
+from ingest_ctis import check_complete, download_list
 
 # 1. REec: the same search and export as ingest.py, kept in memory only
 excel_bytes, n_trials = download_export()
 print(f"REec OK: {n_trials} trials, export {len(excel_bytes) / 1e6:.1f} MB (not saved)")
 
-# 2. CTIS: one page of the search for trials in Spain (724 = Spain)
-body = {"pagination": {"page": 1, "size": 20},
-        "sort": {"property": "decisionDate", "direction": "DESC"},
-        "searchCriteria": {"msc": [724]}}
-r = requests.post("https://euclinicaltrials.eu/ctis-public-api/search", json=body, timeout=60)
-r.raise_for_status()
-print(f"CTIS OK: {r.json()['pagination']['totalRecords']} trials in Spain")
+# 2. CTIS: the full list of trials in Spain, page by page, kept in memory only
+start = time.time()
+trials, total = download_list()
+n = check_complete(trials, total)
+print(f"CTIS OK: {n} of {total} trials in Spain, {time.time() - start:.0f} seconds (not saved)")
