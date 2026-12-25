@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2026-12-24",
+ "snapshot_date": "2026-12-25",
  "base": {
-  "trial_hospital_pairs": 3323,
+  "trial_hospital_pairs": 3322,
   "pairs_without_a_sponsor": 0,
   "sponsors": 575
  },
@@ -185,10 +185,10 @@
   {
    "sponsor": "AbbVie",
    "hospital": "Hospital Clínic",
-   "active": 8,
+   "active": 7,
    "not_started": 0,
    "finished": 1,
-   "total": 9
+   "total": 8
   },
   {
    "sponsor": "AbbVie",
@@ -210,9 +210,9 @@
    "sponsor": "AbbVie",
    "hospital": "ICO L'Hospitalet",
    "active": 1,
-   "not_started": 3,
+   "not_started": 2,
    "finished": 0,
-   "total": 4
+   "total": 3
   },
   {
    "sponsor": "AbbVie",
@@ -8087,14 +8087,6 @@
    "total": 1
   },
   {
-   "sponsor": "Ipsen Innovation",
-   "hospital": "Hospital de Sant Pau",
-   "active": 1,
-   "not_started": 0,
-   "finished": 0,
-   "total": 1
-  },
-  {
    "sponsor": "Ipsen Pharma",
    "hospital": "Hospital Quirónsalud Barcelona",
    "active": 0,
@@ -11101,6 +11093,22 @@
    "not_started": 4,
    "finished": 0,
    "total": 6
+  },
+  {
+   "sponsor": "Priovant Therapeutics Inc.",
+   "hospital": "Hospital Clínic",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
+  },
+  {
+   "sponsor": "Priovant Therapeutics Inc.",
+   "hospital": "Hospital de Sant Pau",
+   "active": 0,
+   "not_started": 1,
+   "finished": 0,
+   "total": 1
   },
   {
    "sponsor": "Probelte Pharma S.L.",

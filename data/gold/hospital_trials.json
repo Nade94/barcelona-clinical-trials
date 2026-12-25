@@ -1,18 +1,14 @@
 {
- "snapshot_date": "2026-12-24",
+ "snapshot_date": "2026-12-25",
  "base": {
-  "open_pairs": 3199,
-  "open_trials": 1492,
+  "open_pairs": 3198,
+  "open_trials": 1491,
   "hospitals": 35,
   "new_window": {
    "days": 7,
-   "from": "2026-12-18",
-   "to": "2026-12-24",
+   "from": "2026-12-19",
+   "to": "2026-12-25",
    "compared": [
-    [
-     "2026-12-17",
-     "2026-12-18"
-    ],
     [
      "2026-12-18",
      "2026-12-19"
@@ -36,6 +32,10 @@
     [
      "2026-12-23",
      "2026-12-24"
+    ],
+    [
+     "2026-12-24",
+     "2026-12-25"
     ]
    ],
    "skipped_gaps": []
@@ -12114,21 +12114,6 @@
     "Vall d'Hebron"
    ]
   },
-  "2024-518586-10-00": {
-   "sponsor": "AbbVie",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Cancer"
-   ],
-   "title_es": "A Study to Assess Adverse Events, Change in Disease Activity of Intravenous Telisotuzumab Adizutecan in Combination with Osimertinib as First-Line Treatment in Adult Participants with Locally Advanced Unresectable or Metastatic EGFR-Mutated Non-Squamous Non-Small Cell Lung Cancer",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": false,
-   "hospitals": [
-    "Hospital Clínic",
-    "ICO L'Hospitalet"
-   ]
-  },
   "2024-518589-29-00": {
    "sponsor": "Boehringer Ingelheim",
    "sponsor_type": "Comercial",
@@ -12613,20 +12598,6 @@
     "Hospital de Sant Pau",
     "Hospital del Mar",
     "Vall d'Hebron"
-   ]
-  },
-  "2024-519248-34-00": {
-   "sponsor": "Ipsen Innovation",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Musculoskeletal diseases"
-   ],
-   "title_es": "Estudio de IPN10200 para el tratamiento de la distonía cervical en adultos",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": true,
-   "hospitals": [
-    "Hospital de Sant Pau"
    ]
   },
   "2024-519261-21-00": {
@@ -22454,6 +22425,21 @@
     "Vall d'Hebron"
    ]
   },
+  "2026-526437-25-00": {
+   "sponsor": "Priovant Therapeutics Inc.",
+   "sponsor_type": "Comercial",
+   "areas": [
+    "Skin and connective tissue"
+   ],
+   "title_es": "Estudio de fase II/III sobre la seguridad y la eficacia del brepocitinib en adultos con sarcoidosis cutánea (BEACON)",
+   "rare_disease": true,
+   "advanced_therapy": false,
+   "placebo": true,
+   "hospitals": [
+    "Hospital Clínic",
+    "Hospital de Sant Pau"
+   ]
+  },
   "2026-526472-23-00": {
    "sponsor": "Verastem Inc.",
    "sponsor_type": "Comercial",
@@ -24341,12 +24327,12 @@
   ],
   "Hospital Clínic": [
    [
-    "2025-525130-59-00",
+    "2025-524969-24-00",
     "not_started",
     true
    ],
    [
-    "2025-524969-24-00",
+    "2026-526437-25-00",
     "not_started",
     true
    ],
@@ -24397,6 +24383,11 @@
    ],
    [
     "2026-526114-90-00",
+    "not_started",
+    false
+   ],
+   [
+    "2025-525130-59-00",
     "not_started",
     false
    ],
@@ -25626,6 +25617,21 @@
     false
    ],
    [
+    "2023-503631-18-01",
+    "active",
+    false
+   ],
+   [
+    "2024-517972-39-00",
+    "active",
+    false
+   ],
+   [
+    "2026-525913-30-00",
+    "active",
+    false
+   ],
+   [
     "2023-506871-88-00",
     "active",
     false
@@ -25646,11 +25652,6 @@
     false
    ],
    [
-    "2024-518586-10-00",
-    "active",
-    false
-   ],
-   [
     "2025-521606-18-00",
     "active",
     false
@@ -25662,21 +25663,6 @@
    ],
    [
     "2025-523819-11-00",
-    "active",
-    false
-   ],
-   [
-    "2023-503631-18-01",
-    "active",
-    false
-   ],
-   [
-    "2024-517972-39-00",
-    "active",
-    false
-   ],
-   [
-    "2026-525913-30-00",
     "active",
     false
    ],
@@ -27209,12 +27195,12 @@
     false
    ],
    [
-    "2022-502050-14-00",
+    "2024-518645-17-00",
     "not_started",
     false
    ],
    [
-    "2024-518645-17-00",
+    "2022-502050-14-00",
     "not_started",
     false
    ],
@@ -27604,26 +27590,6 @@
     false
    ],
    [
-    "2022-500408-22-00",
-    "active",
-    false
-   ],
-   [
-    "2022-501599-25-00",
-    "active",
-    false
-   ],
-   [
-    "2023-506026-36-00",
-    "active",
-    false
-   ],
-   [
-    "2024-520125-36-00",
-    "active",
-    false
-   ],
-   [
     "2024-511508-18-00",
     "active",
     false
@@ -27640,6 +27606,26 @@
    ],
    [
     "2025-521858-42-00",
+    "active",
+    false
+   ],
+   [
+    "2022-500408-22-00",
+    "active",
+    false
+   ],
+   [
+    "2022-501599-25-00",
+    "active",
+    false
+   ],
+   [
+    "2023-506026-36-00",
+    "active",
+    false
+   ],
+   [
+    "2024-520125-36-00",
     "active",
     false
    ],
@@ -27903,11 +27889,6 @@
     true
    ],
    [
-    "2025-524405-33-00",
-    "not_started",
-    true
-   ],
-   [
     "2023-506460-14-00",
     "not_started",
     false
@@ -28099,6 +28080,11 @@
    ],
    [
     "2019-001680-69",
+    "not_started",
+    false
+   ],
+   [
+    "2025-524405-33-00",
     "not_started",
     false
    ],
@@ -28594,12 +28580,12 @@
   ],
   "Hospital de Sant Pau": [
    [
-    "2025-525130-59-00",
+    "2026-526262-24-00",
     "not_started",
     true
    ],
    [
-    "2026-526262-24-00",
+    "2026-526437-25-00",
     "not_started",
     true
    ],
@@ -28620,6 +28606,11 @@
    ],
    [
     "2024-518858-17-00",
+    "not_started",
+    false
+   ],
+   [
+    "2025-525130-59-00",
     "not_started",
     false
    ],
@@ -29464,16 +29455,6 @@
     false
    ],
    [
-    "2024-514465-18-00",
-    "active",
-    false
-   ],
-   [
-    "2025-521712-19-00",
-    "active",
-    false
-   ],
-   [
     "2023-508338-33-00",
     "active",
     false
@@ -29490,6 +29471,16 @@
    ],
    [
     "2025-521398-15-00",
+    "active",
+    false
+   ],
+   [
+    "2024-514465-18-00",
+    "active",
+    false
+   ],
+   [
+    "2025-521712-19-00",
     "active",
     false
    ],
@@ -29935,11 +29926,6 @@
    ],
    [
     "2025-523612-37-00",
-    "active",
-    false
-   ],
-   [
-    "2024-519248-34-00",
     "active",
     false
    ],
@@ -30730,12 +30716,12 @@
     false
    ],
    [
-    "2024-514465-18-00",
+    "2023-508879-36-00",
     "active",
     false
    ],
    [
-    "2023-508879-36-00",
+    "2024-514465-18-00",
     "active",
     false
    ],
@@ -31152,11 +31138,6 @@
   ],
   "ICO Badalona": [
    [
-    "2026-525367-40-00",
-    "not_started",
-    true
-   ],
-   [
     "2026-525831-17-00",
     "not_started",
     true
@@ -31168,6 +31149,11 @@
    ],
    [
     "2024-512982-15-00",
+    "not_started",
+    false
+   ],
+   [
+    "2026-525367-40-00",
     "not_started",
     false
    ],
@@ -32009,22 +31995,17 @@
     false
    ],
    [
+    "2026-525913-30-00",
+    "not_started",
+    false
+   ],
+   [
     "2024-517490-24-00",
     "not_started",
     false
    ],
    [
-    "2024-518586-10-00",
-    "not_started",
-    false
-   ],
-   [
     "2025-523724-47-00",
-    "not_started",
-    false
-   ],
-   [
-    "2026-525913-30-00",
     "not_started",
     false
    ],
@@ -32379,11 +32360,6 @@
     false
    ],
    [
-    "2025-523102-32-00",
-    "active",
-    true
-   ],
-   [
     "2022-502759-70-01",
     "active",
     false
@@ -32510,6 +32486,11 @@
    ],
    [
     "2025-522643-18-00",
+    "active",
+    false
+   ],
+   [
+    "2025-523102-32-00",
     "active",
     false
    ],
@@ -33692,16 +33673,6 @@
     false
    ],
    [
-    "2025-521124-29-00",
-    "active",
-    false
-   ],
-   [
-    "2025-523127-21-00",
-    "active",
-    false
-   ],
-   [
     "2023-508338-33-00",
     "active",
     false
@@ -33718,6 +33689,16 @@
    ],
    [
     "2024-519494-19-00",
+    "active",
+    false
+   ],
+   [
+    "2025-521124-29-00",
+    "active",
+    false
+   ],
+   [
+    "2025-523127-21-00",
     "active",
     false
    ],
@@ -34295,21 +34276,6 @@
   ],
   "Vall d'Hebron": [
    [
-    "2026-525367-40-00",
-    "not_started",
-    true
-   ],
-   [
-    "2025-523102-32-00",
-    "not_started",
-    true
-   ],
-   [
-    "2026-526415-11-00",
-    "not_started",
-    true
-   ],
-   [
     "2026-527014-23-00",
     "not_started",
     true
@@ -34390,6 +34356,11 @@
     false
    ],
    [
+    "2026-525367-40-00",
+    "not_started",
+    false
+   ],
+   [
     "2026-526114-90-00",
     "not_started",
     false
@@ -34401,6 +34372,11 @@
    ],
    [
     "2023-504861-22-00",
+    "not_started",
+    false
+   ],
+   [
+    "2025-523102-32-00",
     "not_started",
     false
    ],
@@ -34481,6 +34457,11 @@
    ],
    [
     "2026-526188-39-00",
+    "not_started",
+    false
+   ],
+   [
+    "2026-526415-11-00",
     "not_started",
     false
    ],
@@ -34615,16 +34596,6 @@
     false
    ],
    [
-    "2024-516772-15-00",
-    "not_started",
-    false
-   ],
-   [
-    "2025-522209-40-00",
-    "not_started",
-    false
-   ],
-   [
     "2023-507141-28-00",
     "not_started",
     false
@@ -34646,6 +34617,16 @@
    ],
    [
     "2026-525913-30-00",
+    "not_started",
+    false
+   ],
+   [
+    "2024-516772-15-00",
+    "not_started",
+    false
+   ],
+   [
+    "2025-522209-40-00",
     "not_started",
     false
    ],
@@ -36925,6 +36906,61 @@
     false
    ],
    [
+    "2023-503462-23-00",
+    "active",
+    false
+   ],
+   [
+    "2023-503631-18-01",
+    "active",
+    false
+   ],
+   [
+    "2023-508338-33-00",
+    "active",
+    false
+   ],
+   [
+    "2024-511296-15-00",
+    "active",
+    false
+   ],
+   [
+    "2024-511508-18-00",
+    "active",
+    false
+   ],
+   [
+    "2024-511667-28-00",
+    "active",
+    false
+   ],
+   [
+    "2024-511775-15-00",
+    "active",
+    false
+   ],
+   [
+    "2024-512701-11-00",
+    "active",
+    false
+   ],
+   [
+    "2024-517032-22-00",
+    "active",
+    false
+   ],
+   [
+    "2024-519494-19-00",
+    "active",
+    false
+   ],
+   [
+    "2025-521398-15-00",
+    "active",
+    false
+   ],
+   [
     "2022-501099-24-00",
     "active",
     false
@@ -36981,61 +37017,6 @@
    ],
    [
     "2025-523819-11-00",
-    "active",
-    false
-   ],
-   [
-    "2023-503462-23-00",
-    "active",
-    false
-   ],
-   [
-    "2023-503631-18-01",
-    "active",
-    false
-   ],
-   [
-    "2023-508338-33-00",
-    "active",
-    false
-   ],
-   [
-    "2024-511296-15-00",
-    "active",
-    false
-   ],
-   [
-    "2024-511508-18-00",
-    "active",
-    false
-   ],
-   [
-    "2024-511667-28-00",
-    "active",
-    false
-   ],
-   [
-    "2024-511775-15-00",
-    "active",
-    false
-   ],
-   [
-    "2024-512701-11-00",
-    "active",
-    false
-   ],
-   [
-    "2024-517032-22-00",
-    "active",
-    false
-   ],
-   [
-    "2024-519494-19-00",
-    "active",
-    false
-   ],
-   [
-    "2025-521398-15-00",
     "active",
     false
    ],

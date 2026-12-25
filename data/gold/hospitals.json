@@ -1,10 +1,10 @@
 {
- "snapshot_date": "2026-12-24",
+ "snapshot_date": "2026-12-25",
  "base": {
   "trials_in_barcelona": 1547,
   "open_trials": 1502,
   "trial_hospital_pairs": 3420,
-  "pairs_without_a_matched_hospital": 97,
+  "pairs_without_a_matched_hospital": 98,
   "hospitals": 35,
   "hospitals_on_map": 33
  },
@@ -20,8 +20,8 @@
   },
   {
    "hospital": "Hospital Clínic",
-   "active": 300,
-   "not_started": 162,
+   "active": 299,
+   "not_started": 163,
    "finished": 19,
    "total": 481,
    "lat": 41.38945,
@@ -29,8 +29,8 @@
   },
   {
    "hospital": "Hospital de Sant Pau",
-   "active": 161,
-   "not_started": 124,
+   "active": 160,
+   "not_started": 125,
    "finished": 15,
    "total": 300,
    "lat": 41.41398,
@@ -39,9 +39,9 @@
   {
    "hospital": "ICO L'Hospitalet",
    "active": 153,
-   "not_started": 103,
+   "not_started": 102,
    "finished": 6,
-   "total": 262,
+   "total": 261,
    "lat": 41.34528,
    "lon": 2.1113
   },

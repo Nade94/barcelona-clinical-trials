@@ -11,7 +11,8 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "rows": [
   {
@@ -3368,6 +3369,286 @@
   },
   {
    "snapshot_date": "2026-12-24",
+   "hospital": "Hospital Sant Joan de Déu (Martorell)",
+   "active": 3,
+   "not_started": 0,
+   "finished": 0,
+   "total": 3
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Vall d'Hebron",
+   "active": 599,
+   "not_started": 305,
+   "finished": 35,
+   "total": 939
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Hospital Clínic",
+   "active": 299,
+   "not_started": 163,
+   "finished": 19,
+   "total": 481
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Hospital de Sant Pau",
+   "active": 160,
+   "not_started": 125,
+   "finished": 15,
+   "total": 300
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "ICO L'Hospitalet",
+   "active": 153,
+   "not_started": 102,
+   "finished": 6,
+   "total": 261
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Hospital del Mar",
+   "active": 125,
+   "not_started": 80,
+   "finished": 7,
+   "total": 212
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Germans Trias i Pujol",
+   "active": 87,
+   "not_started": 72,
+   "finished": 6,
+   "total": 165
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Hospital Sant Joan de Déu",
+   "active": 76,
+   "not_started": 71,
+   "finished": 5,
+   "total": 152
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "ICO Badalona",
+   "active": 82,
+   "not_started": 60,
+   "finished": 1,
+   "total": 143
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Hospital de Bellvitge",
+   "active": 70,
+   "not_started": 52,
+   "finished": 6,
+   "total": 128
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Parc Taulí (Sabadell)",
+   "active": 52,
+   "not_started": 58,
+   "finished": 4,
+   "total": 114
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "HM Delfos",
+   "active": 35,
+   "not_started": 28,
+   "finished": 2,
+   "total": 65
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Hospital Quirónsalud Barcelona",
+   "active": 38,
+   "not_started": 22,
+   "finished": 3,
+   "total": 63
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Quirónsalud Dexeus",
+   "active": 26,
+   "not_started": 26,
+   "finished": 2,
+   "total": 54
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Hospital General de Catalunya",
+   "active": 17,
+   "not_started": 13,
+   "finished": 2,
+   "total": 32
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Mútua Terrassa",
+   "active": 17,
+   "not_started": 13,
+   "finished": 1,
+   "total": 31
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Althaia (Manresa)",
+   "active": 15,
+   "not_started": 4,
+   "finished": 2,
+   "total": 21
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Fundació Puigvert",
+   "active": 9,
+   "not_started": 9,
+   "finished": 2,
+   "total": 20
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Primary care (CAP, EAP)",
+   "active": 8,
+   "not_started": 11,
+   "finished": 0,
+   "total": 19
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Hospital de Terrassa (CST)",
+   "active": 9,
+   "not_started": 6,
+   "finished": 0,
+   "total": 15
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Centro Médico Teknon",
+   "active": 11,
+   "not_started": 1,
+   "finished": 2,
+   "total": 14
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Fundació ACE",
+   "active": 7,
+   "not_started": 5,
+   "finished": 1,
+   "total": 13
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Hospital de Mataró (Maresme)",
+   "active": 3,
+   "not_started": 6,
+   "finished": 1,
+   "total": 10
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Barraquer",
+   "active": 7,
+   "not_started": 3,
+   "finished": 0,
+   "total": 10
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Hospital de Granollers",
+   "active": 7,
+   "not_started": 2,
+   "finished": 1,
+   "total": 10
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Instituto Oncológico Dr Rosell",
+   "active": 2,
+   "not_started": 5,
+   "finished": 0,
+   "total": 7
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "BarcelonaBeta Brain Research Center",
+   "active": 3,
+   "not_started": 3,
+   "finished": 0,
+   "total": 6
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Hestia Palau",
+   "active": 0,
+   "not_started": 4,
+   "finished": 1,
+   "total": 5
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Hospital Moisès Broggi (Sant Joan Despí)",
+   "active": 2,
+   "not_started": 3,
+   "finished": 0,
+   "total": 5
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Sant Pere Claver",
+   "active": 2,
+   "not_started": 3,
+   "finished": 0,
+   "total": 5
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Hospital de Vic",
+   "active": 4,
+   "not_started": 1,
+   "finished": 0,
+   "total": 5
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Parc Sanitari Sant Joan de Déu (Sant Boi)",
+   "active": 2,
+   "not_started": 2,
+   "finished": 0,
+   "total": 4
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Clínica Respira Dr Juanola",
+   "active": 3,
+   "not_started": 1,
+   "finished": 0,
+   "total": 4
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Germanes Hospitalàries",
+   "active": 1,
+   "not_started": 2,
+   "finished": 0,
+   "total": 3
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "hospital": "Centre Sociosanitari Sant Jordi",
+   "active": 3,
+   "not_started": 0,
+   "finished": 0,
+   "total": 3
+  },
+  {
+   "snapshot_date": "2026-12-25",
    "hospital": "Hospital Sant Joan de Déu (Martorell)",
    "active": 3,
    "not_started": 0,

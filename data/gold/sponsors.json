@@ -1,5 +1,5 @@
 {
- "snapshot_date": "2026-12-24",
+ "snapshot_date": "2026-12-25",
  "base": {
   "trials": 1547,
   "open_trials": 1502,
@@ -87,19 +87,19 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "AbbVie",
-   "trials": 27,
-   "open_trials": 26,
-   "type": "Comercial",
-   "country": "Germany",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "Sanofi",
    "trials": 27,
    "open_trials": 26,
    "type": "Comercial",
    "country": "France",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "AbbVie",
+   "trials": 26,
+   "open_trials": 25,
+   "type": "Comercial",
+   "country": "Germany",
    "based": "Abroad"
   },
   {
@@ -1346,6 +1346,14 @@
    "sponsor": "Otsuka Pharmaceutical Development & Commercialization Inc.",
    "trials": 2,
    "open_trials": 1,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Priovant Therapeutics Inc.",
+   "trials": 2,
+   "open_trials": 2,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
@@ -3180,14 +3188,6 @@
    "open_trials": 1,
    "type": "Comercial",
    "country": "Denmark",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Ipsen Innovation",
-   "trials": 1,
-   "open_trials": 1,
-   "type": "Comercial",
-   "country": "France",
    "based": "Abroad"
   },
   {

@@ -1,14 +1,10 @@
 {
- "snapshot_date": "2026-12-24",
+ "snapshot_date": "2026-12-25",
  "window": {
   "days": 7,
-  "from": "2026-12-18",
-  "to": "2026-12-24",
+  "from": "2026-12-19",
+  "to": "2026-12-25",
   "compared": [
-   [
-    "2026-12-17",
-    "2026-12-18"
-   ],
    [
     "2026-12-18",
     "2026-12-19"
@@ -32,6 +28,10 @@
    [
     "2026-12-23",
     "2026-12-24"
+   ],
+   [
+    "2026-12-24",
+    "2026-12-25"
    ]
   ],
   "skipped_gaps": []
@@ -41,6 +41,42 @@
   "pairs_now": 3420
  },
  "new_trials": [
+  {
+   "found": "2026-12-25",
+   "id": "2025-524656-56-01",
+   "areas": [
+    "Skin and connective tissue"
+   ],
+   "sponsor": "Priovant Therapeutics Inc.",
+   "sponsor_type": "Comercial",
+   "title_es": "Estudio en fase II/III para investigar la seguridad y la eficacia de brepocitinib en adultos con liquen plano pilar (ALPINE)",
+   "hospitals": [
+    {
+     "hospital": "Other: Grimalt-Dermatologia",
+     "status": "not_started"
+    }
+   ]
+  },
+  {
+   "found": "2026-12-25",
+   "id": "2026-526437-25-00",
+   "areas": [
+    "Skin and connective tissue"
+   ],
+   "sponsor": "Priovant Therapeutics Inc.",
+   "sponsor_type": "Comercial",
+   "title_es": "Estudio de fase II/III sobre la seguridad y la eficacia del brepocitinib en adultos con sarcoidosis cutánea (BEACON)",
+   "hospitals": [
+    {
+     "hospital": "Hospital Clínic",
+     "status": "not_started"
+    },
+    {
+     "hospital": "Hospital de Sant Pau",
+     "status": "not_started"
+    }
+   ]
+  },
   {
    "found": "2026-12-24",
    "id": "2025-524270-42-00",
@@ -362,98 +398,6 @@
     {
      "hospital": "Hospital Sant Joan de Déu",
      "status": "active"
-    }
-   ]
-  },
-  {
-   "found": "2026-12-18",
-   "id": "2025-523102-32-00",
-   "areas": [
-    "Cancer"
-   ],
-   "sponsor": "MSD",
-   "sponsor_type": "Comercial",
-   "title_es": "A clinical trial of MK-2010 alone and with other treatments in participants with advanced solid tumors (MK-2010-002)",
-   "hospitals": [
-    {
-     "hospital": "ICO L'Hospitalet",
-     "status": "active"
-    },
-    {
-     "hospital": "Vall d'Hebron",
-     "status": "not_started"
-    }
-   ]
-  },
-  {
-   "found": "2026-12-18",
-   "id": "2025-524405-33-00",
-   "areas": [
-    "Cancer"
-   ],
-   "sponsor": "Aura Biosciences Inc.",
-   "sponsor_type": "Comercial",
-   "title_es": "Estudio de seguimiento a largo plazo del estudio AU-011-301",
-   "hospitals": [
-    {
-     "hospital": "Hospital de Bellvitge",
-     "status": "not_started"
-    }
-   ]
-  },
-  {
-   "found": "2026-12-18",
-   "id": "2025-525130-59-00",
-   "areas": [
-    "Cancer"
-   ],
-   "sponsor": "MSD",
-   "sponsor_type": "Comercial",
-   "title_es": "A clinical trial of raludotatug deruxtecan (R-DXd) in participants with ovarian cancer that has returned after treatment (MK-5909-008)",
-   "hospitals": [
-    {
-     "hospital": "Hospital Clínic",
-     "status": "not_started"
-    },
-    {
-     "hospital": "Hospital de Sant Pau",
-     "status": "not_started"
-    }
-   ]
-  },
-  {
-   "found": "2026-12-18",
-   "id": "2026-525367-40-00",
-   "areas": [
-    "Cancer"
-   ],
-   "sponsor": "AstraZeneca",
-   "sponsor_type": "Comercial",
-   "title_es": "Un ensayo para evaluar la eficacia y la seguridad de AZD0120 en adultos con mieloma múltiple de nuevo diagnóstico y candidatos a trasplante",
-   "hospitals": [
-    {
-     "hospital": "ICO Badalona",
-     "status": "not_started"
-    },
-    {
-     "hospital": "Vall d'Hebron",
-     "status": "not_started"
-    }
-   ]
-  },
-  {
-   "found": "2026-12-18",
-   "id": "2026-526415-11-00",
-   "areas": [
-    "Cancer"
-   ],
-   "sponsor": "Roche",
-   "sponsor_type": "Comercial",
-   "title_es": "ESTUDIO PARA EVALUAR LA SEGURIDAD Y LA EFICACIA DE DIFERENTES DOSIS DE RO7836748 SOLO O EN COMBINACIÓN CON OTROS TRATAMIENTOS ANTINEOPLÁSICOS EN PERSONAS CON TUMORES SÓLIDOS",
-   "hospitals": [
-    {
-     "hospital": "Vall d'Hebron",
-     "status": "not_started"
     }
    ]
   }
