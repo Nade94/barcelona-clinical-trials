@@ -1,7 +1,13 @@
-"""Bronze: download today's REec export for recruiting trials in Barcelona province
-and save it, untouched, as one folder of CSVs per day:
+"""Bronze: download today's REec exports for Barcelona province and save them, untouched,
+as one folder of CSVs per day. Two groups, by REec's status of the whole trial:
 
-    data/bronze/reec/YYYY-MM-DD/trials.csv, sites.csv, sponsors.csv, meta.json
+    data/bronze/reec/YYYY-MM-DD/
+        trials.csv, sites.csv, sponsors.csv                                        recruiting
+        trials_not_started.csv, sites_not_started.csv, sponsors_not_started.csv    not started
+        meta.json
+
+Both groups or nothing: if one download fails, the day is not saved, so trials never
+seem to disappear for a day and come back as new.
 
 The only change to the raw data: personal columns are dropped in memory,
 before anything is written. The Excel file itself is never saved.
@@ -35,8 +41,16 @@ KEEP = {
 }
 
 
-def download_export():
-    """Repeat what the browser does: open a session, search, filter, export."""
+# The two groups: REec's name for the filter, the status every trial in it must have,
+# and the ending of its file names (recruiting keeps the names it always had).
+GROUPS = {
+    "recruiting":  {"filter": "queryReclutando", "status": "Reclutando",  "ending": ""},
+    "not started": {"filter": "queryNoIniciado", "status": "No iniciado", "ending": "_not_started"},
+}
+
+
+def download_export(group="recruiting"):
+    """Repeat what the browser does: open a session, search, filter by status, export."""
     s = requests.Session()
     s.headers.update({"User-Agent": "Mozilla/5.0 (barcelona-clinical-trials)",
                       "X-Requested-With": "XMLHttpRequest"})   # without this the server answers empty
@@ -51,14 +65,14 @@ def download_export():
            timeout=60)
     time.sleep(PAUSE)
 
-    r = s.post(f"{BASE}/buscador/getEstudiosIdByFiltro",       # 2. filter: recruiting
-               data=json.dumps({"queryReclutando": "on"}),
+    r = s.post(f"{BASE}/buscador/getEstudiosIdByFiltro",       # 2. filter: the status of the group
+               data=json.dumps({GROUPS[group]["filter"]: "on"}),
                headers={"Content-Type": "application/json; charset=utf-8"},
                timeout=180)
     n_trials = len((r.json() or {}).get("results") or [])
-    print(f"search: {n_trials} recruiting trials in Barcelona province")
+    print(f"search: {n_trials} {group} trials in Barcelona province")
     if n_trials == 0:
-        sys.exit("No trials found: the REec site may have changed. Nothing saved.")
+        sys.exit(f"No {group} trials found: the REec site may have changed. Nothing saved.")
     time.sleep(PAUSE)
 
     options = {"xlsDetalle": "on", "xlsPromotor": "on", "xlsCentros": "on", "xlsEsp": "on"}
@@ -79,6 +93,18 @@ def read_sheets(excel_bytes):
             df = df[columns]
         tables[name] = df
     return tables
+
+
+def check_group(tables, group, n_search):
+    """Before saving: all the trials the search found, and all with the status we asked for."""
+    trials = tables["trials"]
+    saved = trials["IDENTIFICADOR"].nunique()
+    statuses = set(trials["ESTADO"])
+    if saved != n_search:
+        sys.exit(f"{group}: {saved} trials in the export, {n_search} in the search. Nothing saved.")
+    if statuses != {GROUPS[group]["status"]}:
+        sys.exit(f"{group}: unexpected status in the export: {statuses}. Nothing saved.")
+    print(f"check: OK ({saved} {group} trials)")
 
 
 def write_bronze(tables, snapshot, meta):
@@ -109,12 +135,22 @@ def check(folder, n_search):
 
 if __name__ == "__main__":
     today = date.today().isoformat()
-    excel_bytes, n_search = download_export()
-    tables = read_sheets(excel_bytes)
-    folder = write_bronze(tables, today, {
+    tables, found = {}, {}
+    for group, info in GROUPS.items():             # download and check both before saving anything
+        excel_bytes, found[group] = download_export(group)
+        sheets = read_sheets(excel_bytes)
+        check_group(sheets, group, found[group])
+        tables.update({name + info["ending"]: df for name, df in sheets.items()})
+        time.sleep(PAUSE)
+
+    both = set(tables["trials"]["IDENTIFICADOR"]) & set(tables["trials_not_started"]["IDENTIFICADOR"])
+    if both:       # possible if REec changes a status between the two downloads
+        print(f"note: {len(both)} trials are in both groups: {sorted(both)}")
+
+    write_bronze(tables, today, {
         "source": "REec (AEMPS), reec.aemps.es, Excel export",
-        "filters": "province Barcelona, status recruiting",
+        "filters": "province Barcelona, status recruiting; and, in the _not_started files, status not started",
         "downloaded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "search_trials": n_search,
+        "search_trials": found["recruiting"],
+        "search_trials_not_started": found["not started"],
     })
-    check(folder, n_search)
