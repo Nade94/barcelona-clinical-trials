@@ -25,6 +25,11 @@ jobs:
       - name: Bronze, download today's REec export
         run: python scripts/ingest.py
 
+      - name: Bronze, download today's EU list (CTIS); if it fails, the run goes on without it
+        run: python scripts/ingest_ctis.py
+        continue-on-error: true
+        timeout-minutes: 10
+
       - name: Save bronze to the repo (first, so the raw day is kept even if cleaning fails)
         run: |
           git config user.name "github-actions[bot]"
