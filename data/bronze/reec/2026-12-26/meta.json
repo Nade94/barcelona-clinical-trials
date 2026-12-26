@@ -1,0 +1,16 @@
+{
+  "source": "REec (AEMPS), reec.aemps.es, Excel export",
+  "filters": "province Barcelona, status recruiting; and, in the _not_started files, status not started",
+  "downloaded_at": "2026-12-26T06:18:51+00:00",
+  "search_trials": 1547,
+  "search_trials_not_started": 382,
+  "snapshot_date": "2026-12-26",
+  "rows": {
+    "trials": 1547,
+    "sites": 13709,
+    "sponsors": 1547,
+    "trials_not_started": 382,
+    "sites_not_started": 2342,
+    "sponsors_not_started": 382
+  }
+}
