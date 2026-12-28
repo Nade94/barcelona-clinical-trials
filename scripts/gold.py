@@ -1,11 +1,14 @@
 """Gold: the small tables the interactive post reads, rebuilt from silver on every run.
 
-    data/gold/hospitals.json         latest day: trials per hospital, by site status, with lat and lon
-    data/gold/hospitals_by_day.json  the same counts for every day (for trends)
+    data/gold/hospitals.json         latest day: open trials per hospital, waiting and running, with lat and lon
+    data/gold/hospitals_by_day.json  the same counts for every day since FIRST_DAY (for trends)
     data/gold/new.json               last 7 days: new trials, and hospitals joining listed trials
     data/gold/sponsors.json          latest day: trials per sponsor, type and country
-    data/gold/sponsor_hospitals.json latest day: trials per sponsor and hospital, by site status (the map's company picker)
+    data/gold/sponsor_hospitals.json latest day: open trials per sponsor and hospital (the map's company picker)
     data/gold/hospital_trials.json   latest day: each hospital's open trials, in list order (click a hospital)
+
+An open trial is waiting or running in Spain, by the EU register (rules.py, rule 6). REec says at which
+hospitals; a hospital REec marks as finished is left out (scope decision 1 Dec: not relevant for a job seeker).
 
 Every file says which day it describes and what its numbers are counted out of
 (decision 30 Nov: every number shows its base).
@@ -26,23 +29,29 @@ SILVER = ROOT / "data" / "silver"
 GOLD = ROOT / "data" / "gold"
 LOCATIONS = ROOT / "data" / "reference" / "hospital_locations.csv"   # where each clean hospital is, for the map
 
-STATUS_KEYS = {"Activo": "active", "No iniciado": "not_started", "Finalizado": "finished"}
+OPEN = ["waiting", "running"]        # the two statuses on the map
+FIRST_DAY = "2026-12-26"             # first day with both REec groups and the EU list: counts over time start here
+LONG_WAIT_DAYS = 365                 # a trial approved longer ago than this and still waiting gets a mark
 
 
 def load(day, name):
     return pd.read_csv(SILVER / day / f"{name}.csv")
 
 
-def open_trial_ids(sites):
-    """Trials with at least one Barcelona site not finished (not started or active).
-    Scope decision 1 Dec, applied to the post 17 Dec: finished sites are not relevant for a job seeker."""
-    return set(sites.loc[sites["ESTADO"] != "Finalizado", "IDENTIFICADOR"])
+def load_open(day, listed_only=True):
+    """One row per open trial and hospital, with the trial's status in Spain.
+    listed_only: without the places that have no name rule ("Other: ...")."""
+    sites = load(day, "sites").merge(load(day, "trials")[["IDENTIFICADOR", "status"]], on="IDENTIFICADOR")
+    sites = sites[sites["status"].isin(OPEN) & (sites["ESTADO"] != "Finalizado")]
+    if listed_only:
+        sites = sites[~sites["hospital"].str.startswith("Other: ")]
+    return sites
 
 
 # REec areas are top level MeSH categories; the code in brackets is the key, so a comma
 # inside a Spanish name can't split it. English names follow MeSH, shortened for the post.
 AREAS_EN = {
-    "C01": "Bacterial and fungal infections", "C02": "Viral infections", "C04": "Cancer",
+    "C01": "Bacterial and fungal infections", "C02": "Viral infections", "C03": "Parasitic diseases", "C04": "Cancer",
     "C05": "Musculoskeletal diseases", "C06": "Digestive diseases", "C08": "Respiratory diseases",
     "C09": "Ear, nose and throat", "C10": "Nervous system diseases", "C11": "Eye diseases",
     "C12": "Male urology", "C13": "Female urology, gynaecology and pregnancy",
@@ -71,21 +80,25 @@ def areas(raw):
     return list(dict.fromkeys(AREAS_EN.get(c, c) for c in codes))
 
 
-def hospital_counts(sites):
-    """One row per hospital: trials by site status, and the total.
-    Silver already has one row per trial and hospital, so counting rows counts trials."""
-    matched = sites[~sites["hospital"].str.startswith("Other: ")]
-    table = (matched.pivot_table(index="hospital", columns="ESTADO", values="IDENTIFICADOR",
-                                 aggfunc="nunique", fill_value=0)
-                    .rename(columns=STATUS_KEYS))
-    for col in STATUS_KEYS.values():
-        if col not in table:
-            table[col] = 0
-    table = table[list(STATUS_KEYS.values())]
+def count_status(sites, by):
+    """Trials waiting and running, and the total, for each value of the columns in 'by'."""
+    table = (sites.pivot_table(index=by, columns="status", values="IDENTIFICADOR",
+                               aggfunc="nunique", fill_value=0)
+                  .reindex(columns=OPEN, fill_value=0))
     table["total"] = table.sum(axis=1)
-    table = table.reset_index()
-    # ties broken by name, so every machine (laptop, GitHub) writes the same order
-    return table.sort_values(["total", "not_started", "hospital"], ascending=[False, False, True]).reset_index(drop=True)
+    return table.rename_axis(columns=None).reset_index()
+
+
+def text(value):
+    """A cell as text, or None if it is empty (an empty cell is not valid JSON)."""
+    return None if pd.isna(value) else str(value)
+
+
+def hospital_counts(sites):
+    """One row per hospital. Ties broken by name, so every machine (laptop, GitHub) writes the same order."""
+    return (count_status(sites, ["hospital"])
+            .sort_values(["total", "waiting", "hospital"], ascending=[False, False, True])
+            .reset_index(drop=True))
 
 
 def add_locations(table):
@@ -100,17 +113,20 @@ def add_locations(table):
 
 
 def build_hospitals(day):
-    sites = load(day, "sites")
-    unmatched = sites["hospital"].str.startswith("Other: ")
+    sites = load_open(day)
+    trials = load(day, "trials")
     table = add_locations(hospital_counts(sites))
+    per_status = sites.groupby("status")["IDENTIFICADOR"].nunique()
     return {
         "snapshot_date": day,
+        "eu_list_date": trials["eu_list_date"].iloc[0],
         "base": {
-            "trials_in_barcelona": int(load(day, "trials")["IDENTIFICADOR"].nunique()),
-            "open_trials": len(open_trial_ids(sites)),
-            "trial_hospital_pairs": len(sites),
-            "pairs_without_a_matched_hospital": int(unmatched.sum()),
-            "hospitals": int(sites.loc[~unmatched, "hospital"].nunique()),
+            "trials_in_barcelona": len(trials),
+            "by_status_in_spain": {k: int(v) for k, v in trials["status"].value_counts().items()},
+            # the map's numbers: open trials with at least one hospital on the list
+            "waiting": int(per_status.get("waiting", 0)),
+            "running": int(per_status.get("running", 0)),
+            "hospitals": len(table),
             "hospitals_on_map": int(table["lat"].notna().sum()),
         },
         "hospitals": table.to_dict(orient="records"),
@@ -120,14 +136,14 @@ def build_hospitals(day):
 def build_hospitals_by_day(days):
     rows = []
     for day in days:
-        table = hospital_counts(load(day, "sites"))
+        table = hospital_counts(load_open(day))
         table.insert(0, "snapshot_date", day)
         rows.append(table)
     return {"days": days, "rows": pd.concat(rows).to_dict(orient="records")}
 
 
 WINDOW_DAYS = 7     # "New in Barcelona" covers the last 7 calendar days
-MAX_GAP_DAYS = 7    # a comparison across a longer gap (e.g. 1 Dec backfill -> 14 Dec) is skipped
+MAX_GAP_DAYS = 7    # a comparison across a longer gap is skipped
 
 
 def build_new(days):
@@ -136,16 +152,15 @@ def build_new(days):
       new_trials         trials not listed at all before, with all their hospitals today
       hospitals_joining  a hospital added to a trial that was already listed
     Each download in the window is compared with the latest earlier download (not 'yesterday':
-    a day can be missing). A pair shows once, at the day it first appeared, and only if it is
-    still there today; statuses are today's."""
+    a day can be missing), over all REec trials whatever their status, so a trial that only changes
+    status is not new. A pair shows once, at the day it first appeared, and only if it is open today;
+    statuses are today's. The count starts on FIRST_DAY: before it, trials not started were not downloaded."""
     latest = days[-1]
     cutoff = (pd.Timestamp(latest) - pd.Timedelta(days=WINDOW_DAYS - 1)).strftime("%Y-%m-%d")
-    sites = load(latest, "sites")
+    sites = load_open(latest, listed_only=False)
     trials = load(latest, "trials").set_index("IDENTIFICADOR")
     sponsors = load(latest, "sponsors").set_index("IDENTIFICADOR")
     now_pairs = set(zip(sites["IDENTIFICADOR"], sites["hospital"]))
-    status = {(t, h): STATUS_KEYS.get(s, s)
-              for t, h, s in zip(sites["IDENTIFICADOR"], sites["hospital"], sites["ESTADO"])}
 
     found = {}            # pair -> (day it first appeared, kind)
     before_join = {}      # pair -> the hospitals that had its trial on the download before
@@ -176,6 +191,9 @@ def build_new(days):
             "sponsor": sponsors.at[tid, "sponsor"] if tid in sponsors.index else None,
             "sponsor_type": sponsors.at[tid, "TIPO PROMOTOR"] if tid in sponsors.index else None,
             "title_es": str(trials.at[tid, "TITULO PÚBLICO"]).strip(),
+            "status": trials.at[tid, "status"],
+            "phase": text(trials.at[tid, "phase"]),
+            "approved": text(trials.at[tid, "approved"]),
         }
 
     # a new trial is one row, dated when it first appeared; hospitals that join it later in the
@@ -188,7 +206,7 @@ def build_new(days):
     for tid, day in first_seen.items():
         here = sorted(h for t, h in now_pairs if t == tid)
         new_trials.append({"found": day, **about(tid),
-                           "hospitals": [{"hospital": h, "status": status[(tid, h)]} for h in here]})
+                           "hospitals": here})
 
     joining = []
     for (tid, hosp), (day, kind) in found.items():
@@ -196,15 +214,14 @@ def build_new(days):
             continue
         # 'already at': hospitals that had the trial before this one joined, and still have it today
         already = sorted(h for h in before_join[(tid, hosp)] if (tid, h) in now_pairs)
-        joining.append({"found": day, "hospital": hosp, "status": status[(tid, hosp)], **about(tid),
-                        "already_at": [{"hospital": h, "status": status[(tid, h)]} for h in already]})
+        joining.append({"found": day, "hospital": hosp, **about(tid), "already_at": already})
 
     newest_first = lambda r: (-int(r["found"].replace("-", "")), r.get("hospital", ""), r["id"])
     return {
         "snapshot_date": latest,
-        "window": {"days": WINDOW_DAYS, "from": cutoff, "to": latest,
+        "window": {"days": WINDOW_DAYS, "from": max(cutoff, days[0]), "to": latest, "first_day": days[0],
                    "compared": compared, "skipped_gaps": skipped},
-        "base": {"trials_now": len(trials), "pairs_now": len(now_pairs)},
+        "base": {"open_trials_now": sites["IDENTIFICADOR"].nunique(), "open_pairs_now": len(now_pairs)},
         "new_trials": sorted(new_trials, key=newest_first),
         "hospitals_joining": sorted(joining, key=newest_first),
     }
@@ -213,7 +230,7 @@ def build_new(days):
 def build_sponsors(day):
     sponsors = load(day, "sponsors")
     types = rules.sponsor_types(sponsors)                       # rule 9
-    sponsors["open"] = sponsors["IDENTIFICADOR"].isin(open_trial_ids(load(day, "sites")))
+    sponsors["open"] = sponsors["IDENTIFICADOR"].isin(load_open(day)["IDENTIFICADOR"])     # at a hospital on the list
     table = (sponsors.groupby("sponsor")
                      .agg(trials=("IDENTIFICADOR", "nunique"),
                           open_trials=("IDENTIFICADOR", lambda ids: ids[sponsors.loc[ids.index, "open"]].nunique()),
@@ -233,25 +250,15 @@ def build_sponsors(day):
 
 
 def build_sponsor_hospitals(day):
-    """One row per sponsor and hospital: that sponsor's trials there, by site status.
+    """One row per sponsor and hospital: that sponsor's open trials there.
     REec gives one sponsor per trial, so each trial and hospital pair lands in exactly one row."""
-    sites = load(day, "sites")
-    sites = sites[~sites["hospital"].str.startswith("Other: ")]
-    pairs = sites.merge(load(day, "sponsors")[["IDENTIFICADOR", "sponsor"]], on="IDENTIFICADOR", how="left")
-    table = (pairs.pivot_table(index=["sponsor", "hospital"], columns="ESTADO", values="IDENTIFICADOR",
-                               aggfunc="nunique", fill_value=0)
-                  .rename(columns=STATUS_KEYS))
-    for col in STATUS_KEYS.values():
-        if col not in table:
-            table[col] = 0
-    table = table[list(STATUS_KEYS.values())]
-    table["total"] = table.sum(axis=1)
-    table = (table.reset_index()
-                  .sort_values(["sponsor", "total", "hospital"], ascending=[True, False, True])
-                  .reset_index(drop=True))
+    pairs = load_open(day).merge(load(day, "sponsors")[["IDENTIFICADOR", "sponsor"]], on="IDENTIFICADOR", how="left")
+    table = (count_status(pairs, ["sponsor", "hospital"])
+             .sort_values(["sponsor", "total", "hospital"], ascending=[True, False, True])
+             .reset_index(drop=True))
     return {
         "snapshot_date": day,
-        "base": {"trial_hospital_pairs": len(pairs),
+        "base": {"open_pairs": len(pairs),
                  "pairs_without_a_sponsor": int(pairs["sponsor"].isna().sum()),
                  "sponsors": int(pairs["sponsor"].nunique())},
         "rows": table.to_dict(orient="records"),
@@ -261,26 +268,28 @@ def build_sponsor_hospitals(day):
 FLAGS = {"ENFERMEDAD RARA": "rare_disease", "TERAPIA AVANZADA": "advanced_therapy", "INCLUYE PLACEBO": "placebo"}
 
 
-def build_hospital_trials(day, new, sponsors):
+def build_hospital_trials(day, new):
     """Each hospital's open trials, for the list that opens when you click a hospital on the map.
-    Only pairs that are not finished (scope rule 1 Dec). Trial facts are stored once in 'trials';
-    each hospital lists [trial id, status here, new here in the last 7 days].
-    Order (decision 21 Dec): not started first, then new ones, then sponsors with the most
-    open trials in Barcelona, then sponsor name and trial id so every machine writes the same order."""
-    sites = load(day, "sites")
-    sites = sites[~sites["hospital"].str.startswith("Other: ") & (sites["ESTADO"] != "Finalizado")]
+    Trial facts are stored once in 'trials'; each hospital lists [trial id, new here in the last 7 days].
+    Order (plan v1.1): waiting first, then the newest approval in Spain first, then trial id."""
+    sites = load_open(day)
     trials = load(day, "trials").set_index("IDENTIFICADOR")
     trial_sponsor = load(day, "sponsors").set_index("IDENTIFICADOR")
-    size = {r["sponsor"]: r["open_trials"] for r in sponsors["sponsors"]}
+    long_ago = (pd.Timestamp(day) - pd.Timedelta(days=LONG_WAIT_DAYS)).strftime("%Y-%m-%d")
 
     # pairs that are new in new.json's window: every hospital of a new trial, and each hospital joining
-    new_pairs = {(t["id"], h["hospital"]) for t in new["new_trials"] for h in t["hospitals"]}
+    new_pairs = {(t["id"], h) for t in new["new_trials"] for h in t["hospitals"]}
     new_pairs |= {(r["id"], r["hospital"]) for r in new["hospitals_joining"]}
 
     facts = {}
     for tid in sorted(set(sites["IDENTIFICADOR"])):
         sponsor = trial_sponsor.at[tid, "sponsor"] if tid in trial_sponsor.index else None
+        status, approved = trials.at[tid, "status"], text(trials.at[tid, "approved"])
         facts[tid] = {
+            "status": status,
+            "phase": text(trials.at[tid, "phase"]),
+            "approved": approved,
+            "long_wait": status == "waiting" and approved is not None and approved < long_ago,
             "sponsor": sponsor,
             "sponsor_type": trial_sponsor.at[tid, "TIPO PROMOTOR"] if tid in trial_sponsor.index else None,
             "areas": areas(trials.at[tid, "ÁREA TERAPÉUTICA"]),
@@ -291,17 +300,16 @@ def build_hospital_trials(day, new, sponsors):
 
     lists = {}
     for hosp, group in sites.groupby("hospital"):
-        rows = [[tid, STATUS_KEYS[s], (tid, hosp) in new_pairs]
-                for tid, s in zip(group["IDENTIFICADOR"], group["ESTADO"])]
-        rows.sort(key=lambda r: (r[1] != "not_started", not r[2],
-                                 -size.get(facts[r[0]]["sponsor"], 0), facts[r[0]]["sponsor"] or "", r[0]))
+        rows = [[tid, (tid, hosp) in new_pairs] for tid in sorted(group["IDENTIFICADOR"])]
+        rows.sort(key=lambda r: facts[r[0]]["approved"] or "", reverse=True)    # newest approval first
+        rows.sort(key=lambda r: facts[r[0]]["status"] != "waiting")             # then waiting on top
         lists[hosp] = rows
 
     return {
         "snapshot_date": day,
         "base": {"open_pairs": len(sites), "open_trials": len(facts), "hospitals": len(lists),
-                 "new_window": new["window"]},
-        "columns": ["id", "status", "new"],
+                 "long_wait": sum(f["long_wait"] for f in facts.values()), "new_window": new["window"]},
+        "columns": ["id", "new"],
         "trials": facts,
         "hospitals": lists,
     }
@@ -314,7 +322,7 @@ def write(name, data):
 
 
 def main():
-    days = sorted(d.name for d in SILVER.glob("????-??-??"))
+    days = sorted(d.name for d in SILVER.glob("????-??-??") if d.name >= FIRST_DAY)
     latest = days[-1]
 
     hospitals = build_hospitals(latest)
@@ -322,7 +330,7 @@ def main():
     new = build_new(days)
     sponsors = build_sponsors(latest)
     sponsor_hospitals = build_sponsor_hospitals(latest)
-    hospital_trials = build_hospital_trials(latest, new, sponsors)
+    hospital_trials = build_hospital_trials(latest, new)
 
     write("hospitals", hospitals)
     write("hospitals_by_day", by_day)
@@ -334,7 +342,9 @@ def main():
     top = hospitals["hospitals"][0]
     print(f"Gold {latest} (from {len(days)} silver days)")
     print(f"  hospitals.json: {len(hospitals['hospitals'])} hospitals; top {top['hospital']} "
-          f"{top['total']} trials ({top['not_started']} not started)")
+          f"{top['waiting']} waiting, {top['running']} running")
+    b = hospitals["base"]
+    print(f"  on the map: {b['waiting']} waiting, {b['running']} running; EU list from {hospitals['eu_list_date']}")
     print(f"  hospitals_by_day.json: {len(by_day['rows'])} rows")
     print(f"  new.json: last {new['window']['days']} days: {len(new['new_trials'])} new trials, "
           f"{len(new['hospitals_joining'])} hospitals joining; compared {new['window']['compared']}, "
@@ -345,7 +355,7 @@ def main():
           f"{sponsor_hospitals['base']['pairs_without_a_sponsor']} pairs without a sponsor")
     b = hospital_trials["base"]
     print(f"  hospital_trials.json: {b['open_pairs']} open trial and hospital pairs, "
-          f"{b['open_trials']} trials, {b['hospitals']} hospitals")
+          f"{b['open_trials']} trials, {b['hospitals']} hospitals, {b['long_wait']} waiting over a year")
 
 
 if __name__ == "__main__":

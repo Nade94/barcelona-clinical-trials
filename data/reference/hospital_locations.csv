@@ -26,7 +26,7 @@ Hospital de Granollers,41.61365,2.29552,"OpenStreetMap: Plaça Hospital General 
 Instituto Oncológico Dr Rosell,41.38482,2.12577,"inside Hospital Universitari Dexeus, OpenStreetMap",shares the spot with Quirónsalud Dexeus
 BarcelonaBeta Brain Research Center,41.38907,2.1903,OpenStreetMap: Wellington 30 (Fundació Pasqual Maragall),
 Hestia Palau,41.41008,2.1724,"OpenStreetMap: Hestia Palau, Travessera de Gràcia, el Baix Guinardó, Horta-Guinardó",
-Hospital Moisès Broggi (Sant Joan Despí),41.37374,2.07127,"OpenStreetMap: Hospital Moisès Broggi, Carrer d'Oriol Martorell, Residencial Sant Joan",
+"Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)",41.37417,2.10694,"OpenStreetMap: Hospital General de l'Hospitalet, Carrer de l'El·lipse","REec groups 3 hospitals under this name: General de l'Hospitalet, Moisès Broggi (Sant Joan Despí, 41.37374, 2.07127) and Dos de Maig (Barcelona, 41.41047, 2.17654); placed at L'Hospitalet, the town REec gives for most of its trials"
 Sant Pere Claver,41.37306,2.17338,"OpenStreetMap: Fundació sanitaria Sant Pere Claver, Carrer de Puig i Xoriguer",
 Hospital de Vic,41.93693,2.26014,"OpenStreetMap: Hospital Universitari de Vic, 1, Carrer d'en Francesc Pla ""El Vigatà"", Vic",
 Parc Sanitari Sant Joan de Déu (Sant Boi),41.3528,2.03389,"OpenStreetMap: Parc Sanitari Sant Joan de Déu, Carrer de Lleida, Marianao",
@@ -34,3 +34,11 @@ Germanes Hospitalàries,41.4258,2.14062,"OpenStreetMap: Hospital Sant Rafael, Ba
 Clínica Respira Dr Juanola,41.54075,2.44089,"OpenStreetMap: Respira, Carrer d'Argentona 84, Mataró 08302",
 Centre Sociosanitari Sant Jordi,,,,"address not confirmed (Vall d'Hebron social care network, Barcelona north); not on the map"
 Hospital Sant Joan de Déu (Martorell),41.4717,1.92037,"OpenStreetMap: Sant Joan de Déu, 1-3, Avinguda de les Mancomunitats Comarcals",
+Clínica Mi Tres Torres,41.3993,2.129,"OpenStreetMap: Clínica Mi Tres Torres, Carrer del Doctor Roux 76","includes Micancer Center (UOMi, the clinic's cancer unit) and Pratia"
+Pectus Respiratory Health,41.39933,2.12874,OpenStreetMap: Carrer del Doctor Roux 78 (address from pectusrespiratory.com),next door to Clínica Mi Tres Torres
+Institut Català de Retina,41.40211,2.13157,"OpenStreetMap: Institut Català de Retina, Carrer de Pau Alcover",
+IMO (Instituto de Microcirugía Ocular),41.41087,2.12461,OpenStreetMap: Carrer de Josep Maria Lladó 3 (address from imo.es),
+Hospital Quirónsalud del Vallès (Sabadell),41.53226,2.11857,"OpenStreetMap: Passeig de Rubió i Ors, Sabadell (address from quironsalud.com: number 23)","placed on the street, not the exact building"
+Institut Guttmann,41.47871,2.23704,"OpenStreetMap: Institut Guttmann, Camí de Can Ruti, Badalona",
+Hospital Sagrat Cor,41.38896,2.14557,"OpenStreetMap: Hospital Universitari Sagrat Cor, Carrer de Viladomat 288",
+Vallès Ophthalmology Research,41.47492,2.04464,"inside Hospital General de Catalunya (ClinicalTrials.gov), OpenStreetMap",shares the spot with Hospital General de Catalunya

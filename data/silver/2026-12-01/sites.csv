@@ -61,7 +61,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2022-500747-21-00,Centro De Oftalmologia Barraquer S.A.,Barcelona,BARCELONA,CATALUÑA,Activo,,09/04/2025,,Barraquer
 2026-12-01,2022-500747-21-00,Centro Medico Teknon-Grupo Quironsalud,Barcelona,BARCELONA,CATALUÑA,Activo,,17/03/2025,,Centro Médico Teknon
 2026-12-01,2022-500747-21-00,Hospital Universitari General De Catalunya,Sant Cugat Del Valles,BARCELONA,CATALUÑA,No iniciado,,,,Hospital General de Catalunya
-2026-12-01,2022-500747-21-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,13/05/2025,,Other: Institut Catala De Retina S.L.
+2026-12-01,2022-500747-21-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,13/05/2025,,Institut Català de Retina
 2026-12-01,2022-500801-41-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,12/07/2023,,Hospital Clínic
 2026-12-01,2022-500967-11-00,Hospital Universitari Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,30/11/2023,,Germans Trias i Pujol
 2026-12-01,2022-500967-11-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,23/08/2023,,Hospital Clínic
@@ -170,8 +170,8 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2022-502216-36-00,Municipal Institute Of Medical Investigation,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital del Mar
 2026-12-01,2022-502273-42-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,Germans Trias i Pujol
 2026-12-01,2022-502273-42-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
+2026-12-01,2022-502273-42-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Institut Català de Retina
 2026-12-01,2022-502273-42-00,Hospital Universitari Mollet,Mollet del Vallès,BARCELONA,CATALUÑA,No iniciado,,,,Other: Hospital Universitari Mollet
-2026-12-01,2022-502273-42-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Institut Catala De Retina S.L.
 2026-12-01,2022-502282-24-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,11/06/2024,,Vall d'Hebron
 2026-12-01,2022-502352-31-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,11/07/2025,,Germans Trias i Pujol
 2026-12-01,2022-502352-31-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,10/02/2025,,Hospital de Sant Pau
@@ -322,7 +322,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2023-503679-12-00,HOSPITAL CLINIC DE BARCELONA,Barcelona,BARCELONA,CATALUÑA,Activo,09/12/2022,22/02/2023,,Hospital Clínic
 2026-12-01,2023-503693-20-01,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Finalizado,,,06/10/2025,Hospital Clínic
 2026-12-01,2023-503693-20-01,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,22/05/2024,,Hospital de Sant Pau
-2026-12-01,2023-503693-20-01,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,22/05/2024,,Other: Pectus Respiratory Health S.L.
+2026-12-01,2023-503693-20-01,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,22/05/2024,,Pectus Respiratory Health
 2026-12-01,2023-503698-40-00,Hospital Universitari Dexeus Grupo Quironsalud,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Quirónsalud Dexeus
 2026-12-01,2023-503698-40-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2023-503708-10-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,12/04/2024,,Hospital Clínic
@@ -345,11 +345,11 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2023-503850-11-00,FERTTY BARCELONA,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: FERTTY BARCELONA
 2026-12-01,2023-503850-11-00,Hospital Vithas Barcelona,"Esplugues de Llobregat, Barcelona",BARCELONA,CATALUÑA,No iniciado,,,,Other: Hospital Vithas Barcelona
 2026-12-01,2023-503850-11-00,ASSIR Dreta - CAP Pare Claret,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,"Primary care (CAP, EAP)"
+2026-12-01,2023-503865-48-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,23/02/2024,,Clínica Mi Tres Torres
 2026-12-01,2023-503865-48-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,29/04/2024,,Hospital Clínic
 2026-12-01,2023-503865-48-00,Hospital Quironsalud Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,22/02/2024,,Hospital Quirónsalud Barcelona
 2026-12-01,2023-503865-48-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Sant Pau
 2026-12-01,2023-503865-48-00,Institut Catala D'oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,ICO L'Hospitalet
-2026-12-01,2023-503865-48-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,23/02/2024,,Other: Micancer Center S.L.P.
 2026-12-01,2023-503906-35-00,Hospital Sant Joan De Deu Barcelona,Esplugues De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Sant Joan de Déu
 2026-12-01,2023-503920-14-00,Institut Catala D&acute;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,ICO L'Hospitalet
 2026-12-01,2023-503920-14-00,Parc Tauli Hospital Universitari,Sabadell,BARCELONA,CATALUÑA,No iniciado,,,,Parc Taulí (Sabadell)
@@ -524,9 +524,9 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2023-505530-10-00,Institut Catala D&amp;#39;oncologia,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,ICO Badalona
 2026-12-01,2023-505536-35-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital del Mar
 2026-12-01,2023-505584-36-00,Institut Catala D'oncologia,Badalona,BARCELONA,CATALUÑA,Activo,,09/05/2024,,ICO Badalona
+2026-12-01,2023-505606-42-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,21/10/2024,,Clínica Mi Tres Torres
 2026-12-01,2023-505606-42-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,02/12/2024,,Germans Trias i Pujol
 2026-12-01,2023-505606-42-00,Institut Catala D'oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,30/10/2024,,ICO L'Hospitalet
-2026-12-01,2023-505606-42-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,21/10/2024,,Other: Micancer Center S.L.P.
 2026-12-01,2023-505606-42-00,Vall D&amp;#39;hebron Institut De Recerca,Barcelona,BARCELONA,CATALUÑA,Activo,,03/03/2025,,Vall d'Hebron
 2026-12-01,2023-505635-13-00,HOSPITAL UNIVERSITARI VALL D'HEBRON,Barcelona,BARCELONA,CATALUÑA,Activo,12/01/2023,29/06/2023,,Vall d'Hebron
 2026-12-01,2023-505638-82-00,Hospital Sant Joan De Deu Barcelona,Esplugues De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Sant Joan de Déu
@@ -538,17 +538,17 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2023-505737-26-00,HOSPITAL UNIVERSITARI VALL D'HEBRON,Barcelona,BARCELONA,CATALUÑA,Activo,24/07/2020,05/01/2022,,Vall d'Hebron
 2026-12-01,2023-505739-12-01,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,Activo,,08/10/2024,,Hospital del Mar
 2026-12-01,2023-505739-12-01,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,21/11/2024,,Vall d'Hebron
-2026-12-01,2023-505749-14-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,18/03/2022,,Other: Micancer Center S.L.P.
+2026-12-01,2023-505749-14-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,18/03/2022,,Clínica Mi Tres Torres
 2026-12-01,2023-505749-14-00,Hospital Universitari Dexeus Grupo Quironsalud,Barcelona,BARCELONA,CATALUÑA,Activo,,16/11/2023,,Quirónsalud Dexeus
 2026-12-01,2023-505766-28-00,HOSPITAL UNIVERSITARI DE BELLVITGE,"Hospitalet de Llobregat, L'",BARCELONA,CATALUÑA,Activo,01/07/2022,25/10/2022,,Hospital de Bellvitge
 2026-12-01,2023-505766-28-00,HOSPITAL UNIVERSITARI VALL D'HEBRON,Barcelona,BARCELONA,CATALUÑA,Activo,01/07/2022,13/10/2022,,Vall d'Hebron
 2026-12-01,2023-505789-27-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,26/05/2025,,Vall d'Hebron
+2026-12-01,2023-505791-30-01,Consorci Sanitari Integral,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,23/06/2026,,"Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)"
 2026-12-01,2023-505791-30-01,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,08/05/2025,,Hospital Clínic
 2026-12-01,2023-505791-30-01,Bellvitge University Hospital,L'Hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,25/02/2025,,Hospital de Bellvitge
 2026-12-01,2023-505791-30-01,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,02/07/2024,,Hospital de Sant Pau
-2026-12-01,2023-505791-30-01,Consorci Sanitari Integral,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,23/06/2026,,Other: Consorci Sanitari Integral
-2026-12-01,2023-505791-30-01,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,16/04/2024,,Other: Institut Catala De Retina S.L.
-2026-12-01,2023-505791-30-01,Instituto De Microcirugia Ocular Dos S.L.,Barcelona,BARCELONA,CATALUÑA,Finalizado,,06/06/2024,21/05/2026,Other: Instituto De Microcirugia Ocular Dos S.L.
+2026-12-01,2023-505791-30-01,Instituto De Microcirugia Ocular Dos S.L.,Barcelona,BARCELONA,CATALUÑA,Finalizado,,06/06/2024,21/05/2026,IMO (Instituto de Microcirugía Ocular)
+2026-12-01,2023-505791-30-01,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,16/04/2024,,Institut Català de Retina
 2026-12-01,2023-505791-30-01,Hospital Universitari Dexeus Grupo Quironsalud,Barcelona,BARCELONA,CATALUÑA,Activo,,23/06/2026,,Quirónsalud Dexeus
 2026-12-01,2023-505791-30-01,Vall Dhebron Institut De Recerca,Barcelona,BARCELONA,CATALUÑA,Activo,,16/04/2024,,Vall d'Hebron
 2026-12-01,2023-505825-15-00,Hospital Sant Joan De Deu Barcelona,Esplugues De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Sant Joan de Déu
@@ -671,9 +671,9 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2023-507125-41-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Finalizado,,02/07/2024,24/02/2025,Vall d'Hebron
 2026-12-01,2023-507131-38-00,CENTRE D'OFTALMOLOGIA BARRAQUER,Barcelona,BARCELONA,CATALUÑA,Activo,28/09/2021,10/03/2025,,Barraquer
 2026-12-01,2023-507131-38-00,Centro Medico Teknon-Grupo Quironsalud,Barcelona,BARCELONA,CATALUÑA,Activo,,17/06/2025,,Centro Médico Teknon
+2026-12-01,2023-507131-38-00,HOSPITAL DOS DE MAIG,Barcelona,BARCELONA,CATALUÑA,Activo,28/09/2021,27/10/2022,,"Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)"
 2026-12-01,2023-507131-38-00,HOSPITAL UNIVERSITARI GENERAL DE CATALUNYA,Sant Cugat del Vallès,BARCELONA,CATALUÑA,Activo,28/09/2021,14/05/2025,,Hospital General de Catalunya
 2026-12-01,2023-507131-38-00,HOSPITAL UNIVERSITARI DE BELLVITGE,"Hospitalet de Llobregat, L'",BARCELONA,CATALUÑA,Activo,28/09/2021,26/03/2025,,Hospital de Bellvitge
-2026-12-01,2023-507131-38-00,HOSPITAL DOS DE MAIG,Barcelona,BARCELONA,CATALUÑA,Activo,28/09/2021,27/10/2022,,Other: HOSPITAL DOS DE MAIG
 2026-12-01,2023-507131-38-00,Hospital Universitari Vall D'Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,22/03/2024,08/10/2025,,Vall d'Hebron
 2026-12-01,2023-507141-28-00,HOSPITAL UNIVERSITARI VALL D'HEBRON,Barcelona,BARCELONA,CATALUÑA,No iniciado,25/04/2023,,,Vall d'Hebron
 2026-12-01,2023-507171-22-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,Germans Trias i Pujol
@@ -778,8 +778,8 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2023-508101-24-00,HOSPITAL DE SANT JOAN DE DÉU.,Esplugues de Llobregat,BARCELONA,CATALUÑA,Activo,18/09/2019,27/03/2020,,Hospital Sant Joan de Déu
 2026-12-01,2023-508101-24-00,HOSPITAL DE LA SANTA CREU I SANT PAU,Barcelona,BARCELONA,CATALUÑA,Activo,18/09/2019,28/02/2020,,Hospital de Sant Pau
 2026-12-01,2023-508101-24-00,HOSPITAL UNIVERSITARI VALL D'HEBRON,Barcelona,BARCELONA,CATALUÑA,Activo,12/03/2019,27/03/2020,,Vall d'Hebron
+2026-12-01,2023-508112-35-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,10/06/2025,,Clínica Mi Tres Torres
 2026-12-01,2023-508112-35-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
-2026-12-01,2023-508112-35-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,10/06/2025,,Other: Micancer Center S.L.P.
 2026-12-01,2023-508112-35-00,Parc Tauli Hospital Universitari,Sabadell,BARCELONA,CATALUÑA,No iniciado,,,,Parc Taulí (Sabadell)
 2026-12-01,2023-508112-35-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,03/06/2025,,Vall d'Hebron
 2026-12-01,2023-508124-36-00,HOSPITAL UNIVERSITARI VALL D'HEBRON,Barcelona,BARCELONA,CATALUÑA,Finalizado,13/06/2018,,18/12/2025,Vall d'Hebron
@@ -856,10 +856,10 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2023-508547-51-00,Sant Joan De Deu Barcelona Hospital,Esplugues De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Sant Joan de Déu
 2026-12-01,2023-508547-51-00,Consorci Sanitari De Terrassa,Terrassa,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Terrassa (CST)
 2026-12-01,2023-508548-23-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Sant Pau
+2026-12-01,2023-508581-15-00,Consorci Sanitari Integral,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,"Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)"
 2026-12-01,2023-508581-15-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,18/03/2025,,Germans Trias i Pujol
 2026-12-01,2023-508581-15-00,Bellvitge University Hospital,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,14/07/2025,,Hospital de Bellvitge
 2026-12-01,2023-508581-15-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital del Mar
-2026-12-01,2023-508581-15-00,Consorci Sanitari Integral,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,Other: Consorci Sanitari Integral
 2026-12-01,2023-508590-89-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,Germans Trias i Pujol
 2026-12-01,2023-508612-29-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,23/01/2026,,Hospital Clínic
 2026-12-01,2023-508612-29-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,20/01/2026,,Vall d'Hebron
@@ -960,11 +960,11 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2023-509336-25-00,Institut Catala D'oncologia,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,ICO Badalona
 2026-12-01,2023-509336-25-00,Institut Catala D'oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,ICO L'Hospitalet
 2026-12-01,2023-509336-25-00,Vall d'Hebron Institute of Oncology (VHIO),Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
+2026-12-01,2023-509340-10-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,31/10/2024,,Clínica Mi Tres Torres
 2026-12-01,2023-509340-10-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,06/02/2025,,Germans Trias i Pujol
 2026-12-01,2023-509340-10-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,05/03/2025,,Hospital Clínic
 2026-12-01,2023-509340-10-00,Institut Catala D&amp;#39;oncologia,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,ICO Badalona
 2026-12-01,2023-509340-10-00,Institut Catala D'oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,21/02/2025,,ICO L'Hospitalet
-2026-12-01,2023-509340-10-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,31/10/2024,,Other: Micancer Center S.L.P.
 2026-12-01,2023-509340-10-00,Hospital Universitari Dexeus Grupo Quironsalud,Barcelona,BARCELONA,CATALUÑA,Activo,,22/11/2024,,Quirónsalud Dexeus
 2026-12-01,2023-509340-10-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,10/01/2025,,Vall d'Hebron
 2026-12-01,2023-509343-27-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,10/04/2024,,,Hospital Clínic
@@ -982,8 +982,8 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2023-509547-27-00,Centro De Oftalmologia Barraquer S.A.,Barcelona,BARCELONA,CATALUÑA,Activo,,28/03/2025,,Barraquer
 2026-12-01,2023-509547-27-00,Bellvitge University Hospital,L'Hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,03/09/2025,,Hospital de Bellvitge
 2026-12-01,2023-509547-27-00,Consorci Sanitari De Terrassa,Terrassa,BARCELONA,CATALUÑA,Activo,,09/04/2025,,Hospital de Terrassa (CST)
-2026-12-01,2023-509547-27-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,02/04/2025,,Other: Institut Catala De Retina S.L.
-2026-12-01,2023-509547-27-00,Instituto De Microcirugia Ocular Dos S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,19/05/2025,,Other: Instituto De Microcirugia Ocular Dos S.L.
+2026-12-01,2023-509547-27-00,Instituto De Microcirugia Ocular Dos S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,19/05/2025,,IMO (Instituto de Microcirugía Ocular)
+2026-12-01,2023-509547-27-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,02/04/2025,,Institut Català de Retina
 2026-12-01,2023-509564-22-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,03/10/2025,,Vall d'Hebron
 2026-12-01,2023-509566-38-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,29/11/2024,,Hospital Clínic
 2026-12-01,2023-509566-38-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital del Mar
@@ -1118,8 +1118,8 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-510950-29-00,HOSPITAL UNIVERSITARI DE BELLVITGE,"Hospitalet de Llobregat, L'",BARCELONA,CATALUÑA,Activo,14/06/2023,15/11/2023,,Hospital de Bellvitge
 2026-12-01,2024-510950-29-00,HOSPITAL UNIVERSITARI MUTUA DE TERRASSA,Terrassa,BARCELONA,CATALUÑA,Activo,21/02/2022,22/09/2022,,Mútua Terrassa
 2026-12-01,2024-510950-29-00,HOSPITAL UNIVERSITARI VALL D'HEBRON,Barcelona,BARCELONA,CATALUÑA,Activo,21/02/2022,15/06/2022,,Vall d'Hebron
+2026-12-01,2024-510959-35-00,Hospital De Sant Joan Despi Mois&eacute;s Broggi,Sant Joan Desp&iacute;,BARCELONA,CATALUÑA,No iniciado,,,,"Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)"
 2026-12-01,2024-510959-35-00,Hospital Universitari Germans Trías I Pujol De Badalona,Badalona,BARCELONA,CATALUÑA,No iniciado,27/07/2023,,,Germans Trias i Pujol
-2026-12-01,2024-510959-35-00,Hospital De Sant Joan Despi Mois&eacute;s Broggi,Sant Joan Desp&iacute;,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Moisès Broggi (Sant Joan Despí)
 2026-12-01,2024-510959-35-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,No iniciado,27/07/2023,,,Hospital de Sant Pau
 2026-12-01,2024-510959-35-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2024-510977-27-00,Institut Catala D'oncologia,"Hospitalet de Llobregat, L'",BARCELONA,CATALUÑA,Activo,10/02/2023,04/07/2023,,ICO L'Hospitalet
@@ -1202,11 +1202,10 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-511719-40-00,Hospital Universitari Mutua Terrassa,Terrassa,BARCELONA,CATALUÑA,No iniciado,,,,Mútua Terrassa
 2026-12-01,2024-511719-40-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2024-511740-11-00,Fundación ACE Instituto Catalán de Neurociencias,Barcelona,BARCELONA,CATALUÑA,Finalizado,12/12/2022,10/03/2023,19/02/2024,Fundació ACE
-2026-12-01,2024-511743-26-00,HOSPITAL DE SANT JOAN DESPI MOISES BROGGI,Sant Joan Despí,BARCELONA,CATALUÑA,No iniciado,08/08/2023,,,Hospital Moisès Broggi (Sant Joan Despí)
+2026-12-01,2024-511743-26-00,HOSPITAL DE SANT JOAN DESPI MOISES BROGGI,Sant Joan Despí,BARCELONA,CATALUÑA,No iniciado,08/08/2023,,,"Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)"
 2026-12-01,2024-511775-15-00,Fundacio Puigvert,Barcelona,BARCELONA,CATALUÑA,Finalizado,,15/01/2025,21/04/2026,Fundació Puigvert
 2026-12-01,2024-511775-15-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,13/01/2025,,Vall d'Hebron
-2026-12-01,2024-511793-71-00,CLINICA TRES TORRES,Barcelona,BARCELONA,CATALUÑA,Activo,27/06/2022,19/09/2022,,Other: CLINICA TRES TORRES
-2026-12-01,2024-511793-71-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Micancer Center S.L.P.
+2026-12-01,2024-511793-71-00,CLINICA TRES TORRES,Barcelona,BARCELONA,CATALUÑA,Activo,27/06/2022,19/09/2022,,Clínica Mi Tres Torres
 2026-12-01,2024-511793-71-00,HOSPITAL UNIVERSITARI VALL D'HEBRON,Barcelona,BARCELONA,CATALUÑA,Activo,26/11/2021,28/04/2022,,Vall d'Hebron
 2026-12-01,2024-511801-51-00,Fundacio De Recerca Clinic Barcelona-Institut DInvestigacions Biomediques August Pi I Sunyer,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
 2026-12-01,2024-511838-12-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,16/12/2024,,Vall d'Hebron
@@ -1263,9 +1262,9 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-512302-25-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,Activo,,23/07/2025,,Hospital del Mar
 2026-12-01,2024-512302-25-00,Institut Catala D&acute;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,03/09/2025,,ICO L'Hospitalet
 2026-12-01,2024-512302-25-00,Vall D Hebron Institute Of Oncology,Barcelona,BARCELONA,CATALUÑA,Activo,,03/09/2025,,Vall d'Hebron
+2026-12-01,2024-512360-55-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Clínica Mi Tres Torres
 2026-12-01,2024-512360-55-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
 2026-12-01,2024-512360-55-00,Institut Catala D&amp;#39;oncologia,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,ICO Badalona
-2026-12-01,2024-512360-55-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Micancer Center S.L.P.
 2026-12-01,2024-512360-55-00,Hospital Universitari Dexeus Grupo Quironsalud,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Quirónsalud Dexeus
 2026-12-01,2024-512380-32-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,10/04/2025,,Vall d'Hebron
 2026-12-01,2024-512382-13-00,Hospital Sant Joan De Deu Barcelona,Esplugues De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Sant Joan de Déu
@@ -1301,7 +1300,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-512701-11-00,Parc Tauli Hospital Universitari,Sabadell,BARCELONA,CATALUÑA,Activo,,21/09/2026,,Parc Taulí (Sabadell)
 2026-12-01,2024-512701-11-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,15/10/2025,,Vall d'Hebron
 2026-12-01,2024-512717-41-00,Institut Catala D'oncologia,"Hospitalet de Llobregat, L'",BARCELONA,CATALUÑA,Activo,27/07/2022,18/04/2023,,ICO L'Hospitalet
-2026-12-01,2024-512726-28-00,HOSPITAL DE SANT JOAN DESPI MOISES BROGGI,Sant Joan Despí,BARCELONA,CATALUÑA,Activo,21/04/2021,16/02/2022,,Hospital Moisès Broggi (Sant Joan Despí)
+2026-12-01,2024-512726-28-00,HOSPITAL DE SANT JOAN DESPI MOISES BROGGI,Sant Joan Despí,BARCELONA,CATALUÑA,Activo,21/04/2021,16/02/2022,,"Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)"
 2026-12-01,2024-512730-15-00,Sant Joan De Deu Barcelona Hospital,Esplugues De Llobregat,BARCELONA,CATALUÑA,Finalizado,,03/07/2025,03/07/2025,Hospital Sant Joan de Déu
 2026-12-01,2024-512733-32-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,23/12/2025,,Hospital Clínic
 2026-12-01,2024-512733-32-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,05/02/2026,,Hospital de Sant Pau
@@ -1358,7 +1357,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-513070-21-00,Hospital Universitari Vall d'Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,14/11/2017,08/08/2019,,Vall d'Hebron
 2026-12-01,2024-513098-31-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,08/04/2025,,Vall d'Hebron
 2026-12-01,2024-513102-57-00,Hospital Universitari General De Catalunya,Sant Cugat Del Valles,BARCELONA,CATALUÑA,No iniciado,,,,Hospital General de Catalunya
-2026-12-01,2024-513102-57-00,Hospital Quironsalud Del Valles,Sabadell,BARCELONA,CATALUÑA,No iniciado,,,,Other: Hospital Quironsalud Del Valles
+2026-12-01,2024-513102-57-00,Hospital Quironsalud Del Valles,Sabadell,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Quirónsalud del Vallès (Sabadell)
 2026-12-01,2024-513102-57-00,HOSPITAL UNIVERSITARI QUIR¿N DEXEUS,Barcelona,BARCELONA,CATALUÑA,Activo,10/04/2023,05/07/2023,,Quirónsalud Dexeus
 2026-12-01,2024-513122-27-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,10/10/2025,,Hospital Clínic
 2026-12-01,2024-513122-27-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,Activo,,13/10/2025,,Hospital del Mar
@@ -1369,7 +1368,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-513171-41-00,Hospital Sant Joan De Deu Barcelona,Esplugues De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Sant Joan de Déu
 2026-12-01,2024-513171-41-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Sant Pau
 2026-12-01,2024-513174-22-00,Centro De Oftalmologia Barraquer S.A.,Barcelona,BARCELONA,CATALUÑA,Activo,,14/04/2026,,Barraquer
-2026-12-01,2024-513174-22-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,15/04/2026,,Other: Institut Catala De Retina S.L.
+2026-12-01,2024-513174-22-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,15/04/2026,,Institut Català de Retina
 2026-12-01,2024-513228-40-00,Fundacio Hospital Universitari Vall DHebron Institut De Recerca,Barcelona,BARCELONA,CATALUÑA,Activo,,27/10/2021,,Vall d'Hebron
 2026-12-01,2024-513229-22-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,26/07/2023,,Hospital Clínic
 2026-12-01,2024-513229-22-00,HOSPITAL UNIVERSITARI VALL D'HEBRON,Barcelona,BARCELONA,CATALUÑA,Activo,31/01/2022,03/06/2022,,Vall d'Hebron
@@ -1454,8 +1453,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-514177-21-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2024-514238-19-00,HOSPITAL UNIVERSITARI VALL D'HEBRON,Barcelona,BARCELONA,CATALUÑA,Activo,23/10/2018,06/02/2019,,Vall d'Hebron
 2026-12-01,2024-514239-21-00,Hospital Sant Joan De Deu Barcelona,Esplugues De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Sant Joan de Déu
-2026-12-01,2024-514266-39-00,CLINICA TRES TORRES,Barcelona,BARCELONA,CATALUÑA,Activo,22/12/2022,10/07/2023,,Other: CLINICA TRES TORRES
-2026-12-01,2024-514266-39-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Micancer Center S.L.P.
+2026-12-01,2024-514266-39-00,CLINICA TRES TORRES,Barcelona,BARCELONA,CATALUÑA,Activo,22/12/2022,10/07/2023,,Clínica Mi Tres Torres
 2026-12-01,2024-514266-39-00,HOSPITAL UNIVERSITARI VALL D'HEBRON,Barcelona,BARCELONA,CATALUÑA,Activo,27/07/2022,23/11/2022,,Vall d'Hebron
 2026-12-01,2024-514281-39-00,Institut Catala D&acute;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,ICO L'Hospitalet
 2026-12-01,2024-514281-39-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,16/06/2025,,Vall d'Hebron
@@ -1481,11 +1479,11 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-514499-42-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital del Mar
 2026-12-01,2024-514500-14-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,16/01/2026,,Hospital Clínic
 2026-12-01,2024-514500-14-00,Institut Catala D&acute;oncologia,Badalona,BARCELONA,CATALUÑA,Activo,,03/02/2026,,ICO Badalona
+2026-12-01,2024-514506-32-00,Consorci Sanitari Integral,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,16/05/2025,,"Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)"
 2026-12-01,2024-514506-32-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,20/06/2025,,Hospital Clínic
 2026-12-01,2024-514506-32-00,Bellvitge University Hospital,L'Hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,30/05/2025,,Hospital de Bellvitge
 2026-12-01,2024-514506-32-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,16/05/2025,,Hospital de Sant Pau
 2026-12-01,2024-514506-32-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,Activo,,14/05/2025,,Hospital del Mar
-2026-12-01,2024-514506-32-00,Consorci Sanitari Integral,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,16/05/2025,,Other: Consorci Sanitari Integral
 2026-12-01,2024-514517-35-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,09/11/2026,,Vall d'Hebron
 2026-12-01,2024-514525-34-00,Consulta Privada Particular,SANT CUAGAT DEL VALLES (BARCELONA),BARCELONA,CATALUÑA,Finalizado,13/11/2020,12/05/2021,07/11/2023,Other: Consulta Privada Particular
 2026-12-01,2024-514525-34-00,Hospital Universitari Quirón Dexeus,Barcelona,BARCELONA,CATALUÑA,Finalizado,,04/04/2017,12/07/2018,Quirónsalud Dexeus
@@ -1612,9 +1610,9 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-515593-27-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,13/05/2025,,Hospital Clínic
 2026-12-01,2024-515593-27-00,Institut Catala D&acute;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,16/07/2025,,ICO L'Hospitalet
 2026-12-01,2024-515640-22-00,Centro De Oftalmologia Barraquer S.A.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Barraquer
-2026-12-01,2024-515640-22-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Institut Catala De Retina S.L.
-2026-12-01,2024-515640-22-00,Valles Ophthalmology Research S.L.,Sant Cugat Del Valles,BARCELONA,CATALUÑA,No iniciado,,,,Other: Valles Ophthalmology Research S.L.
+2026-12-01,2024-515640-22-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Institut Català de Retina
 2026-12-01,2024-515640-22-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
+2026-12-01,2024-515640-22-00,Valles Ophthalmology Research S.L.,Sant Cugat Del Valles,BARCELONA,CATALUÑA,No iniciado,,,,Vallès Ophthalmology Research
 2026-12-01,2024-515641-42-00,HOSPITAL DE LA SANTA CREU I SANT PAU,Barcelona,BARCELONA,CATALUÑA,No iniciado,26/05/2023,,,Hospital de Sant Pau
 2026-12-01,2024-515658-26-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,02/02/2026,,Hospital Clínic
 2026-12-01,2024-515658-26-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,Activo,,09/02/2026,,Hospital del Mar
@@ -1632,8 +1630,8 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-515764-31-00,Institut Catala D&acute;oncologia,Badalona,BARCELONA,CATALUÑA,Activo,,28/01/2026,,ICO Badalona
 2026-12-01,2024-515764-31-00,Institut Catala D&amp;#39;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,13/05/2026,,ICO L'Hospitalet
 2026-12-01,2024-515764-31-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,27/01/2026,,Vall d'Hebron
+2026-12-01,2024-515765-34-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Clínica Mi Tres Torres
 2026-12-01,2024-515765-34-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital del Mar
-2026-12-01,2024-515765-34-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Micancer Center S.L.P.
 2026-12-01,2024-515765-34-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2024-515778-28-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,06/10/2025,,Vall d'Hebron
 2026-12-01,2024-515796-35-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,Activo,,23/02/2026,,Hospital del Mar
@@ -1703,8 +1701,8 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-516551-41-00,Institut Catala D&amp;#39;oncologia,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,ICO Badalona
 2026-12-01,2024-516551-41-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,30/07/2026,,Vall d'Hebron
 2026-12-01,2024-516559-41-00,HOSPITAL UNIVERSITARI DE BELLVITGE,"Hospitalet de Llobregat, L'",BARCELONA,CATALUÑA,Activo,04/04/2022,10/05/2022,,Hospital de Bellvitge
+2026-12-01,2024-516604-41-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Clínica Mi Tres Torres
 2026-12-01,2024-516604-41-00,Institut Catala D'oncologia,"Hospitalet de Llobregat, L'",BARCELONA,CATALUÑA,Activo,09/06/2022,04/10/2022,,ICO L'Hospitalet
-2026-12-01,2024-516604-41-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Micancer Center S.L.P.
 2026-12-01,2024-516604-41-00,HOSPITAL UNIVERSITARI VALL D'HEBRON,Barcelona,BARCELONA,CATALUÑA,Activo,09/06/2022,30/09/2022,,Vall d'Hebron
 2026-12-01,2024-516605-23-00,Institut Catala D&acute;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,ICO L'Hospitalet
 2026-12-01,2024-516615-25-00,Institut Catala D&acute;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,12/06/2026,,ICO L'Hospitalet
@@ -1715,7 +1713,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-516617-20-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
 2026-12-01,2024-516617-20-00,Hospital Sant Joan De Deu Barcelona,Esplugues De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Sant Joan de Déu
 2026-12-01,2024-516621-31-00,Hospital Universitari General De Catalunya,Sant Cugat Del Valles,BARCELONA,CATALUÑA,No iniciado,,,,Hospital General de Catalunya
-2026-12-01,2024-516621-31-00,Hospital Quironsalud Del Valles,Sabadell,BARCELONA,CATALUÑA,No iniciado,,,,Other: Hospital Quironsalud Del Valles
+2026-12-01,2024-516621-31-00,Hospital Quironsalud Del Valles,Sabadell,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Quirónsalud del Vallès (Sabadell)
 2026-12-01,2024-516621-31-00,Hospital Universitari Dexeus Grupo Quironsalud,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Quirónsalud Dexeus
 2026-12-01,2024-516622-57-00,Institut Catala D&amp;#39;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,ICO L'Hospitalet
 2026-12-01,2024-516622-57-00,HOSPITAL UNIVERSITARI VALL D'HEBRON,Barcelona,BARCELONA,CATALUÑA,Activo,31/01/2020,09/07/2020,,Vall d'Hebron
@@ -1827,9 +1825,9 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-517500-11-00,Vall D Hebron Institute Of Oncology,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2024-517529-26-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,25/09/2025,,Germans Trias i Pujol
 2026-12-01,2024-517529-26-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,07/10/2025,,Hospital de Sant Pau
+2026-12-01,2024-517553-26-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,27/11/2025,,Clínica Mi Tres Torres
 2026-12-01,2024-517553-26-00,Institut Catala D&acute;oncologia,Badalona,BARCELONA,CATALUÑA,Activo,,04/03/2026,,ICO Badalona
 2026-12-01,2024-517553-26-00,Institut Catala D&acute;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,ICO L'Hospitalet
-2026-12-01,2024-517553-26-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,27/11/2025,,Other: Micancer Center S.L.P.
 2026-12-01,2024-517579-19-00,Hospital Hm Nou Delfos,Barcelona,BARCELONA,CATALUÑA,Activo,,24/03/2025,,HM Delfos
 2026-12-01,2024-517579-19-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,29/07/2026,,Hospital de Sant Pau
 2026-12-01,2024-517584-23-00,Hospital Sant Joan De Deu Barcelona,Esplugues De Llobregat,BARCELONA,CATALUÑA,Activo,,15/07/2025,,Hospital Sant Joan de Déu
@@ -1887,7 +1885,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-518210-81-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
 2026-12-01,2024-518210-81-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2024-518213-25-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,27/07/2026,,Germans Trias i Pujol
-2026-12-01,2024-518213-25-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,17/07/2026,,Other: Pectus Respiratory Health S.L.
+2026-12-01,2024-518213-25-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,17/07/2026,,Pectus Respiratory Health
 2026-12-01,2024-518223-29-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,Germans Trias i Pujol
 2026-12-01,2024-518223-29-00,HOSPITAL DE LA SANTA CREU I SANT PAU,Barcelona,BARCELONA,CATALUÑA,Activo,23/12/2022,15/06/2023,,Hospital de Sant Pau
 2026-12-01,2024-518223-29-00,Institut Catala D'oncologia,Badalona,BARCELONA,CATALUÑA,Activo,23/12/2022,22/06/2023,,ICO Badalona
@@ -1923,8 +1921,8 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-518475-58-00,Parc Tauli Hospital Universitari,Sabadell,BARCELONA,CATALUÑA,Activo,,15/05/2025,,Parc Taulí (Sabadell)
 2026-12-01,2024-518475-58-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2024-518502-40-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,23/09/2025,,Hospital Clínic
+2026-12-01,2024-518508-31-00,HOSPITAL DE SANT JOAN DESPI MOISES BROGGI,Sant Joan Despí,BARCELONA,CATALUÑA,Activo,25/05/2022,16/03/2022,,"Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)"
 2026-12-01,2024-518508-31-00,HOSPITAL CLÍNIC DE BARCELONA,Barcelona,BARCELONA,CATALUÑA,Activo,11/03/2020,26/11/2020,,Hospital Clínic
-2026-12-01,2024-518508-31-00,HOSPITAL DE SANT JOAN DESPI MOISES BROGGI,Sant Joan Despí,BARCELONA,CATALUÑA,Activo,25/05/2022,16/03/2022,,Hospital Moisès Broggi (Sant Joan Despí)
 2026-12-01,2024-518508-31-00,HOSPITAL DE LA SANTA CREU I SANT PAU,Barcelona,BARCELONA,CATALUÑA,Activo,11/03/2020,27/11/2020,,Hospital de Sant Pau
 2026-12-01,2024-518508-31-00,HOSPITAL DEL MAR.,Barcelona,BARCELONA,CATALUÑA,No iniciado,11/03/2020,,,Hospital del Mar
 2026-12-01,2024-518519-20-01,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,15/04/2025,,Germans Trias i Pujol
@@ -1938,7 +1936,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-518521-14-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,02/12/2025,,Vall d'Hebron
 2026-12-01,2024-518586-10-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,17/10/2025,,Hospital Clínic
 2026-12-01,2024-518586-10-00,Institut Catala D&acute;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,ICO L'Hospitalet
-2026-12-01,2024-518587-12-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Pectus Respiratory Health S.L.
+2026-12-01,2024-518587-12-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Pectus Respiratory Health
 2026-12-01,2024-518589-29-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,28/10/2025,,Germans Trias i Pujol
 2026-12-01,2024-518589-29-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,06/11/2025,,Hospital Clínic
 2026-12-01,2024-518589-29-00,Bellvitge University Hospital,L'Hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,03/11/2025,,Hospital de Bellvitge
@@ -2211,14 +2209,14 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2024-520395-99-00,Institut Catala D&acute;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,ICO L'Hospitalet
 2026-12-01,2024-520395-99-00,Parc Tauli Hospital Universitari,Sabadell,BARCELONA,CATALUÑA,No iniciado,,,,Parc Taulí (Sabadell)
 2026-12-01,2024-520395-99-00,Hospital Universitari Dexeus Grupo Quironsalud,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Quirónsalud Dexeus
-2026-12-01,2024-520418-22-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Pectus Respiratory Health S.L.
+2026-12-01,2024-520418-22-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Pectus Respiratory Health
 2026-12-01,2024-520418-22-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,10/02/2026,,Vall d'Hebron
 2026-12-01,2024-520433-76-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2024-520442-36-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2025-520466-22-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,10/04/2026,,Hospital Clínic
 2026-12-01,2025-520466-22-00,Institut Catala D&amp;#39;oncologia,Badalona,BARCELONA,CATALUÑA,Activo,,13/07/2026,,ICO Badalona
 2026-12-01,2025-520466-22-00,Institut Catala D&amp;#39;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,03/07/2026,,ICO L'Hospitalet
-2026-12-01,2025-520471-29-00,HOSPITAL DE SANT JOAN DESPÍ MOISÉS BROGGI,SANT JOAN DESPÍ,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Moisès Broggi (Sant Joan Despí)
+2026-12-01,2025-520471-29-00,HOSPITAL DE SANT JOAN DESPÍ MOISÉS BROGGI,SANT JOAN DESPÍ,BARCELONA,CATALUÑA,No iniciado,,,,"Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)"
 2026-12-01,2025-520471-29-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Sant Pau
 2026-12-01,2025-520471-29-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital del Mar
 2026-12-01,2025-520471-29-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,07/08/2026,,Vall d'Hebron
@@ -2316,7 +2314,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-521055-23-00,Parc Tauli Hospital Universitari,Sabadell,BARCELONA,CATALUÑA,No iniciado,,,,Parc Taulí (Sabadell)
 2026-12-01,2025-521055-23-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,21/11/2025,,Vall d'Hebron
 2026-12-01,2025-521086-28-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
-2026-12-01,2025-521108-23-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,23/04/2026,,Other: Pectus Respiratory Health S.L.
+2026-12-01,2025-521108-23-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,23/04/2026,,Pectus Respiratory Health
 2026-12-01,2025-521109-42-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
 2026-12-01,2025-521117-88-00,Parc Tauli Hospital Universitari,Sabadell,BARCELONA,CATALUÑA,No iniciado,,,,Parc Taulí (Sabadell)
 2026-12-01,2025-521124-29-00,Parc Tauli Hospital Universitari,Sabadell,BARCELONA,CATALUÑA,Activo,,09/04/2026,,Parc Taulí (Sabadell)
@@ -2340,10 +2338,10 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-521188-11-00,CAP La Mina,Barcelona,BARCELONA,CATALUÑA,Activo,,09/12/2025,,"Primary care (CAP, EAP)"
 2026-12-01,2025-521188-11-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,18/11/2025,,Vall d'Hebron
 2026-12-01,2025-521196-32-00,Hospital Sant Joan De Deu Barcelona,Esplugues De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Sant Joan de Déu
+2026-12-01,2025-521209-42-00,Consorci Sanitari Integral,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,"Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)"
 2026-12-01,2025-521209-42-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,Germans Trias i Pujol
 2026-12-01,2025-521209-42-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Sant Pau
 2026-12-01,2025-521209-42-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital del Mar
-2026-12-01,2025-521209-42-00,Consorci Sanitari Integral,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,Other: Consorci Sanitari Integral
 2026-12-01,2025-521209-42-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2025-521230-29-00,Althaia Xarxa Assistencial Universitaria De Manresa Fundacio Privada,Manresa,BARCELONA,CATALUÑA,Activo,,01/10/2026,,Althaia (Manresa)
 2026-12-01,2025-521230-29-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,Germans Trias i Pujol
@@ -2365,7 +2363,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-521260-35-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,Germans Trias i Pujol
 2026-12-01,2025-521260-35-00,Fundacio Institut De Recerca De L&amp;#39;Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Sant Pau
 2026-12-01,2025-521260-35-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
-2026-12-01,2025-521268-37-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,20/10/2025,,Other: Pectus Respiratory Health S.L.
+2026-12-01,2025-521268-37-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,20/10/2025,,Pectus Respiratory Health
 2026-12-01,2025-521277-14-00,Bellvitge University Hospital,L'Hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,16/03/2026,,Hospital de Bellvitge
 2026-12-01,2025-521277-14-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,Activo,,24/10/2025,,Hospital del Mar
 2026-12-01,2025-521281-97-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,13/02/2026,,Hospital de Sant Pau
@@ -2431,7 +2429,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-521558-40-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,24/02/2026,,Hospital Clínic
 2026-12-01,2025-521558-40-00,Bellvitge University Hospital,L'Hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,31/03/2026,,Hospital de Bellvitge
 2026-12-01,2025-521558-40-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,27/02/2026,,Vall d'Hebron
-2026-12-01,2025-521562-95-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,08/04/2026,,Other: Micancer Center S.L.P.
+2026-12-01,2025-521562-95-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,08/04/2026,,Clínica Mi Tres Torres
 2026-12-01,2025-521562-95-00,Parc Tauli Hospital Universitari,Sabadell,BARCELONA,CATALUÑA,Activo,,16/02/2026,,Parc Taulí (Sabadell)
 2026-12-01,2025-521572-56-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Sant Pau
 2026-12-01,2025-521587-35-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
@@ -2470,7 +2468,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-521707-48-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,09/07/2026,,Vall d'Hebron
 2026-12-01,2025-521709-42-00,Consorci Sanitari De Terrassa,Terrassa,BARCELONA,CATALUÑA,Activo,,14/07/2026,,Hospital de Terrassa (CST)
 2026-12-01,2025-521709-42-00,Consorci Hospitalari De Vic,Vic,BARCELONA,CATALUÑA,Activo,,25/06/2026,,Hospital de Vic
-2026-12-01,2025-521709-42-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Pectus Respiratory Health S.L.
+2026-12-01,2025-521709-42-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Pectus Respiratory Health
 2026-12-01,2025-521712-19-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,17/07/2026,,Hospital de Sant Pau
 2026-12-01,2025-521712-19-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,31/08/2026,,Vall d'Hebron
 2026-12-01,2025-521729-33-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,16/03/2026,,Vall d'Hebron
@@ -2478,7 +2476,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-521736-10-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,12/08/2026,,Hospital de Sant Pau
 2026-12-01,2025-521736-10-00,Consorci Sanitari De Terrassa,Terrassa,BARCELONA,CATALUÑA,Activo,,14/07/2026,,Hospital de Terrassa (CST)
 2026-12-01,2025-521736-10-00,Consorci Hospitalari De Vic,Vic,BARCELONA,CATALUÑA,Activo,,25/06/2026,,Hospital de Vic
-2026-12-01,2025-521736-10-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,03/09/2026,,Other: Pectus Respiratory Health S.L.
+2026-12-01,2025-521736-10-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,03/09/2026,,Pectus Respiratory Health
 2026-12-01,2025-521737-91-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,25/11/2025,,Hospital Clínic
 2026-12-01,2025-521737-91-00,Hospital Quironsalud Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Quirónsalud Barcelona
 2026-12-01,2025-521737-91-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,02/02/2026,,Vall d'Hebron
@@ -2528,7 +2526,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-521872-69-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,18/12/2025,,Vall d'Hebron
 2026-12-01,2025-521873-15-00,Bellvitge University Hospital,L'Hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Bellvitge
 2026-12-01,2025-521873-15-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
-2026-12-01,2025-521877-14-00,Fundacio Institut Guttmann,Badalona,BARCELONA,CATALUÑA,Activo,,11/03/2026,,Other: Fundacio Institut Guttmann
+2026-12-01,2025-521877-14-00,Fundacio Institut Guttmann,Badalona,BARCELONA,CATALUÑA,Activo,,11/03/2026,,Institut Guttmann
 2026-12-01,2025-521880-10-00,Institut Catala D&acute;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,07/04/2026,,ICO L'Hospitalet
 2026-12-01,2025-521884-12-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital del Mar
 2026-12-01,2025-521884-12-00,Instituto Oncologico Dr. Rosell S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Instituto Oncológico Dr Rosell
@@ -2549,7 +2547,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-521919-39-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Sant Pau
 2026-12-01,2025-521919-39-00,Parc Tauli Hospital Universitari,Sabadell,BARCELONA,CATALUÑA,No iniciado,,,,Parc Taulí (Sabadell)
 2026-12-01,2025-521919-39-00,Hospital Universitari Dexeus Grupo Quironsalud,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Quirónsalud Dexeus
-2026-12-01,2025-521933-10-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,14/04/2026,,Other: Micancer Center S.L.P.
+2026-12-01,2025-521933-10-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,14/04/2026,,Clínica Mi Tres Torres
 2026-12-01,2025-521933-10-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,04/12/2025,,Vall d'Hebron
 2026-12-01,2025-521975-30-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,23/01/2026,,Germans Trias i Pujol
 2026-12-01,2025-521975-30-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,29/08/2025,,Hospital Clínic
@@ -2559,7 +2557,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-522000-24-00,Hospital Sant Joan De Deu Barcelona,Esplugues De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Sant Joan de Déu
 2026-12-01,2025-522004-24-00,Hospital Universitari General De Catalunya,Sant Cugat Del Valles,BARCELONA,CATALUÑA,Activo,,22/01/2026,,Hospital General de Catalunya
 2026-12-01,2025-522004-24-00,Hospital Quironsalud Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,02/02/2026,,Hospital Quirónsalud Barcelona
-2026-12-01,2025-522004-24-00,Hospital Universitari Sagrat Cor,Barcelona,BARCELONA,CATALUÑA,Activo,,08/01/2026,,Other: Hospital Universitari Sagrat Cor
+2026-12-01,2025-522004-24-00,Hospital Universitari Sagrat Cor,Barcelona,BARCELONA,CATALUÑA,Activo,,08/01/2026,,Hospital Sagrat Cor
 2026-12-01,2025-522004-24-00,Hospital Universitari Dexeus Grupo Quironsalud,Barcelona,BARCELONA,CATALUÑA,Activo,,27/01/2026,,Quirónsalud Dexeus
 2026-12-01,2025-522007-18-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,11/06/2026,,Germans Trias i Pujol
 2026-12-01,2025-522007-18-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,01/06/2026,,Hospital Clínic
@@ -2654,8 +2652,8 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-522383-33-00,Bellvitge University Hospital,L'Hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,15/06/2026,,Hospital de Bellvitge
 2026-12-01,2025-522393-37-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
 2026-12-01,2025-522393-37-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
+2026-12-01,2025-522395-92-00,Consorci Sanitari Integral,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,10/07/2026,,"Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)"
 2026-12-01,2025-522395-92-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,12/06/2026,,Hospital Clínic
-2026-12-01,2025-522395-92-00,Consorci Sanitari Integral,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,10/07/2026,,Other: Consorci Sanitari Integral
 2026-12-01,2025-522395-92-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,24/06/2026,,Vall d'Hebron
 2026-12-01,2025-522397-36-00,Fundacio Hospital Universitari Vall DHebron Institut De Recerca,Barcelona,BARCELONA,CATALUÑA,Activo,,22/01/2026,,Vall d'Hebron
 2026-12-01,2025-522398-12-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,20/03/2026,,Vall d'Hebron
@@ -2683,7 +2681,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-522519-40-00,Bellvitge University Hospital,L'Hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Bellvitge
 2026-12-01,2025-522519-40-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,23/03/2026,,Vall d'Hebron
 2026-12-01,2025-522525-34-00,Hospital Universitari General De Catalunya,Sant Cugat Del Valles,BARCELONA,CATALUÑA,No iniciado,,,,Hospital General de Catalunya
-2026-12-01,2025-522525-34-00,Hospital Quironsalud Del Valles,Sabadell,BARCELONA,CATALUÑA,No iniciado,,,,Other: Hospital Quironsalud Del Valles
+2026-12-01,2025-522525-34-00,Hospital Quironsalud Del Valles,Sabadell,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Quirónsalud del Vallès (Sabadell)
 2026-12-01,2025-522525-34-00,Hospital Universitari Dexeus Grupo Quironsalud,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Quirónsalud Dexeus
 2026-12-01,2025-522542-40-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,22/06/2026,,Germans Trias i Pujol
 2026-12-01,2025-522542-40-00,Bellvitge University Hospital,L'Hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,30/09/2026,,Hospital de Bellvitge
@@ -2745,10 +2743,10 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-522791-92-00,Hospital Universitari Dexeus Grupo Quironsalud,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Quirónsalud Dexeus
 2026-12-01,2025-522791-92-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2025-522805-39-00,Fundacio Hospital Universitari Vall DHebron Institut De Recerca,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
+2026-12-01,2025-522818-23-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Clínica Mi Tres Torres
 2026-12-01,2025-522818-23-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,14/07/2026,,Hospital Clínic
 2026-12-01,2025-522818-23-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Sant Pau
 2026-12-01,2025-522818-23-00,Institut Catala D&amp;#39;oncologia,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,ICO Badalona
-2026-12-01,2025-522818-23-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Micancer Center S.L.P.
 2026-12-01,2025-522818-23-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,08/09/2026,,Vall d'Hebron
 2026-12-01,2025-522835-32-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,29/05/2026,,Hospital Clínic
 2026-12-01,2025-522835-32-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,Activo,,02/06/2026,,Hospital del Mar
@@ -2773,7 +2771,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-522892-27-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,Activo,,27/02/2026,,Hospital del Mar
 2026-12-01,2025-522892-27-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,29/04/2026,,Vall d'Hebron
 2026-12-01,2025-522896-27-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,Germans Trias i Pujol
-2026-12-01,2025-522896-27-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,06/07/2026,,Other: Pectus Respiratory Health S.L.
+2026-12-01,2025-522896-27-00,Pectus Respiratory Health S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,06/07/2026,,Pectus Respiratory Health
 2026-12-01,2025-522896-27-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2025-522913-45-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,18/06/2026,,Vall d'Hebron
 2026-12-01,2025-522914-22-00,Institut Catala D&#39;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,06/10/2026,,ICO L'Hospitalet
@@ -2845,7 +2843,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-523230-77-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
 2026-12-01,2025-523231-19-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
 2026-12-01,2025-523232-39-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
-2026-12-01,2025-523234-66-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,30/04/2026,,Other: Micancer Center S.L.P.
+2026-12-01,2025-523234-66-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,30/04/2026,,Clínica Mi Tres Torres
 2026-12-01,2025-523234-66-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,17/04/2026,,Vall d'Hebron
 2026-12-01,2025-523259-72-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,Germans Trias i Pujol
 2026-12-01,2025-523259-72-00,Hospital General De Granollers,Granollers,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Granollers
@@ -2885,7 +2883,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-523431-19-00,Parc Tauli Hospital Universitari,Sabadell,BARCELONA,CATALUÑA,Activo,,31/08/2026,,Parc Taulí (Sabadell)
 2026-12-01,2025-523432-39-01,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,01/10/2026,,Vall d'Hebron
 2026-12-01,2025-523443-35-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,09/06/2026,,Germans Trias i Pujol
-2026-12-01,2025-523443-35-00,Instituto De Microcirugia Ocular Dos S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,01/06/2026,,Other: Instituto De Microcirugia Ocular Dos S.L.
+2026-12-01,2025-523443-35-00,Instituto De Microcirugia Ocular Dos S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,01/06/2026,,IMO (Instituto de Microcirugía Ocular)
 2026-12-01,2025-523447-35-02,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,14/10/2026,,Germans Trias i Pujol
 2026-12-01,2025-523461-17-01,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,11/06/2026,,Hospital de Sant Pau
 2026-12-01,2025-523461-17-01,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,Activo,,29/05/2026,,Hospital del Mar
@@ -2941,13 +2939,13 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-523670-17-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,21/10/2026,,Hospital Clínic
 2026-12-01,2025-523670-17-00,Parc Tauli Hospital Universitari,Sabadell,BARCELONA,CATALUÑA,No iniciado,,,,Parc Taulí (Sabadell)
 2026-12-01,2025-523670-17-00,Fundacio Hospital Universitari Vall DHebron Institut De Recerca,Barcelona,BARCELONA,CATALUÑA,Activo,,17/08/2026,,Vall d'Hebron
+2026-12-01,2025-523674-16-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Clínica Mi Tres Torres
 2026-12-01,2025-523674-16-00,Hospital Quironsalud Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,08/09/2026,,Hospital Quirónsalud Barcelona
 2026-12-01,2025-523674-16-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,20/10/2026,,Hospital de Sant Pau
-2026-12-01,2025-523674-16-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Micancer Center S.L.P.
 2026-12-01,2025-523674-16-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,18/09/2026,,Vall d'Hebron
+2026-12-01,2025-523675-39-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Clínica Mi Tres Torres
 2026-12-01,2025-523675-39-00,Hospital Quironsalud Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,08/09/2026,,Hospital Quirónsalud Barcelona
 2026-12-01,2025-523675-39-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,29/09/2026,,Hospital de Sant Pau
-2026-12-01,2025-523675-39-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Micancer Center S.L.P.
 2026-12-01,2025-523675-39-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,18/09/2026,,Vall d'Hebron
 2026-12-01,2025-523684-38-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,02/10/2026,,Hospital Clínic
 2026-12-01,2025-523684-38-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,Activo,,26/11/2026,,Hospital del Mar
@@ -2960,9 +2958,9 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-523704-77-00,Hospital Universitari General De Catalunya,Sant Cugat Del Valles,BARCELONA,CATALUÑA,Activo,,16/09/2026,,Hospital General de Catalunya
 2026-12-01,2025-523709-13-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Sant Pau
 2026-12-01,2025-523709-13-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital del Mar
+2026-12-01,2025-523717-29-00,Consorci Sanitari Integral,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,13/10/2026,,"Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)"
 2026-12-01,2025-523717-29-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,26/05/2026,,Germans Trias i Pujol
 2026-12-01,2025-523717-29-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,08/05/2026,,Hospital de Sant Pau
-2026-12-01,2025-523717-29-00,Consorci Sanitari Integral,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,13/10/2026,,Other: Consorci Sanitari Integral
 2026-12-01,2025-523717-29-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,18/05/2026,,Vall d'Hebron
 2026-12-01,2025-523724-47-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
 2026-12-01,2025-523724-47-00,Institut Catala D&amp;#39;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,ICO L'Hospitalet
@@ -2972,10 +2970,10 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-523738-21-00,Parc Tauli Hospital Universitari,Sabadell,BARCELONA,CATALUÑA,Activo,,25/09/2026,,Parc Taulí (Sabadell)
 2026-12-01,2025-523739-20-00,Bellvitge University Hospital,L'Hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,29/06/2026,,Hospital de Bellvitge
 2026-12-01,2025-523742-27-00,Althaia Xarxa Assistencial Universitaria De Manresa Fundacio Privada,Manresa,BARCELONA,CATALUÑA,Activo,,06/04/2026,,Althaia (Manresa)
+2026-12-01,2025-523742-27-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Clínica Mi Tres Torres
 2026-12-01,2025-523742-27-00,Hospital Hm Nou Delfos,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,HM Delfos
 2026-12-01,2025-523742-27-00,Institut Catala D&amp;#39;oncologia,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,ICO Badalona
 2026-12-01,2025-523742-27-00,Instituto Oncologico Dr. Rosell S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Instituto Oncológico Dr Rosell
-2026-12-01,2025-523742-27-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Micancer Center S.L.P.
 2026-12-01,2025-523742-27-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2025-523748-11-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,08/05/2026,,Hospital Clínic
 2026-12-01,2025-523756-31-00,Hospital Hm Nou Delfos,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,HM Delfos
@@ -2996,8 +2994,8 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-523819-11-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,05/08/2026,,Hospital Clínic
 2026-12-01,2025-523819-11-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,30/09/2026,,Vall d'Hebron
 2026-12-01,2025-523821-17-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
+2026-12-01,2025-523823-23-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,04/08/2026,,Clínica Mi Tres Torres
 2026-12-01,2025-523823-23-00,Hospital Quironsalud Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,30/07/2026,,Hospital Quirónsalud Barcelona
-2026-12-01,2025-523823-23-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,Activo,,04/08/2026,,Other: Micancer Center S.L.P.
 2026-12-01,2025-523845-90-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,06/10/2026,,Hospital Clínic
 2026-12-01,2025-523864-19-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
 2026-12-01,2025-523864-19-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,Activo,,27/05/2026,,Hospital del Mar
@@ -3071,8 +3069,8 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-524202-15-00,Institut Catala D&amp;#39;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,ICO L'Hospitalet
 2026-12-01,2025-524202-15-00,Parc Tauli Hospital Universitari,Sabadell,BARCELONA,CATALUÑA,No iniciado,,,,Parc Taulí (Sabadell)
 2026-12-01,2025-524202-15-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
+2026-12-01,2025-524209-34-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Clínica Mi Tres Torres
 2026-12-01,2025-524209-34-00,Hospital Universitari General De Catalunya,Sant Cugat Del Valles,BARCELONA,CATALUÑA,No iniciado,,,,Hospital General de Catalunya
-2026-12-01,2025-524209-34-00,Micancer Center S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Micancer Center S.L.P.
 2026-12-01,2025-524241-27-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Sant Pau
 2026-12-01,2025-524255-32-00,ICO L'HOSPITALET HOSPITAL DURAN I REYNALS,Barcelona,BARCELONA,CATALUÑA,Activo,,18/11/2026,,ICO L'Hospitalet
 2026-12-01,2025-524263-21-01,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,Germans Trias i Pujol
@@ -3140,7 +3138,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-524542-10-00,Institut Catala D&amp;#39;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,18/09/2026,,ICO L'Hospitalet
 2026-12-01,2025-524542-10-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,21/05/2026,,Vall d'Hebron
 2026-12-01,2025-524575-22-00,Centro De Oftalmologia Barraquer S.A.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Barraquer
-2026-12-01,2025-524575-22-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Institut Catala De Retina S.L.
+2026-12-01,2025-524575-22-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Institut Català de Retina
 2026-12-01,2025-524575-22-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2025-524576-28-00,Hospital Sant Joan De Deu Barcelona,Esplugues De Llobregat,BARCELONA,CATALUÑA,Activo,,02/11/2026,,Hospital Sant Joan de Déu
 2026-12-01,2025-524581-14-00,Barcelonabeta Brain Research Center,Barcelona,BARCELONA,CATALUÑA,Activo,,20/10/2026,,BarcelonaBeta Brain Research Center
@@ -3195,7 +3193,7 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-524717-86-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,25/09/2026,,Vall d'Hebron
 2026-12-01,2025-524748-37-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,16/11/2026,,Hospital Clínic
 2026-12-01,2025-524748-37-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital de Sant Pau
-2026-12-01,2025-524748-37-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,25/11/2026,,Other: Institut Catala De Retina S.L.
+2026-12-01,2025-524748-37-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,25/11/2026,,Institut Català de Retina
 2026-12-01,2025-524786-25-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2025-524793-42-00,Hospital De La Santa Creu I Sant Pau,Barcelona,BARCELONA,CATALUÑA,Activo,,27/10/2026,,Hospital de Sant Pau
 2026-12-01,2025-524794-16-00,Hospital Germans Trias I Pujol,Badalona,BARCELONA,CATALUÑA,Activo,,09/11/2026,,Germans Trias i Pujol
@@ -3212,8 +3210,8 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-524857-15-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,04/06/2026,,Vall d'Hebron
 2026-12-01,2025-524858-34-00,Hospital Quironsalud Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Quirónsalud Barcelona
 2026-12-01,2025-524858-34-00,Hospital Del Mar,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital del Mar
-2026-12-01,2025-524894-17-00,Instituto De Microcirugia Ocular Dos S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Instituto De Microcirugia Ocular Dos S.L.
-2026-12-01,2025-524894-17-00,Valles Ophthalmology Research S.L.,Sant Cugat Del Valles,BARCELONA,CATALUÑA,No iniciado,,,,Other: Valles Ophthalmology Research S.L.
+2026-12-01,2025-524894-17-00,Instituto De Microcirugia Ocular Dos S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,IMO (Instituto de Microcirugía Ocular)
+2026-12-01,2025-524894-17-00,Valles Ophthalmology Research S.L.,Sant Cugat Del Valles,BARCELONA,CATALUÑA,No iniciado,,,,Vallès Ophthalmology Research
 2026-12-01,2025-524896-22-00,IVI Barcelona S.L.,Barcelona,BARCELONA,CATALUÑA,Activo,,08/05/2026,,Other: IVI Barcelona S.L.
 2026-12-01,2025-524915-36-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
 2026-12-01,2025-524915-36-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
@@ -3236,9 +3234,9 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2025-525016-41-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,Activo,,06/11/2026,,Hospital Clínic
 2026-12-01,2025-525016-41-00,Bellvitge University Hospital,L'Hospitalet De Llobregat,BARCELONA,CATALUÑA,Activo,,12/11/2026,,Hospital de Bellvitge
 2026-12-01,2025-525016-41-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,06/11/2026,,Vall d'Hebron
+2026-12-01,2025-525026-35-00,Pratia Mcc Clinic Spain S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Clínica Mi Tres Torres
 2026-12-01,2025-525026-35-00,Hospital Quironsalud Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Quirónsalud Barcelona
 2026-12-01,2025-525026-35-00,Institut Catala D&amp;#39;oncologia,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,ICO Badalona
-2026-12-01,2025-525026-35-00,Pratia Mcc Clinic Spain S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Pratia Mcc Clinic Spain S.L.
 2026-12-01,2025-525026-35-00,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Vall d'Hebron
 2026-12-01,2025-525030-57-00,Institut Catala D&amp;#39;oncologia,L'hospitalet De Llobregat,BARCELONA,CATALUÑA,No iniciado,,,,ICO L'Hospitalet
 2026-12-01,2025-525036-34-00,Hospital Hm Nou Delfos,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,HM Delfos
@@ -3404,8 +3402,8 @@ snapshot_date,IDENTIFICADOR,NOMBRE CENTRO,LOCALIDAD CENTRO,PROVINCIA,COMUNIDAD A
 2026-12-01,2026-526682-14-00,Projectes Sanitaris I Socials S.A.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Projectes Sanitaris I Socials S.A.
 2026-12-01,2026-526682-14-00,Equip D&amp;#39;Atencio Primaria Barcelona Sardenya S.L.P.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,"Primary care (CAP, EAP)"
 2026-12-01,2026-526787-20-00,Hospital Clinic De Barcelona,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Hospital Clínic
-2026-12-01,2026-526787-20-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Other: Institut Catala De Retina S.L.
-2026-12-01,2026-526787-20-00,Valles Ophthalmology Research S.L.,Sant Cugat Del Valles,BARCELONA,CATALUÑA,No iniciado,,,,Other: Valles Ophthalmology Research S.L.
+2026-12-01,2026-526787-20-00,Institut Catala De Retina S.L.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Institut Català de Retina
+2026-12-01,2026-526787-20-00,Valles Ophthalmology Research S.L.,Sant Cugat Del Valles,BARCELONA,CATALUÑA,No iniciado,,,,Vallès Ophthalmology Research
 2026-12-01,2026-526790-42-01,Centro De Oftalmologia Barraquer S.A.,Barcelona,BARCELONA,CATALUÑA,No iniciado,,,,Barraquer
 2026-12-01,2026-526790-42-01,Hospital Universitari Vall D Hebron,Barcelona,BARCELONA,CATALUÑA,Activo,,25/11/2026,,Vall d'Hebron
 2026-12-01,2026-526803-31-00,Institut catl&aacute; d'oncologia-Badalona,Badalona,BARCELONA,CATALUÑA,No iniciado,,,,ICO Badalona

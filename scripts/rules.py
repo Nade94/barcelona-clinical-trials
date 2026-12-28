@@ -5,6 +5,7 @@ copied from them unchanged. The pipeline (silver) and the notebooks both use
 this file, so a rule is changed once and the change shows up everywhere.
 
 Sites:    barcelona_only, add_hospital, one_status_per_hospital
+Trials:   add_spain_status (from the EU register, decided 25 Dec, not in the notebooks)
 Sponsors: countries_to_english, add_sponsor, sponsor_types
 Shared:   normalise
 """
@@ -49,7 +50,8 @@ HOSPITAL_RULES = [
     # ICO before Germans Trias: some ICO names also say "Germans Trias"
     (r"oncolog.*(catal|catl|\bico\b)|(catal|catl)\w* .*oncolog|duran i reynals", "ICO"),
     (r"trias",                          "Germans Trias i Pujol"),
-    (r"\bclinic (i provincial )?(de )?barcelona|august pi i sunyer", "Hospital Clínic"),
+    (r"\bclinic (i provincial )?(de )?barcelona|august pi i sunyer|hospital clinic (of|and university of) barcelona",
+                                        "Hospital Clínic"),
     (r"sant pau",                       "Hospital de Sant Pau"),
     (r"hospital del mar\b|salut mar\b|mar parc de salut|municipal institute of medical", "Hospital del Mar"),
     (r"bellvitge",                      "Hospital de Bellvitge"),
@@ -65,7 +67,9 @@ HOSPITAL_RULES = [
     (r"delfos",                         "HM Delfos"),
     (r"general de catalunya",           "Hospital General de Catalunya"),
     (r"puigvert",                       "Fundació Puigvert"),
-    (r"broggi",                         "Hospital Moisès Broggi (Sant Joan Despí)"),
+    # One organisation, three hospitals: most of its trials don't say which one (decision 28 Dec)
+    (r"consorci sanitari integral|broggi|general de l hospitalet|dos de maig",
+                                        "Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)"),
     (r"general de granollers",          "Hospital de Granollers"),
     (r"maresme|hospital de mataro",     "Hospital de Mataró (Maresme)"),
     (r"hospitalari de vic",             "Hospital de Vic"),
@@ -77,6 +81,16 @@ HOSPITAL_RULES = [
     (r"hestia palau",                   "Hestia Palau"),
     (r"rosell",                         "Instituto Oncológico Dr Rosell"),
     (r"juanola",                        "Clínica Respira Dr Juanola"),
+    # Added 28 Dec: every place with 3 or more trials waiting or running
+    # Micancer is UOMi, the cancer unit of Clínica Mi Tres Torres; Pratia runs its trial unit there
+    (r"micancer|pratia mcc|clinica (mi )?tres torres", "Clínica Mi Tres Torres"),
+    (r"pectus",                         "Pectus Respiratory Health"),
+    (r"catala de retina",               "Institut Català de Retina"),
+    (r"microcirugia ocular",            "IMO (Instituto de Microcirugía Ocular)"),
+    (r"quironsalud del valles",         "Hospital Quirónsalud del Vallès (Sabadell)"),
+    (r"guttmann",                       "Institut Guttmann"),
+    (r"sagrat cor",                     "Hospital Sagrat Cor"),
+    (r"valles ophthalmology",           "Vallès Ophthalmology Research"),
     (r"^cap |\bcap$|^eap |^eba |assir|atencio primaria|assistencia primaria", "Primary care (CAP, EAP)"),
 ]
 
@@ -118,6 +132,44 @@ def one_status_per_hospital(sites):
                  .sort_values("rank", kind="stable")                    # best status first
                  .drop_duplicates(subset=["IDENTIFICADOR", "hospital"])  # keep that one
                  .drop(columns="rank"))
+
+
+# ---------------------------------------------------------------- trials
+
+# Rule 6. REec says where a trial runs; the EU register (CTIS) says its status in Spain.
+# CTIS code for Spain -> our group. The meanings are in the comments.
+SPAIN_STATUS = {
+    "2": "waiting",      # approved, recruitment not started
+    "3": "running",      # started, recruitment not reported as open
+    "4": "running",      # recruiting
+    "5": "running",      # recruitment ended, the trial goes on
+    "6": "left out",     # halted
+    "7": "left out",     # suspended
+    "8": "left out",     # ended
+    "9": "left out",     # probably an expired approval
+}
+CANT_TELL = "can't tell"     # not in the EU list, or a code we don't know: saved, not on the map
+
+
+def short_phase(text):
+    """'Phase I and Phase II (Integrated)- Other' -> 'Phase I/II'."""
+    return "Phase " + "/".join(re.findall(r"phase (IV|I{1,3})\b", str(text), flags=re.IGNORECASE))
+
+
+def add_spain_status(trials, eu):
+    """Rule 6. Add to each REec trial: eu_code, approved (date in Spain, YYYY-MM-DD), phase and status.
+    A left join: a trial that is not in the EU list stays, with the status "can't tell"."""
+    eu = pd.DataFrame({
+        "IDENTIFICADOR": eu["ctNumber"],
+        "eu_code": eu["trialCountries"].str.extract(r"Spain:(\d+)", expand=False),
+        "approved": pd.to_datetime(eu["decisionDate"].str.extract(r"ES: ?(\d{2}/\d{2}/\d{4})", expand=False),
+                                   format="%d/%m/%Y").dt.strftime("%Y-%m-%d"),
+        "phase": eu["trialPhase"].map(short_phase, na_action="ignore"),
+    })
+    # validate: stops the run if a trial number is repeated in either table
+    merged = trials.merge(eu, on="IDENTIFICADOR", how="left", validate="one_to_one")
+    merged["status"] = merged["eu_code"].map(SPAIN_STATUS).fillna(CANT_TELL)
+    return merged
 
 
 # ---------------------------------------------------------------- sponsors

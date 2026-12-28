@@ -1,326 +1,361 @@
 {
  "snapshot_date": "2026-12-28",
+ "eu_list_date": "2026-12-28",
  "base": {
-  "trials_in_barcelona": 1547,
-  "open_trials": 1502,
-  "trial_hospital_pairs": 3420,
-  "pairs_without_a_matched_hospital": 98,
-  "hospitals": 35,
-  "hospitals_on_map": 33
+  "trials_in_barcelona": 1929,
+  "by_status_in_spain": {
+   "running": 1378,
+   "waiting": 311,
+   "left out": 171,
+   "can't tell": 69
+  },
+  "waiting": 307,
+  "running": 1362,
+  "hospitals": 43,
+  "hospitals_on_map": 41
  },
  "hospitals": [
   {
    "hospital": "Vall d'Hebron",
-   "active": 599,
-   "not_started": 305,
-   "finished": 35,
-   "total": 939,
+   "waiting": 151,
+   "running": 838,
+   "total": 989,
    "lat": 41.42803,
    "lon": 2.14069
   },
   {
    "hospital": "Hospital Clínic",
-   "active": 299,
-   "not_started": 163,
-   "finished": 19,
-   "total": 481,
+   "waiting": 86,
+   "running": 429,
+   "total": 515,
    "lat": 41.38945,
    "lon": 2.15228
   },
   {
    "hospital": "Hospital de Sant Pau",
-   "active": 160,
-   "not_started": 125,
-   "finished": 15,
-   "total": 300,
+   "waiting": 53,
+   "running": 262,
+   "total": 315,
    "lat": 41.41398,
    "lon": 2.17555
   },
   {
    "hospital": "ICO L'Hospitalet",
-   "active": 153,
-   "not_started": 102,
-   "finished": 6,
-   "total": 261,
+   "waiting": 38,
+   "running": 231,
+   "total": 269,
    "lat": 41.34528,
    "lon": 2.1113
   },
   {
    "hospital": "Hospital del Mar",
-   "active": 125,
-   "not_started": 80,
-   "finished": 7,
+   "waiting": 36,
+   "running": 176,
    "total": 212,
    "lat": 41.38371,
    "lon": 2.19396
   },
   {
    "hospital": "Germans Trias i Pujol",
-   "active": 87,
-   "not_started": 72,
-   "finished": 6,
-   "total": 165,
+   "waiting": 21,
+   "running": 145,
+   "total": 166,
    "lat": 41.48121,
    "lon": 2.23765
   },
   {
    "hospital": "Hospital Sant Joan de Déu",
-   "active": 76,
-   "not_started": 71,
-   "finished": 5,
-   "total": 152,
+   "waiting": 25,
+   "running": 138,
+   "total": 163,
    "lat": 41.38438,
    "lon": 2.10194
   },
   {
    "hospital": "ICO Badalona",
-   "active": 82,
-   "not_started": 60,
-   "finished": 1,
-   "total": 143,
+   "waiting": 22,
+   "running": 132,
+   "total": 154,
    "lat": 41.48121,
    "lon": 2.23765
   },
   {
    "hospital": "Hospital de Bellvitge",
-   "active": 70,
-   "not_started": 52,
-   "finished": 6,
-   "total": 128,
+   "waiting": 39,
+   "running": 110,
+   "total": 149,
    "lat": 41.34536,
    "lon": 2.10479
   },
   {
    "hospital": "Parc Taulí (Sabadell)",
-   "active": 52,
-   "not_started": 58,
-   "finished": 4,
-   "total": 114,
+   "waiting": 24,
+   "running": 99,
+   "total": 123,
    "lat": 41.55672,
    "lon": 2.1094
   },
   {
    "hospital": "HM Delfos",
-   "active": 35,
-   "not_started": 28,
-   "finished": 2,
-   "total": 65,
+   "waiting": 8,
+   "running": 60,
+   "total": 68,
    "lat": 41.41338,
    "lon": 2.14288
   },
   {
    "hospital": "Hospital Quirónsalud Barcelona",
-   "active": 38,
-   "not_started": 22,
-   "finished": 3,
-   "total": 63,
+   "waiting": 10,
+   "running": 56,
+   "total": 66,
    "lat": 41.41583,
    "lon": 2.13845
   },
   {
    "hospital": "Quirónsalud Dexeus",
-   "active": 26,
-   "not_started": 26,
-   "finished": 2,
-   "total": 54,
+   "waiting": 7,
+   "running": 46,
+   "total": 53,
    "lat": 41.38482,
    "lon": 2.12577
   },
   {
-   "hospital": "Hospital General de Catalunya",
-   "active": 17,
-   "not_started": 13,
-   "finished": 2,
-   "total": 32,
-   "lat": 41.47492,
-   "lon": 2.04464
-  },
-  {
    "hospital": "Mútua Terrassa",
-   "active": 17,
-   "not_started": 13,
-   "finished": 1,
-   "total": 31,
+   "waiting": 7,
+   "running": 26,
+   "total": 33,
    "lat": 41.5636,
    "lon": 2.0118
   },
   {
-   "hospital": "Althaia (Manresa)",
-   "active": 15,
-   "not_started": 4,
-   "finished": 2,
-   "total": 21,
-   "lat": 41.73486,
-   "lon": 1.82505
+   "hospital": "Hospital General de Catalunya",
+   "waiting": 4,
+   "running": 26,
+   "total": 30,
+   "lat": 41.47492,
+   "lon": 2.04464
+  },
+  {
+   "hospital": "Clínica Mi Tres Torres",
+   "waiting": 6,
+   "running": 23,
+   "total": 29,
+   "lat": 41.3993,
+   "lon": 2.129
   },
   {
    "hospital": "Fundació Puigvert",
-   "active": 9,
-   "not_started": 9,
-   "finished": 2,
-   "total": 20,
+   "waiting": 6,
+   "running": 16,
+   "total": 22,
    "lat": 41.4129,
    "lon": 2.17218
   },
   {
+   "hospital": "Althaia (Manresa)",
+   "waiting": 2,
+   "running": 18,
+   "total": 20,
+   "lat": 41.73486,
+   "lon": 1.82505
+  },
+  {
    "hospital": "Primary care (CAP, EAP)",
-   "active": 8,
-   "not_started": 11,
-   "finished": 0,
+   "waiting": 3,
+   "running": 16,
    "total": 19,
    "lat": null,
    "lon": null
   },
   {
+   "hospital": "Pectus Respiratory Health",
+   "waiting": 7,
+   "running": 9,
+   "total": 16,
+   "lat": 41.39933,
+   "lon": 2.12874
+  },
+  {
+   "hospital": "Consorci Sanitari Integral (Broggi, L'Hospitalet, Dos de Maig)",
+   "waiting": 6,
+   "running": 10,
+   "total": 16,
+   "lat": 41.37417,
+   "lon": 2.10694
+  },
+  {
    "hospital": "Hospital de Terrassa (CST)",
-   "active": 9,
-   "not_started": 6,
-   "finished": 0,
-   "total": 15,
+   "waiting": 3,
+   "running": 13,
+   "total": 16,
    "lat": 41.55673,
    "lon": 2.05267
   },
   {
-   "hospital": "Centro Médico Teknon",
-   "active": 11,
-   "not_started": 1,
-   "finished": 2,
+   "hospital": "Hospital de Granollers",
+   "waiting": 5,
+   "running": 9,
    "total": 14,
+   "lat": 41.61365,
+   "lon": 2.29552
+  },
+  {
+   "hospital": "Centro Médico Teknon",
+   "waiting": 3,
+   "running": 9,
+   "total": 12,
    "lat": 41.40641,
    "lon": 2.12787
   },
   {
-   "hospital": "Fundació ACE",
-   "active": 7,
-   "not_started": 5,
-   "finished": 1,
-   "total": 13,
-   "lat": 41.38603,
-   "lon": 2.13505
+   "hospital": "Barraquer",
+   "waiting": 1,
+   "running": 10,
+   "total": 11,
+   "lat": 41.39701,
+   "lon": 2.14611
   },
   {
    "hospital": "Hospital de Mataró (Maresme)",
-   "active": 3,
-   "not_started": 6,
-   "finished": 1,
+   "waiting": 1,
+   "running": 9,
    "total": 10,
    "lat": 41.55575,
    "lon": 2.43037
   },
   {
-   "hospital": "Barraquer",
-   "active": 7,
-   "not_started": 3,
-   "finished": 0,
+   "hospital": "Institut Català de Retina",
+   "waiting": 1,
+   "running": 9,
    "total": 10,
-   "lat": 41.39701,
-   "lon": 2.14611
+   "lat": 41.40211,
+   "lon": 2.13157
   },
   {
-   "hospital": "Hospital de Granollers",
-   "active": 7,
-   "not_started": 2,
-   "finished": 1,
-   "total": 10,
-   "lat": 41.61365,
-   "lon": 2.29552
+   "hospital": "Fundació ACE",
+   "waiting": 0,
+   "running": 8,
+   "total": 8,
+   "lat": 41.38603,
+   "lon": 2.13505
+  },
+  {
+   "hospital": "Hospital de Vic",
+   "waiting": 2,
+   "running": 5,
+   "total": 7,
+   "lat": 41.93693,
+   "lon": 2.26014
   },
   {
    "hospital": "Instituto Oncológico Dr Rosell",
-   "active": 2,
-   "not_started": 5,
-   "finished": 0,
+   "waiting": 1,
+   "running": 6,
    "total": 7,
    "lat": 41.38482,
    "lon": 2.12577
   },
   {
    "hospital": "BarcelonaBeta Brain Research Center",
-   "active": 3,
-   "not_started": 3,
-   "finished": 0,
+   "waiting": 1,
+   "running": 5,
    "total": 6,
    "lat": 41.38907,
    "lon": 2.1903
   },
   {
-   "hospital": "Hestia Palau",
-   "active": 0,
-   "not_started": 4,
-   "finished": 1,
+   "hospital": "IMO (Instituto de Microcirugía Ocular)",
+   "waiting": 2,
+   "running": 3,
    "total": 5,
-   "lat": 41.41008,
-   "lon": 2.1724
+   "lat": 41.41087,
+   "lon": 2.12461
   },
   {
-   "hospital": "Hospital Moisès Broggi (Sant Joan Despí)",
-   "active": 2,
-   "not_started": 3,
-   "finished": 0,
+   "hospital": "Parc Sanitari Sant Joan de Déu (Sant Boi)",
+   "waiting": 1,
+   "running": 4,
    "total": 5,
-   "lat": 41.37374,
-   "lon": 2.07127
+   "lat": 41.3528,
+   "lon": 2.03389
   },
   {
    "hospital": "Sant Pere Claver",
-   "active": 2,
-   "not_started": 3,
-   "finished": 0,
+   "waiting": 0,
+   "running": 5,
    "total": 5,
    "lat": 41.37306,
    "lon": 2.17338
   },
   {
-   "hospital": "Hospital de Vic",
-   "active": 4,
-   "not_started": 1,
-   "finished": 0,
-   "total": 5,
-   "lat": 41.93693,
-   "lon": 2.26014
-  },
-  {
-   "hospital": "Parc Sanitari Sant Joan de Déu (Sant Boi)",
-   "active": 2,
-   "not_started": 2,
-   "finished": 0,
+   "hospital": "Institut Guttmann",
+   "waiting": 3,
+   "running": 1,
    "total": 4,
-   "lat": 41.3528,
-   "lon": 2.03389
+   "lat": 41.47871,
+   "lon": 2.23704
   },
   {
    "hospital": "Clínica Respira Dr Juanola",
-   "active": 3,
-   "not_started": 1,
-   "finished": 0,
+   "waiting": 0,
+   "running": 4,
    "total": 4,
    "lat": 41.54075,
    "lon": 2.44089
   },
   {
-   "hospital": "Germanes Hospitalàries",
-   "active": 1,
-   "not_started": 2,
-   "finished": 0,
+   "hospital": "Hospital Quirónsalud del Vallès (Sabadell)",
+   "waiting": 0,
+   "running": 4,
+   "total": 4,
+   "lat": 41.53226,
+   "lon": 2.11857
+  },
+  {
+   "hospital": "Hospital Sagrat Cor",
+   "waiting": 2,
+   "running": 1,
    "total": 3,
-   "lat": 41.4258,
-   "lon": 2.14062
+   "lat": 41.38896,
+   "lon": 2.14557
+  },
+  {
+   "hospital": "Hestia Palau",
+   "waiting": 0,
+   "running": 3,
+   "total": 3,
+   "lat": 41.41008,
+   "lon": 2.1724
+  },
+  {
+   "hospital": "Vallès Ophthalmology Research",
+   "waiting": 0,
+   "running": 3,
+   "total": 3,
+   "lat": 41.47492,
+   "lon": 2.04464
   },
   {
    "hospital": "Centre Sociosanitari Sant Jordi",
-   "active": 3,
-   "not_started": 0,
-   "finished": 0,
-   "total": 3,
+   "waiting": 0,
+   "running": 2,
+   "total": 2,
    "lat": null,
    "lon": null
   },
   {
+   "hospital": "Germanes Hospitalàries",
+   "waiting": 0,
+   "running": 2,
+   "total": 2,
+   "lat": 41.4258,
+   "lon": 2.14062
+  },
+  {
    "hospital": "Hospital Sant Joan de Déu (Martorell)",
-   "active": 3,
-   "not_started": 0,
-   "finished": 0,
-   "total": 3,
+   "waiting": 0,
+   "running": 2,
+   "total": 2,
    "lat": 41.4717,
    "lon": 1.92037
   }

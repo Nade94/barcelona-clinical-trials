@@ -18,8 +18,8 @@ EXPECTED = {
     # 01_hospitals
     "Barcelona site rows": 3648,
     "raw site names": 237,
-    "hospitals": 75,
-    "trial and hospital pairs": 3421,
+    "hospitals": 71,             # 75 before the names added on 28 Dec
+    "trial and hospital pairs": 3419,   # 3421 before 28 Dec
     "Vall d'Hebron trials": 938,
     "Vall d'Hebron not started": 305,
     # 02_sponsors

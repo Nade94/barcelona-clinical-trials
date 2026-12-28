@@ -2,7 +2,11 @@
 
     data/silver/YYYY-MM-DD/sites.csv     one row per trial and hospital (Barcelona only)
     data/silver/YYYY-MM-DD/sponsors.csv  one row per trial, with a clean sponsor name
-    data/silver/YYYY-MM-DD/trials.csv    one row per trial, as downloaded
+    data/silver/YYYY-MM-DD/trials.csv    one row per trial, as downloaded, plus its status in Spain
+
+From 26 Dec 2026 a day has both REec groups (recruiting and not started), put together here.
+The status in Spain comes from the EU list (CTIS) of the same day; if that download failed,
+from the last good one before it (column eu_list_date). Days before 25 Dec 2026 have no EU list.
 
 Every file starts with a snapshot_date column, so days can be stacked in gold.
 
@@ -20,6 +24,7 @@ import rules
 
 ROOT = Path(__file__).resolve().parent.parent
 BRONZE = ROOT / "data" / "bronze" / "reec"
+CTIS = ROOT / "data" / "bronze" / "ctis"
 SILVER = ROOT / "data" / "silver"
 
 # A run fails, and saves nothing for that day, if fewer site rows than this match a hospital.
@@ -27,12 +32,41 @@ SILVER = ROOT / "data" / "silver"
 MIN_MATCH_RATE = 95.0
 
 
+def read_both(folder, name):
+    """One REec table with both groups. Days before 26 Dec only have the recruiting file."""
+    parts = [pd.read_csv(folder / f"{name}.csv")]
+    second = folder / f"{name}_not_started.csv"
+    if second.exists():
+        parts.append(pd.read_csv(second))
+    table = pd.concat(parts, ignore_index=True)
+    # A trial in both groups (REec changed it between the two downloads) keeps its recruiting rows
+    if len(parts) == 2:
+        twice = set(parts[0]["IDENTIFICADOR"]) & set(parts[1]["IDENTIFICADOR"])
+        from_second = table.index >= len(parts[0])
+        table = table[~(from_second & table["IDENTIFICADOR"].isin(twice))]
+    return table
+
+
+def eu_list(day):
+    """The EU list of that day, or the last good one before it. None if there is none yet."""
+    days = sorted(d.name for d in CTIS.glob("????-??-??") if d.name <= day)
+    if not days:
+        return None, None
+    return days[-1], pd.read_csv(CTIS / days[-1] / "trials.csv")
+
+
 def clean_day(day):
     """Clean one bronze day. Returns the three silver tables and a small report."""
     folder = BRONZE / day
-    raw_sites = pd.read_csv(folder / "sites.csv")
-    raw_sponsors = pd.read_csv(folder / "sponsors.csv")
-    trials = pd.read_csv(folder / "trials.csv")
+    raw_sites = read_both(folder, "sites")
+    raw_sponsors = read_both(folder, "sponsors")
+    trials = read_both(folder, "trials")
+
+    # Trials: rule 6, the status in Spain from the EU list
+    eu_day, eu = eu_list(day)
+    if eu is not None:
+        trials = rules.add_spain_status(trials, eu)
+        trials["eu_list_date"] = eu_day
 
     # Sites: rules 1, 3 and 4, then rule 5 (one row per trial and hospital)
     bcn = rules.add_hospital(rules.barcelona_only(raw_sites))
@@ -57,6 +91,15 @@ def clean_day(day):
         "sponsors": sponsors["sponsor"].nunique(),
         "sponsor rows": len(sponsors),
     }
+    if eu is None:
+        report["status in Spain"] = "no EU list for this day"
+    else:
+        report["EU list from"] = eu_day if eu_day == day else f"{eu_day} (WARNING: today's is missing)"
+        for status, n in trials["status"].value_counts().items():
+            report[f"status: {status}"] = int(n)
+        unknown = sorted(set(trials["eu_code"].dropna()) - set(rules.SPAIN_STATUS))
+        if unknown:
+            report["WARNING, EU codes without a rule"] = ", ".join(unknown)
     return tables, report
 
 
