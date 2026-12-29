@@ -2723,7 +2723,7 @@
    "trials": 1,
    "open_trials": 1,
    "type": "No Comercial",
-   "country": NaN,
+   "country": null,
    "based": "Abroad"
   },
   {

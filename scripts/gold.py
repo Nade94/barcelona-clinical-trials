@@ -245,7 +245,8 @@ def build_sponsors(day):
         "base": {"trials": int(sponsors["IDENTIFICADOR"].nunique()),
                  "open_trials": int(sponsors.loc[sponsors["open"], "IDENTIFICADOR"].nunique()),
                  "sponsors": int(sponsors["sponsor"].nunique())},
-        "sponsors": table[["sponsor", "trials", "open_trials", "type", "country", "based"]].to_dict(orient="records"),
+        "sponsors": [{**row, "country": text(row["country"])}      # REec gives no country for some sponsors
+                     for row in table[["sponsor", "trials", "open_trials", "type", "country", "based"]].to_dict(orient="records")],
     }
 
 
@@ -317,8 +318,10 @@ def build_hospital_trials(day, new):
 
 def write(name, data):
     GOLD.mkdir(parents=True, exist_ok=True)
+    # allow_nan=False: an empty cell written as NaN breaks the map, so stop here and keep yesterday's file
+    content = json.dumps(data, ensure_ascii=False, indent=1, default=int, allow_nan=False)
     with open(GOLD / f"{name}.json", "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=1, default=int)
+        f.write(content)
 
 
 def main():
