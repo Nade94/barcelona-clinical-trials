@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-28",
+ "snapshot_date": "2026-12-29",
  "base": {
-  "trials": 1929,
-  "open_trials": 1669,
-  "sponsors": 707
+  "trials": 1926,
+  "open_trials": 1666,
+  "sponsors": 705
  },
  "sponsors": [
   {
@@ -31,19 +31,19 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "Roche",
+   "trials": 48,
+   "open_trials": 39,
+   "type": "Comercial",
+   "country": "Switzerland",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "Pfizer",
    "trials": 47,
    "open_trials": 41,
    "type": "Comercial",
    "country": "United States",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Roche",
-   "trials": 47,
-   "open_trials": 38,
-   "type": "Comercial",
-   "country": "Switzerland",
    "based": "Abroad"
   },
   {
@@ -184,8 +184,8 @@
   },
   {
    "sponsor": "Takeda Development Center Americas Inc.",
-   "trials": 14,
-   "open_trials": 13,
+   "trials": 13,
+   "open_trials": 12,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
@@ -359,6 +359,14 @@
    "based": "Spain"
   },
   {
+   "sponsor": "Genentech Inc.",
+   "trials": 6,
+   "open_trials": 4,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
    "sponsor": "Institut Gustave Roussy",
    "trials": 6,
    "open_trials": 6,
@@ -413,14 +421,6 @@
    "type": "No Comercial",
    "country": "Spain",
    "based": "Spain"
-  },
-  {
-   "sponsor": "Genentech Inc.",
-   "trials": 5,
-   "open_trials": 3,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
   },
   {
    "sponsor": "Hamilton Health Sciences Corporation",
@@ -815,14 +815,6 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "K-Group Beta Inc.",
-   "trials": 3,
-   "open_trials": 2,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "Kardigan Inc.",
    "trials": 3,
    "open_trials": 2,
@@ -1072,14 +1064,6 @@
   },
   {
    "sponsor": "Asoc Grupo Espanol De Investigacion En Sarcomas",
-   "trials": 2,
-   "open_trials": 2,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
-   "sponsor": "Asociacion Europea Y Latinoamericana SELNET Para La Investigacion En Sarcomas",
    "trials": 2,
    "open_trials": 2,
    "type": "No Comercial",
@@ -1538,6 +1522,14 @@
    "sponsor": "Janux Therapeutics Inc.",
    "trials": 2,
    "open_trials": 2,
+   "type": "Comercial",
+   "country": "United States",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "K-Group Beta Inc.",
+   "trials": 2,
+   "open_trials": 1,
    "type": "Comercial",
    "country": "United States",
    "based": "Abroad"
@@ -2343,6 +2335,14 @@
    "based": "Abroad"
   },
   {
+   "sponsor": "Asociacion Europea Y Latinoamericana SELNET Para La Investigacion En Sarcomas",
+   "trials": 1,
+   "open_trials": 1,
+   "type": "No Comercial",
+   "country": "Spain",
+   "based": "Spain"
+  },
+  {
    "sponsor": "Asociacion Grupo Tratamiento De Tumores Digestivos",
    "trials": 1,
    "open_trials": 1,
@@ -2723,7 +2723,7 @@
    "trials": 1,
    "open_trials": 1,
    "type": "No Comercial",
-   "country": null,
+   "country": NaN,
    "based": "Abroad"
   },
   {
@@ -3215,14 +3215,6 @@
    "based": "Spain"
   },
   {
-   "sponsor": "Fundacion De Investigacion Biomedica De Salamanca",
-   "trials": 1,
-   "open_trials": 1,
-   "type": "No Comercial",
-   "country": "Spain",
-   "based": "Spain"
-  },
-  {
    "sponsor": "Fundacion De La Comunitat Valenciana Para La Gestion Del Instituto De Investigacion Sanitaria Y Biomedica De Alicante",
    "trials": 1,
    "open_trials": 1,
@@ -3581,14 +3573,6 @@
    "type": "Comercial",
    "country": "Spain",
    "based": "Spain"
-  },
-  {
-   "sponsor": "H e x a l AG",
-   "trials": 1,
-   "open_trials": 1,
-   "type": "Comercial",
-   "country": "Germany",
-   "based": "Abroad"
   },
   {
    "sponsor": "HZRM Haemophilie-Zentrum Rhein Main GmbH",

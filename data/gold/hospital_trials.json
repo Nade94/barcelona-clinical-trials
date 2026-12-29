@@ -1,14 +1,14 @@
 {
- "snapshot_date": "2026-12-28",
+ "snapshot_date": "2026-12-29",
  "base": {
-  "open_pairs": 3570,
-  "open_trials": 1669,
+  "open_pairs": 3562,
+  "open_trials": 1666,
   "hospitals": 43,
   "long_wait": 68,
   "new_window": {
    "days": 7,
    "from": "2026-12-26",
-   "to": "2026-12-28",
+   "to": "2026-12-29",
    "first_day": "2026-12-26",
    "compared": [
     [
@@ -18,6 +18,10 @@
     [
      "2026-12-27",
      "2026-12-28"
+    ],
+    [
+     "2026-12-28",
+     "2026-12-29"
     ]
    ],
    "skipped_gaps": []
@@ -1464,24 +1468,6 @@
     "Hospital de Bellvitge",
     "Hospital de Sant Pau",
     "Mútua Terrassa"
-   ]
-  },
-  "2022-502983-19-00": {
-   "status": "running",
-   "phase": "Phase II",
-   "approved": "2024-02-05",
-   "long_wait": false,
-   "sponsor": "K-Group Beta Inc.",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Cancer"
-   ],
-   "title_es": "Estudio de ZN-c3 en pacientes con cáncer de ovario seroso de alto grado, de trompas de Falopio o peritoneal primario.",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": false,
-   "hospitals": [
-    "Vall d'Hebron"
    ]
   },
   "2022-503055-26-00": {
@@ -5806,25 +5792,6 @@
     "Vall d'Hebron"
    ]
   },
-  "2023-508462-15-00": {
-   "status": "running",
-   "phase": "Phase II/III",
-   "approved": "2024-03-27",
-   "long_wait": false,
-   "sponsor": "Takeda Development Center Americas Inc.",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Nervous system diseases"
-   ],
-   "title_es": "Un ensayo para evaluar la seguridad y tolerabilidad a largo plazo de TAK-861",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": true,
-   "hospitals": [
-    "Hospital Clínic",
-    "Vall d'Hebron"
-   ]
-  },
   "2023-508469-34-00": {
    "status": "running",
    "phase": "Phase I",
@@ -7024,7 +6991,7 @@
    "areas": [
     "Nervous system diseases"
    ],
-   "title_es": "Brainshuttle AD: Estudio de dosis múltiples ascendentes para investigar la seguridad, tolerabilidad, farmacocinética y farmacodinámica del RO7126209 tras su infusión intravenosa en participantes con enfermedad de Alzheimer prodrómica o de leve a moderada",
+   "title_es": "Brainshuttle AD: A Multiple Ascending Dose Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of RO7126209 Following Intravenous Infusion in Participants With Prodromal or Mild to Moderate Alzheimer's Disease",
    "rare_disease": false,
    "advanced_therapy": false,
    "placebo": true,
@@ -8629,25 +8596,6 @@
     "Germans Trias i Pujol",
     "Hospital Clínic",
     "ICO L'Hospitalet",
-    "Vall d'Hebron"
-   ]
-  },
-  "2024-511987-10-00": {
-   "status": "running",
-   "phase": "Phase II",
-   "approved": "2025-01-15",
-   "long_wait": false,
-   "sponsor": "Asociacion Europea Y Latinoamericana SELNET Para La Investigacion En Sarcomas",
-   "sponsor_type": "No Comercial",
-   "areas": [
-    "Cancer"
-   ],
-   "title_es": "Ensayo clínico de Cirtuvivint como terapia de segunda línea en sarcomas de tejidos blandos avanzados seleccionados",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": false,
-   "hospitals": [
-    "Hospital de Sant Pau",
     "Vall d'Hebron"
    ]
   },
@@ -10920,25 +10868,6 @@
     "ICO L'Hospitalet"
    ]
   },
-  "2024-514544-90-00": {
-   "status": "running",
-   "phase": "Phase I/II",
-   "approved": "2024-10-10",
-   "long_wait": false,
-   "sponsor": "Fundacion De Investigacion Biomedica De Salamanca",
-   "sponsor_type": "No Comercial",
-   "areas": [
-    "Cancer"
-   ],
-   "title_es": "Phase I/IIa multicentre study of infusion of autologous peripheral blood T lymphocytes expanded and genetically modified using Sleeping Beauty family transposons to express a chimeric antigenic receptor with anti-CD19 specificity conjugated to the 4-1BB co-stimulatory region and CD3z and huEGFRt signal transmission (TranspoCART19) in patients with relapsed or refractory B-cell lymphoma.",
-   "rare_disease": false,
-   "advanced_therapy": true,
-   "placebo": false,
-   "hospitals": [
-    "Hospital Clínic",
-    "ICO L'Hospitalet"
-   ]
-  },
   "2024-514564-13-00": {
    "status": "running",
    "phase": "Phase II",
@@ -12399,7 +12328,7 @@
    "areas": [
     "Cancer"
    ],
-   "title_es": "Estudio de extensión para pacientes que participaron en estudios clínicos previos de ASTX727",
+   "title_es": "Extension Study for Subjects Who Participated in Prior Clinical Studies of ASTX727",
    "rare_disease": true,
    "advanced_therapy": false,
    "placebo": false,
@@ -14109,7 +14038,7 @@
    "areas": [
     "Respiratory diseases"
    ],
-   "title_es": "Estudio de eficacia, seguridad y tolerabilidad de lunsekimig en comparación con placebo en participantes adultos con enfermedad pulmonar obstructiva crónica (EPOC) mal controlada, caracterizada por un fenotipo eosinofílico",
+   "title_es": "Efficacy, safety, and tolerability study of lunsekimig compared with placebo in adult participants with inadequately controlled chronic obstructive pulmonary disease (COPD) characterized by an eosinophilic phenotype",
    "rare_disease": false,
    "advanced_therapy": false,
    "placebo": true,
@@ -14843,6 +14772,25 @@
     "Hospital de Sant Pau",
     "ICO Badalona",
     "ICO L'Hospitalet",
+    "Vall d'Hebron"
+   ]
+  },
+  "2024-518811-20-00": {
+   "status": "running",
+   "phase": "Phase II",
+   "approved": "2025-07-22",
+   "long_wait": false,
+   "sponsor": "Roche",
+   "sponsor_type": "Comercial",
+   "areas": [
+    "Cancer"
+   ],
+   "title_es": "A Study to Test Inavolisib Treatments in Patients with Early-Stage, PIK3CA-Mutated Breast Cancer",
+   "rare_disease": false,
+   "advanced_therapy": false,
+   "placebo": false,
+   "hospitals": [
+    "Hospital Clínic",
     "Vall d'Hebron"
    ]
   },
@@ -15843,7 +15791,7 @@
    "areas": [
     "Immune system diseases"
    ],
-   "title_es": "Ensayo clínico para conocer la seguridad a largo plazo de FUB523 (zigakibart) en personas con nefropatía por inmunoglobulina A (IgA) que han completado ensayos previos con zigakibart",
+   "title_es": "A clinical trial to learn about the long-term safety of FUB523 (zigakibart) in people with immunoglobulin A (IgA) nephropathy who have completed previous zigakibart trials",
    "rare_disease": true,
    "advanced_therapy": false,
    "placebo": false,
@@ -17107,7 +17055,7 @@
    "areas": [
     "Immune system diseases"
    ],
-   "title_es": "Estudio para investigar la eficacia y la seguridad de bimekizumab en adultos con pustulosis palmoplantar",
+   "title_es": "A study to learn how safe bimekizumab is and how well it works in adults with palmoplantar pustulosis",
    "rare_disease": true,
    "advanced_therapy": false,
    "placebo": true,
@@ -20343,27 +20291,6 @@
    "hospitals": [
     "ICO L'Hospitalet",
     "Vall d'Hebron"
-   ]
-  },
-  "2025-521919-39-00": {
-   "status": "running",
-   "phase": "Phase I",
-   "approved": "2026-02-02",
-   "long_wait": false,
-   "sponsor": "H e x a l AG",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Cancer"
-   ],
-   "title_es": "Estudio de FC para comparar el JPB898 (biosimilar de nivolumab propuesto) y Opdivo® con licencia de los EE. UU. en participantes con melanoma resecado en estadio IIB, IIC o III con tratamiento adyuvante",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": false,
-   "hospitals": [
-    "Hospital Clínic",
-    "Hospital de Sant Pau",
-    "Parc Taulí (Sabadell)",
-    "Quirónsalud Dexeus"
    ]
   },
   "2025-521933-10-00": {
@@ -31315,6 +31242,24 @@
     "Hospital del Mar"
    ]
   },
+  "2026-526637-26-00": {
+   "status": "waiting",
+   "phase": "Phase I",
+   "approved": "2026-12-28",
+   "long_wait": false,
+   "sponsor": "Genentech Inc.",
+   "sponsor_type": "Comercial",
+   "areas": [
+    "Cancer"
+   ],
+   "title_es": "A Study to Evaluate the Safety and Activity of an Investigational Drug (RO7835971) in Participants with Relapsed or Refractory Acute Myeloid Leukemia",
+   "rare_disease": false,
+   "advanced_therapy": false,
+   "placebo": false,
+   "hospitals": [
+    "Vall d'Hebron"
+   ]
+  },
   "2026-526661-26-00": {
    "status": "running",
    "phase": "Phase I/II",
@@ -34582,10 +34527,6 @@
     false
    ],
    [
-    "2025-521919-39-00",
-    false
-   ],
-   [
     "2024-520027-88-00",
     false
    ],
@@ -34892,6 +34833,10 @@
    [
     "2025-520557-36-00",
     false
+   ],
+   [
+    "2024-518811-20-00",
+    true
    ],
    [
     "2024-519525-38-00",
@@ -35218,10 +35163,6 @@
     false
    ],
    [
-    "2024-514544-90-00",
-    false
-   ],
-   [
     "2024-515368-29-00",
     false
    ],
@@ -35455,10 +35396,6 @@
    ],
    [
     "2023-507030-24-00",
-    false
-   ],
-   [
-    "2023-508462-15-00",
     false
    ],
    [
@@ -37998,10 +37935,6 @@
     false
    ],
    [
-    "2025-521919-39-00",
-    false
-   ],
-   [
     "2022-501551-90-00",
     false
    ],
@@ -38323,10 +38256,6 @@
    ],
    [
     "2023-509151-13-00",
-    false
-   ],
-   [
-    "2024-511987-10-00",
     false
    ],
    [
@@ -41088,10 +41017,6 @@
     false
    ],
    [
-    "2024-514544-90-00",
-    false
-   ],
-   [
     "2024-515368-29-00",
     false
    ],
@@ -41874,10 +41799,6 @@
     false
    ],
    [
-    "2025-521919-39-00",
-    false
-   ],
-   [
     "2025-522972-97-00",
     false
    ],
@@ -42340,10 +42261,6 @@
     false
    ],
    [
-    "2025-521919-39-00",
-    false
-   ],
-   [
     "2024-520027-88-00",
     false
    ],
@@ -42499,6 +42416,10 @@
    ]
   ],
   "Vall d'Hebron": [
+   [
+    "2026-526637-26-00",
+    true
+   ],
    [
     "2026-526562-24-00",
     false
@@ -44864,6 +44785,10 @@
     false
    ],
    [
+    "2024-518811-20-00",
+    true
+   ],
+   [
     "2024-520189-67-00",
     false
    ],
@@ -45265,10 +45190,6 @@
    ],
    [
     "2023-509151-13-00",
-    false
-   ],
-   [
-    "2024-511987-10-00",
     false
    ],
    [
@@ -46084,10 +46005,6 @@
     false
    ],
    [
-    "2023-508462-15-00",
-    false
-   ],
-   [
     "2023-506495-27-00",
     false
    ],
@@ -46157,10 +46074,6 @@
    ],
    [
     "2022-500273-14-00",
-    false
-   ],
-   [
-    "2022-502983-19-00",
     false
    ],
    [

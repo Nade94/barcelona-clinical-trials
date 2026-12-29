@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-28",
+ "snapshot_date": "2026-12-29",
  "window": {
   "days": 7,
   "from": "2026-12-26",
-  "to": "2026-12-28",
+  "to": "2026-12-29",
   "first_day": "2026-12-26",
   "compared": [
    [
@@ -13,14 +13,52 @@
    [
     "2026-12-27",
     "2026-12-28"
+   ],
+   [
+    "2026-12-28",
+    "2026-12-29"
    ]
   ],
   "skipped_gaps": []
  },
  "base": {
-  "open_trials_now": 1678,
-  "open_pairs_now": 3603
+  "open_trials_now": 1675,
+  "open_pairs_now": 3595
  },
- "new_trials": [],
+ "new_trials": [
+  {
+   "found": "2026-12-29",
+   "id": "2024-518811-20-00",
+   "areas": [
+    "Cancer"
+   ],
+   "sponsor": "Roche",
+   "sponsor_type": "Comercial",
+   "title_es": "A Study to Test Inavolisib Treatments in Patients with Early-Stage, PIK3CA-Mutated Breast Cancer",
+   "status": "running",
+   "phase": "Phase II",
+   "approved": "2025-07-22",
+   "hospitals": [
+    "Hospital Clínic",
+    "Vall d'Hebron"
+   ]
+  },
+  {
+   "found": "2026-12-29",
+   "id": "2026-526637-26-00",
+   "areas": [
+    "Cancer"
+   ],
+   "sponsor": "Genentech Inc.",
+   "sponsor_type": "Comercial",
+   "title_es": "A Study to Evaluate the Safety and Activity of an Investigational Drug (RO7835971) in Participants with Relapsed or Refractory Acute Myeloid Leukemia",
+   "status": "waiting",
+   "phase": "Phase I",
+   "approved": "2026-12-28",
+   "hospitals": [
+    "Vall d'Hebron"
+   ]
+  }
+ ],
  "hospitals_joining": []
 }

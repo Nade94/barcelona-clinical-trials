@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-28",
+ "snapshot_date": "2026-12-29",
  "base": {
-  "open_pairs": 3570,
+  "open_pairs": 3562,
   "pairs_without_a_sponsor": 0,
-  "sponsors": 620
+  "sponsors": 618
  },
  "rows": [
   {
@@ -1256,15 +1256,15 @@
    "sponsor": "Asociacion Europea Y Latinoamericana SELNET Para La Investigacion En Sarcomas",
    "hospital": "Hospital de Sant Pau",
    "waiting": 0,
-   "running": 2,
-   "total": 2
+   "running": 1,
+   "total": 1
   },
   {
    "sponsor": "Asociacion Europea Y Latinoamericana SELNET Para La Investigacion En Sarcomas",
    "hospital": "Vall d'Hebron",
    "waiting": 0,
-   "running": 2,
-   "total": 2
+   "running": 1,
+   "total": 1
   },
   {
    "sponsor": "Asociacion Grupo Tratamiento De Tumores Digestivos",
@@ -4844,20 +4844,6 @@
    "total": 1
   },
   {
-   "sponsor": "Fundacion De Investigacion Biomedica De Salamanca",
-   "hospital": "Hospital Clínic",
-   "waiting": 0,
-   "running": 1,
-   "total": 1
-  },
-  {
-   "sponsor": "Fundacion De Investigacion Biomedica De Salamanca",
-   "hospital": "ICO L'Hospitalet",
-   "waiting": 0,
-   "running": 1,
-   "total": 1
-  },
-  {
    "sponsor": "Fundacion De La Comunitat Valenciana Para La Gestion Del Instituto De Investigacion Sanitaria Y Biomedica De Alicante",
    "hospital": "Fundació Puigvert",
    "waiting": 1,
@@ -5658,9 +5644,9 @@
   {
    "sponsor": "Genentech Inc.",
    "hospital": "Vall d'Hebron",
-   "waiting": 0,
+   "waiting": 1,
    "running": 3,
-   "total": 3
+   "total": 4
   },
   {
    "sponsor": "Genentech Inc.",
@@ -6365,34 +6351,6 @@
   {
    "sponsor": "Gyala Therapeutics S.L.",
    "hospital": "Hospital Clínic",
-   "waiting": 0,
-   "running": 1,
-   "total": 1
-  },
-  {
-   "sponsor": "H e x a l AG",
-   "hospital": "Hospital Clínic",
-   "waiting": 0,
-   "running": 1,
-   "total": 1
-  },
-  {
-   "sponsor": "H e x a l AG",
-   "hospital": "Hospital de Sant Pau",
-   "waiting": 0,
-   "running": 1,
-   "total": 1
-  },
-  {
-   "sponsor": "H e x a l AG",
-   "hospital": "Parc Taulí (Sabadell)",
-   "waiting": 0,
-   "running": 1,
-   "total": 1
-  },
-  {
-   "sponsor": "H e x a l AG",
-   "hospital": "Quirónsalud Dexeus",
    "waiting": 0,
    "running": 1,
    "total": 1
@@ -7982,13 +7940,6 @@
   {
    "sponsor": "K-Group Beta Inc.",
    "hospital": "Quirónsalud Dexeus",
-   "waiting": 0,
-   "running": 1,
-   "total": 1
-  },
-  {
-   "sponsor": "K-Group Beta Inc.",
-   "hospital": "Vall d'Hebron",
    "waiting": 0,
    "running": 1,
    "total": 1
@@ -10993,15 +10944,15 @@
    "sponsor": "Roche",
    "hospital": "Vall d'Hebron",
    "waiting": 0,
-   "running": 27,
-   "total": 27
+   "running": 28,
+   "total": 28
   },
   {
    "sponsor": "Roche",
    "hospital": "Hospital Clínic",
    "waiting": 1,
-   "running": 11,
-   "total": 12
+   "running": 12,
+   "total": 13
   },
   {
    "sponsor": "Roche",
@@ -12078,15 +12029,15 @@
    "sponsor": "Takeda Development Center Americas Inc.",
    "hospital": "Vall d'Hebron",
    "waiting": 3,
-   "running": 4,
-   "total": 7
+   "running": 3,
+   "total": 6
   },
   {
    "sponsor": "Takeda Development Center Americas Inc.",
    "hospital": "Hospital Clínic",
    "waiting": 3,
-   "running": 1,
-   "total": 4
+   "running": 0,
+   "total": 3
   },
   {
    "sponsor": "Takeda Development Center Americas Inc.",
