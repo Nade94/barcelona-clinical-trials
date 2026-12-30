@@ -1,16 +1,16 @@
 {
- "snapshot_date": "2026-12-29",
- "eu_list_date": "2026-12-29",
+ "snapshot_date": "2026-12-30",
+ "eu_list_date": "2026-12-30",
  "base": {
-  "trials_in_barcelona": 1926,
+  "trials_in_barcelona": 1924,
   "by_status_in_spain": {
-   "running": 1374,
+   "running": 1372,
    "waiting": 312,
    "left out": 171,
    "can't tell": 69
   },
   "waiting": 308,
-  "running": 1358,
+  "running": 1357,
   "hospitals": 43,
   "hospitals_on_map": 41
  },
@@ -18,8 +18,8 @@
   {
    "hospital": "Vall d'Hebron",
    "waiting": 152,
-   "running": 836,
-   "total": 988,
+   "running": 835,
+   "total": 987,
    "lat": 41.42803,
    "lon": 2.14069
   },
@@ -50,8 +50,8 @@
   {
    "hospital": "Hospital del Mar",
    "waiting": 36,
-   "running": 176,
-   "total": 212,
+   "running": 175,
+   "total": 211,
    "lat": 41.38371,
    "lon": 2.19396
   },
@@ -146,8 +146,8 @@
   {
    "hospital": "Fundació Puigvert",
    "waiting": 6,
-   "running": 16,
-   "total": 22,
+   "running": 15,
+   "total": 21,
    "lat": 41.4129,
    "lon": 2.17218
   },

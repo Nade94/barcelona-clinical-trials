@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2026-12-29",
+ "snapshot_date": "2026-12-30",
  "base": {
-  "open_pairs": 3562,
+  "open_pairs": 3559,
   "pairs_without_a_sponsor": 0,
   "sponsors": 618
  },
@@ -2220,13 +2220,6 @@
   },
   {
    "sponsor": "Biogen Idec Research Limited",
-   "hospital": "Hospital del Mar",
-   "waiting": 0,
-   "running": 3,
-   "total": 3
-  },
-  {
-   "sponsor": "Biogen Idec Research Limited",
    "hospital": "Hospital de Bellvitge",
    "waiting": 1,
    "running": 1,
@@ -2234,17 +2227,10 @@
   },
   {
    "sponsor": "Biogen Idec Research Limited",
-   "hospital": "Vall d'Hebron",
+   "hospital": "Hospital del Mar",
    "waiting": 0,
    "running": 2,
    "total": 2
-  },
-  {
-   "sponsor": "Biogen Idec Research Limited",
-   "hospital": "Fundació Puigvert",
-   "waiting": 0,
-   "running": 1,
-   "total": 1
   },
   {
    "sponsor": "Biogen Idec Research Limited",
@@ -2263,6 +2249,13 @@
   {
    "sponsor": "Biogen Idec Research Limited",
    "hospital": "Hospital de Sant Pau",
+   "waiting": 0,
+   "running": 1,
+   "total": 1
+  },
+  {
+   "sponsor": "Biogen Idec Research Limited",
+   "hospital": "Vall d'Hebron",
    "waiting": 0,
    "running": 1,
    "total": 1

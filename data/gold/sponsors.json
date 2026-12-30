@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-29",
+ "snapshot_date": "2026-12-30",
  "base": {
-  "trials": 1926,
-  "open_trials": 1666,
-  "sponsors": 705
+  "trials": 1924,
+  "open_trials": 1665,
+  "sponsors": 704
  },
  "sponsors": [
   {
@@ -335,14 +335,6 @@
    "based": "Abroad"
   },
   {
-   "sponsor": "Biogen Idec Research Limited",
-   "trials": 6,
-   "open_trials": 5,
-   "type": "Comercial",
-   "country": "United Kingdom",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "Ferring Pharmaceuticals A/S",
    "trials": 6,
    "open_trials": 3,
@@ -389,6 +381,14 @@
    "type": "Comercial",
    "country": "Spain",
    "based": "Spain"
+  },
+  {
+   "sponsor": "Biogen Idec Research Limited",
+   "trials": 5,
+   "open_trials": 4,
+   "type": "Comercial",
+   "country": "United Kingdom",
+   "based": "Abroad"
   },
   {
    "sponsor": "CSL Behring LLC",
@@ -4597,14 +4597,6 @@
    "type": "Comercial",
    "country": "Spain",
    "based": "Spain"
-  },
-  {
-   "sponsor": "Oncusp Therapeutics Inc.",
-   "trials": 1,
-   "open_trials": 0,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
   },
   {
    "sponsor": "One-carbon Therapeutics AB",
