@@ -1,14 +1,14 @@
 {
- "snapshot_date": "2026-12-30",
+ "snapshot_date": "2026-12-31",
  "base": {
-  "open_pairs": 3559,
-  "open_trials": 1665,
+  "open_pairs": 3555,
+  "open_trials": 1664,
   "hospitals": 43,
   "long_wait": 68,
   "new_window": {
    "days": 7,
    "from": "2026-12-26",
-   "to": "2026-12-30",
+   "to": "2026-12-31",
    "first_day": "2026-12-26",
    "compared": [
     [
@@ -26,6 +26,10 @@
     [
      "2026-12-29",
      "2026-12-30"
+    ],
+    [
+     "2026-12-30",
+     "2026-12-31"
     ]
    ],
    "skipped_gaps": []
@@ -1950,26 +1954,6 @@
    "placebo": false,
    "hospitals": [
     "Hospital del Mar",
-    "Vall d'Hebron"
-   ]
-  },
-  "2023-503631-18-01": {
-   "status": "running",
-   "phase": "Phase III",
-   "approved": "2024-05-07",
-   "long_wait": false,
-   "sponsor": "Sanofi",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Nervous system diseases"
-   ],
-   "title_es": "Estudio para investigar la seguridad y la tolerabilidad a largo plazo de tolebrutinib en participantes con esclerosis múltiple.",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": true,
-   "hospitals": [
-    "Hospital Clínic",
-    "Hospital de Bellvitge",
     "Vall d'Hebron"
    ]
   },
@@ -28925,7 +28909,7 @@
    ]
   },
   "2026-525507-26-00": {
-   "status": "waiting",
+   "status": "running",
    "phase": "Phase II",
    "approved": "2026-11-05",
    "long_wait": false,
@@ -29202,7 +29186,6 @@
    "advanced_therapy": false,
    "placebo": false,
    "hospitals": [
-    "Hospital de Sant Pau",
     "ICO Badalona",
     "Vall d'Hebron"
    ]
@@ -30701,7 +30684,7 @@
    ]
   },
   "2026-526300-67-00": {
-   "status": "waiting",
+   "status": "running",
    "phase": "Phase III",
    "approved": "2026-11-13",
    "long_wait": false,
@@ -30778,7 +30761,7 @@
    ]
   },
   "2026-526328-34-00": {
-   "status": "waiting",
+   "status": "running",
    "phase": "Phase III",
    "approved": "2026-11-10",
    "long_wait": false,
@@ -35343,10 +35326,6 @@
     false
    ],
    [
-    "2023-503631-18-01",
-    false
-   ],
-   [
     "2023-507632-20-00",
     false
    ],
@@ -37181,10 +37160,6 @@
     false
    ],
    [
-    "2023-503631-18-01",
-    false
-   ],
-   [
     "2023-508497-28-00",
     false
    ],
@@ -37636,10 +37611,6 @@
    ],
    [
     "2026-526112-37-00",
-    false
-   ],
-   [
-    "2026-525612-34-00",
     false
    ],
    [
@@ -38753,19 +38724,11 @@
     false
    ],
    [
-    "2026-526300-67-00",
-    false
-   ],
-   [
     "2026-525524-18-00",
     false
    ],
    [
     "2026-527632-13-00",
-    false
-   ],
-   [
-    "2026-525507-26-00",
     false
    ],
    [
@@ -38873,7 +38836,15 @@
     false
    ],
    [
+    "2026-526300-67-00",
+    false
+   ],
+   [
     "2025-525133-31-00",
+    false
+   ],
+   [
+    "2026-525507-26-00",
     false
    ],
    [
@@ -41563,10 +41534,6 @@
     false
    ],
    [
-    "2026-526328-34-00",
-    false
-   ],
-   [
     "2026-525916-33-00",
     false
    ],
@@ -41636,6 +41603,10 @@
    ],
    [
     "2026-525558-13-00",
+    false
+   ],
+   [
+    "2026-526328-34-00",
     false
    ],
    [
@@ -42169,10 +42140,6 @@
     false
    ],
    [
-    "2026-526300-67-00",
-    false
-   ],
-   [
     "2024-517541-14-00",
     false
    ],
@@ -42186,6 +42153,10 @@
    ],
    [
     "2025-521221-32-00",
+    false
+   ],
+   [
+    "2026-526300-67-00",
     false
    ],
    [
@@ -42557,10 +42528,6 @@
     false
    ],
    [
-    "2026-526300-67-00",
-    false
-   ],
-   [
     "2025-524493-42-00",
     false
    ],
@@ -42577,10 +42544,6 @@
     false
    ],
    [
-    "2026-526328-34-00",
-    false
-   ],
-   [
     "2026-527617-29-00",
     false
    ],
@@ -42590,10 +42553,6 @@
    ],
    [
     "2025-523820-26-01",
-    false
-   ],
-   [
-    "2026-525507-26-00",
     false
    ],
    [
@@ -43053,6 +43012,10 @@
     false
    ],
    [
+    "2026-526300-67-00",
+    false
+   ],
+   [
     "2026-526327-22-00",
     false
    ],
@@ -43062,6 +43025,14 @@
    ],
    [
     "2026-526175-35-00",
+    false
+   ],
+   [
+    "2026-526328-34-00",
+    false
+   ],
+   [
+    "2026-525507-26-00",
     false
    ],
    [
@@ -45874,10 +45845,6 @@
    ],
    [
     "2023-505929-14-00",
-    false
-   ],
-   [
-    "2023-503631-18-01",
     false
    ],
    [

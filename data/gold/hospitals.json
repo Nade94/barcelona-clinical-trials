@@ -1,41 +1,41 @@
 {
- "snapshot_date": "2026-12-30",
- "eu_list_date": "2026-12-30",
+ "snapshot_date": "2026-12-31",
+ "eu_list_date": "2026-12-31",
  "base": {
-  "trials_in_barcelona": 1924,
+  "trials_in_barcelona": 1923,
   "by_status_in_spain": {
-   "running": 1372,
-   "waiting": 312,
+   "running": 1374,
+   "waiting": 309,
    "left out": 171,
    "can't tell": 69
   },
-  "waiting": 308,
-  "running": 1357,
+  "waiting": 305,
+  "running": 1359,
   "hospitals": 43,
   "hospitals_on_map": 41
  },
  "hospitals": [
   {
    "hospital": "Vall d'Hebron",
-   "waiting": 152,
-   "running": 835,
-   "total": 987,
+   "waiting": 149,
+   "running": 837,
+   "total": 986,
    "lat": 41.42803,
    "lon": 2.14069
   },
   {
    "hospital": "Hospital Clínic",
    "waiting": 86,
-   "running": 427,
-   "total": 513,
+   "running": 426,
+   "total": 512,
    "lat": 41.38945,
    "lon": 2.15228
   },
   {
    "hospital": "Hospital de Sant Pau",
    "waiting": 53,
-   "running": 260,
-   "total": 313,
+   "running": 259,
+   "total": 312,
    "lat": 41.41398,
    "lon": 2.17555
   },
@@ -49,8 +49,8 @@
   },
   {
    "hospital": "Hospital del Mar",
-   "waiting": 36,
-   "running": 175,
+   "waiting": 34,
+   "running": 177,
    "total": 211,
    "lat": 41.38371,
    "lon": 2.19396
@@ -82,15 +82,15 @@
   {
    "hospital": "Hospital de Bellvitge",
    "waiting": 39,
-   "running": 110,
-   "total": 149,
+   "running": 109,
+   "total": 148,
    "lat": 41.34536,
    "lon": 2.10479
   },
   {
    "hospital": "Parc Taulí (Sabadell)",
-   "waiting": 24,
-   "running": 98,
+   "waiting": 23,
+   "running": 99,
    "total": 122,
    "lat": 41.55672,
    "lon": 2.1094
@@ -113,8 +113,8 @@
   },
   {
    "hospital": "Quirónsalud Dexeus",
-   "waiting": 7,
-   "running": 45,
+   "waiting": 6,
+   "running": 46,
    "total": 52,
    "lat": 41.38482,
    "lon": 2.12577

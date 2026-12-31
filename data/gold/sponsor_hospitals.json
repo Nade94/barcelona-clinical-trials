@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2026-12-30",
+ "snapshot_date": "2026-12-31",
  "base": {
-  "open_pairs": 3559,
+  "open_pairs": 3555,
   "pairs_without_a_sponsor": 0,
   "sponsors": 618
  },
@@ -9928,8 +9928,8 @@
   {
    "sponsor": "Pfizer",
    "hospital": "Vall d'Hebron",
-   "waiting": 3,
-   "running": 24,
+   "waiting": 2,
+   "running": 25,
    "total": 27
   },
   {
@@ -9943,8 +9943,8 @@
    "sponsor": "Pfizer",
    "hospital": "Hospital de Sant Pau",
    "waiting": 0,
-   "running": 10,
-   "total": 10
+   "running": 9,
+   "total": 9
   },
   {
    "sponsor": "Pfizer",
@@ -9984,8 +9984,8 @@
   {
    "sponsor": "Pfizer",
    "hospital": "Parc Taulí (Sabadell)",
-   "waiting": 1,
-   "running": 1,
+   "waiting": 0,
+   "running": 2,
    "total": 2
   },
   {
@@ -11182,15 +11182,8 @@
    "sponsor": "Sanofi",
    "hospital": "Vall d'Hebron",
    "waiting": 3,
-   "running": 16,
-   "total": 19
-  },
-  {
-   "sponsor": "Sanofi",
-   "hospital": "Hospital Clínic",
-   "waiting": 2,
-   "running": 4,
-   "total": 6
+   "running": 15,
+   "total": 18
   },
   {
    "sponsor": "Sanofi",
@@ -11201,7 +11194,7 @@
   },
   {
    "sponsor": "Sanofi",
-   "hospital": "Hospital de Bellvitge",
+   "hospital": "Hospital Clínic",
    "waiting": 2,
    "running": 3,
    "total": 5
@@ -11219,6 +11212,13 @@
    "waiting": 0,
    "running": 5,
    "total": 5
+  },
+  {
+   "sponsor": "Sanofi",
+   "hospital": "Hospital de Bellvitge",
+   "waiting": 2,
+   "running": 2,
+   "total": 4
   },
   {
    "sponsor": "Sanofi",
@@ -11720,8 +11720,8 @@
   {
    "sponsor": "Summit Therapeutics Inc.",
    "hospital": "Vall d'Hebron",
-   "waiting": 1,
-   "running": 2,
+   "waiting": 0,
+   "running": 3,
    "total": 3
   },
   {
@@ -11741,8 +11741,8 @@
   {
    "sponsor": "Summit Therapeutics Inc.",
    "hospital": "Hospital del Mar",
-   "waiting": 1,
-   "running": 0,
+   "waiting": 0,
+   "running": 1,
    "total": 1
   },
   {
@@ -11762,8 +11762,8 @@
   {
    "sponsor": "Summit Therapeutics Inc.",
    "hospital": "Quirónsalud Dexeus",
-   "waiting": 1,
-   "running": 0,
+   "waiting": 0,
+   "running": 1,
    "total": 1
   },
   {
@@ -13267,8 +13267,8 @@
   {
    "sponsor": "Vividion Therapeutics Inc.",
    "hospital": "Vall d'Hebron",
-   "waiting": 1,
-   "running": 1,
+   "waiting": 0,
+   "running": 2,
    "total": 2
   },
   {
@@ -13281,8 +13281,8 @@
   {
    "sponsor": "Vividion Therapeutics Inc.",
    "hospital": "Hospital del Mar",
-   "waiting": 1,
-   "running": 0,
+   "waiting": 0,
+   "running": 1,
    "total": 1
   },
   {

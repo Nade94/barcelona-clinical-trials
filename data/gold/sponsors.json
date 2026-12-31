@@ -1,8 +1,8 @@
 {
- "snapshot_date": "2026-12-30",
+ "snapshot_date": "2026-12-31",
  "base": {
-  "trials": 1924,
-  "open_trials": 1665,
+  "trials": 1923,
+  "open_trials": 1664,
   "sponsors": 704
  },
  "sponsors": [
@@ -88,8 +88,8 @@
   },
   {
    "sponsor": "Sanofi",
-   "trials": 32,
-   "open_trials": 31,
+   "trials": 31,
+   "open_trials": 30,
    "type": "Comercial",
    "country": "France",
    "based": "Abroad"
