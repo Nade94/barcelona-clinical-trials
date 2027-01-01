@@ -1,16 +1,16 @@
 {
- "snapshot_date": "2026-12-31",
- "eu_list_date": "2026-12-31",
+ "snapshot_date": "2027-01-01",
+ "eu_list_date": "2027-01-01",
  "base": {
-  "trials_in_barcelona": 1923,
+  "trials_in_barcelona": 1922,
   "by_status_in_spain": {
-   "running": 1374,
+   "running": 1373,
    "waiting": 309,
    "left out": 171,
    "can't tell": 69
   },
   "waiting": 305,
-  "running": 1359,
+  "running": 1358,
   "hospitals": 43,
   "hospitals_on_map": 41
  },
@@ -26,16 +26,16 @@
   {
    "hospital": "Hospital Clínic",
    "waiting": 86,
-   "running": 426,
-   "total": 512,
+   "running": 425,
+   "total": 511,
    "lat": 41.38945,
    "lon": 2.15228
   },
   {
    "hospital": "Hospital de Sant Pau",
    "waiting": 53,
-   "running": 259,
-   "total": 312,
+   "running": 258,
+   "total": 311,
    "lat": 41.41398,
    "lon": 2.17555
   },
@@ -58,8 +58,8 @@
   {
    "hospital": "Germans Trias i Pujol",
    "waiting": 21,
-   "running": 145,
-   "total": 166,
+   "running": 144,
+   "total": 165,
    "lat": 41.48121,
    "lon": 2.23765
   },
@@ -82,8 +82,8 @@
   {
    "hospital": "Hospital de Bellvitge",
    "waiting": 39,
-   "running": 109,
-   "total": 148,
+   "running": 108,
+   "total": 147,
    "lat": 41.34536,
    "lon": 2.10479
   },
@@ -122,8 +122,8 @@
   {
    "hospital": "Mútua Terrassa",
    "waiting": 7,
-   "running": 26,
-   "total": 33,
+   "running": 25,
+   "total": 32,
    "lat": 41.5636,
    "lon": 2.0118
   },

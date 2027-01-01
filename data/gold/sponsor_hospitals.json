@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-31",
+ "snapshot_date": "2027-01-01",
  "base": {
-  "open_pairs": 3555,
+  "open_pairs": 3550,
   "pairs_without_a_sponsor": 0,
-  "sponsors": 618
+  "sponsors": 617
  },
  "rows": [
   {
@@ -12980,41 +12980,6 @@
   {
    "sponsor": "VarmX B.V.",
    "hospital": "Hospital del Mar",
-   "waiting": 0,
-   "running": 1,
-   "total": 1
-  },
-  {
-   "sponsor": "Vedanta Biosciences Inc.",
-   "hospital": "Germans Trias i Pujol",
-   "waiting": 0,
-   "running": 1,
-   "total": 1
-  },
-  {
-   "sponsor": "Vedanta Biosciences Inc.",
-   "hospital": "Hospital Clínic",
-   "waiting": 0,
-   "running": 1,
-   "total": 1
-  },
-  {
-   "sponsor": "Vedanta Biosciences Inc.",
-   "hospital": "Hospital de Bellvitge",
-   "waiting": 0,
-   "running": 1,
-   "total": 1
-  },
-  {
-   "sponsor": "Vedanta Biosciences Inc.",
-   "hospital": "Hospital de Sant Pau",
-   "waiting": 0,
-   "running": 1,
-   "total": 1
-  },
-  {
-   "sponsor": "Vedanta Biosciences Inc.",
-   "hospital": "Mútua Terrassa",
    "waiting": 0,
    "running": 1,
    "total": 1

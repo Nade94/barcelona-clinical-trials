@@ -1,14 +1,14 @@
 {
- "snapshot_date": "2026-12-31",
+ "snapshot_date": "2027-01-01",
  "base": {
-  "open_pairs": 3555,
-  "open_trials": 1664,
+  "open_pairs": 3550,
+  "open_trials": 1663,
   "hospitals": 43,
   "long_wait": 68,
   "new_window": {
    "days": 7,
    "from": "2026-12-26",
-   "to": "2026-12-31",
+   "to": "2027-01-01",
    "first_day": "2026-12-26",
    "compared": [
     [
@@ -30,6 +30,10 @@
     [
      "2026-12-30",
      "2026-12-31"
+    ],
+    [
+     "2026-12-31",
+     "2027-01-01"
     ]
    ],
    "skipped_gaps": []
@@ -1454,28 +1458,6 @@
    "placebo": false,
    "hospitals": [
     "Hospital Clínic"
-   ]
-  },
-  "2022-502972-22-00": {
-   "status": "running",
-   "phase": "Phase III",
-   "approved": "2024-10-08",
-   "long_wait": false,
-   "sponsor": "Vedanta Biosciences Inc.",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Bacterial and fungal infections"
-   ],
-   "title_es": "Estudio de fase III, aleatorizado, doble ciego y controlado con placebo de VE303 para la prevención de las infecciones recurrentes por Clostridioides difficile: Estudio RestoratiVE303",
-   "rare_disease": false,
-   "advanced_therapy": false,
-   "placebo": true,
-   "hospitals": [
-    "Germans Trias i Pujol",
-    "Hospital Clínic",
-    "Hospital de Bellvitge",
-    "Hospital de Sant Pau",
-    "Mútua Terrassa"
    ]
   },
   "2022-503055-26-00": {
@@ -33044,10 +33026,6 @@
     false
    ],
    [
-    "2022-502972-22-00",
-    false
-   ],
-   [
     "2023-508813-18-00",
     false
    ],
@@ -35130,10 +35108,6 @@
     false
    ],
    [
-    "2022-502972-22-00",
-    false
-   ],
-   [
     "2024-515055-38-00",
     false
    ],
@@ -37116,10 +37090,6 @@
     false
    ],
    [
-    "2022-502972-22-00",
-    false
-   ],
-   [
     "2023-508813-18-00",
     false
    ],
@@ -38295,10 +38265,6 @@
    ],
    [
     "2024-515368-29-00",
-    false
-   ],
-   [
-    "2022-502972-22-00",
     false
    ],
    [
@@ -41423,10 +41389,6 @@
    ],
    [
     "2024-511465-11-00",
-    false
-   ],
-   [
-    "2022-502972-22-00",
     false
    ],
    [

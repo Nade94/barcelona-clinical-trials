@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-31",
+ "snapshot_date": "2027-01-01",
  "window": {
   "days": 7,
   "from": "2026-12-26",
-  "to": "2026-12-31",
+  "to": "2027-01-01",
   "first_day": "2026-12-26",
   "compared": [
    [
@@ -25,13 +25,17 @@
    [
     "2026-12-30",
     "2026-12-31"
+   ],
+   [
+    "2026-12-31",
+    "2027-01-01"
    ]
   ],
   "skipped_gaps": []
  },
  "base": {
-  "open_trials_now": 1673,
-  "open_pairs_now": 3588
+  "open_trials_now": 1672,
+  "open_pairs_now": 3583
  },
  "new_trials": [
   {

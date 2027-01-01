@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-31",
+ "snapshot_date": "2027-01-01",
  "base": {
-  "trials": 1923,
-  "open_trials": 1664,
-  "sponsors": 704
+  "trials": 1922,
+  "open_trials": 1663,
+  "sponsors": 703
  },
  "sponsors": [
   {
@@ -5444,14 +5444,6 @@
    "open_trials": 1,
    "type": "Comercial",
    "country": "Netherlands",
-   "based": "Abroad"
-  },
-  {
-   "sponsor": "Vedanta Biosciences Inc.",
-   "trials": 1,
-   "open_trials": 1,
-   "type": "Comercial",
-   "country": "United States",
    "based": "Abroad"
   },
   {
