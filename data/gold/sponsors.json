@@ -1,8 +1,8 @@
 {
- "snapshot_date": "2027-01-01",
+ "snapshot_date": "2027-01-02",
  "base": {
-  "trials": 1922,
-  "open_trials": 1663,
+  "trials": 1921,
+  "open_trials": 1662,
   "sponsors": 703
  },
  "sponsors": [
@@ -847,14 +847,6 @@
    "based": "Spain"
   },
   {
-   "sponsor": "Mirum Pharmaceuticals Inc.",
-   "trials": 3,
-   "open_trials": 3,
-   "type": "Comercial",
-   "country": "United States",
-   "based": "Abroad"
-  },
-  {
    "sponsor": "Neurocrine Biosciences Inc.",
    "trials": 3,
    "open_trials": 3,
@@ -1588,6 +1580,14 @@
    "open_trials": 2,
    "type": "Comercial",
    "country": "Canada",
+   "based": "Abroad"
+  },
+  {
+   "sponsor": "Mirum Pharmaceuticals Inc.",
+   "trials": 2,
+   "open_trials": 2,
+   "type": "Comercial",
+   "country": "United States",
    "based": "Abroad"
   },
   {

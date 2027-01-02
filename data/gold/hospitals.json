@@ -1,16 +1,16 @@
 {
- "snapshot_date": "2027-01-01",
- "eu_list_date": "2027-01-01",
+ "snapshot_date": "2027-01-02",
+ "eu_list_date": "2027-01-02",
  "base": {
-  "trials_in_barcelona": 1922,
+  "trials_in_barcelona": 1921,
   "by_status_in_spain": {
-   "running": 1373,
+   "running": 1372,
    "waiting": 309,
    "left out": 171,
    "can't tell": 69
   },
   "waiting": 305,
-  "running": 1358,
+  "running": 1357,
   "hospitals": 43,
   "hospitals_on_map": 41
  },
@@ -18,16 +18,16 @@
   {
    "hospital": "Vall d'Hebron",
    "waiting": 149,
-   "running": 837,
-   "total": 986,
+   "running": 836,
+   "total": 985,
    "lat": 41.42803,
    "lon": 2.14069
   },
   {
    "hospital": "Hospital Clínic",
    "waiting": 86,
-   "running": 425,
-   "total": 511,
+   "running": 424,
+   "total": 510,
    "lat": 41.38945,
    "lon": 2.15228
   },

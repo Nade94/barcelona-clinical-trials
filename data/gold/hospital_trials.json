@@ -1,14 +1,14 @@
 {
- "snapshot_date": "2027-01-01",
+ "snapshot_date": "2027-01-02",
  "base": {
-  "open_pairs": 3550,
-  "open_trials": 1663,
+  "open_pairs": 3548,
+  "open_trials": 1662,
   "hospitals": 43,
   "long_wait": 68,
   "new_window": {
    "days": 7,
-   "from": "2026-12-26",
-   "to": "2027-01-01",
+   "from": "2026-12-27",
+   "to": "2027-01-02",
    "first_day": "2026-12-26",
    "compared": [
     [
@@ -34,6 +34,10 @@
     [
      "2026-12-31",
      "2027-01-01"
+    ],
+    [
+     "2027-01-01",
+     "2027-01-02"
     ]
    ],
    "skipped_gaps": []
@@ -20418,25 +20422,6 @@
     "Vall d'Hebron"
    ]
   },
-  "2025-522015-42-00": {
-   "status": "running",
-   "phase": "Phase II/III",
-   "approved": "2026-02-09",
-   "long_wait": false,
-   "sponsor": "Mirum Pharmaceuticals Inc.",
-   "sponsor_type": "Comercial",
-   "areas": [
-    "Viral infections"
-   ],
-   "title_es": "Estudio de fase 2b/3 para evaluar el cambio a brelovitug en el tratamiento de la hepatitis delta crónica (HDC) en participantes que reciben bulevirtida",
-   "rare_disease": true,
-   "advanced_therapy": false,
-   "placebo": false,
-   "hospitals": [
-    "Hospital Clínic",
-    "Vall d'Hebron"
-   ]
-  },
   "2025-522019-40-00": {
    "status": "running",
    "phase": "Phase I/II",
@@ -34452,10 +34437,6 @@
     false
    ],
    [
-    "2025-522015-42-00",
-    false
-   ],
-   [
     "2025-522960-34-00",
     false
    ],
@@ -44059,10 +44040,6 @@
    ],
    [
     "2025-522892-27-00",
-    false
-   ],
-   [
-    "2025-522015-42-00",
     false
    ],
    [

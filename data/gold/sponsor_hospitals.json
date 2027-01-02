@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2027-01-01",
+ "snapshot_date": "2027-01-02",
  "base": {
-  "open_pairs": 3550,
+  "open_pairs": 3548,
   "pairs_without_a_sponsor": 0,
   "sponsors": 617
  },
@@ -8940,20 +8940,6 @@
   },
   {
    "sponsor": "Mirum Pharmaceuticals Inc.",
-   "hospital": "Vall d'Hebron",
-   "waiting": 0,
-   "running": 2,
-   "total": 2
-  },
-  {
-   "sponsor": "Mirum Pharmaceuticals Inc.",
-   "hospital": "Hospital Clínic",
-   "waiting": 0,
-   "running": 1,
-   "total": 1
-  },
-  {
-   "sponsor": "Mirum Pharmaceuticals Inc.",
    "hospital": "Hospital Sant Joan de Déu",
    "waiting": 0,
    "running": 1,
@@ -8962,6 +8948,13 @@
   {
    "sponsor": "Mirum Pharmaceuticals Inc.",
    "hospital": "Parc Taulí (Sabadell)",
+   "waiting": 0,
+   "running": 1,
+   "total": 1
+  },
+  {
+   "sponsor": "Mirum Pharmaceuticals Inc.",
+   "hospital": "Vall d'Hebron",
    "waiting": 0,
    "running": 1,
    "total": 1
