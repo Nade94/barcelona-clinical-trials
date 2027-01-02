@@ -1,0 +1,10 @@
+{
+  "source": "CTIS (EMA), euclinicaltrials.eu, public search",
+  "filters": "trials in Spain",
+  "downloaded_at": "2027-01-02T06:20:13+00:00",
+  "search_trials": 5358,
+  "snapshot_date": "2027-01-02",
+  "rows": {
+    "trials": 5358
+  }
+}
